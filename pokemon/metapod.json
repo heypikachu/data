@@ -207,7 +207,11 @@
         "year": 2013,
         "category": "Ação",
         "description": "Metapod está entre os Pokémon de brinquedo disponíveis na campanha.",
-        "obtaining": "Chill Battle: The Forest of Memories."
+        "obtaining": "Chill Battle: The Forest of Memories.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/spinoff/0011-rumble-u.png",
+          "alt": "Metapod em Pokémon Rumble U"
+        }
       },
       {
         "game": "Pokémon Battle Trozei",
