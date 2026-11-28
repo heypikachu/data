@@ -7528,7 +7528,11 @@
         "category": "Yellow",
         "appearance": "Kitty de Yellow",
         "description": "Kitty evolui brevemente de Caterpie para Metapod e depois para Butterfree no confronto com Lance.",
-        "title": "Pokémon Adventures — The Might of... Metapod?"
+        "title": "Pokémon Adventures — The Might of... Metapod?",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/manga/manga-ps089.webp",
+          "alt": "Kitty de Yellow em sua forma Metapod durante o confronto contra Lance."
+        }
       },
       {
         "code": "PS100",
@@ -7540,7 +7544,11 @@
         "category": "Gold & Silver",
         "appearance": "Metapod de Bugsy",
         "description": "Bugsy utiliza um de seus Metapod.",
-        "title": "Pokémon Adventures — Into the Unown"
+        "title": "Pokémon Adventures — Into the Unown",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/manga/manga-ps100.webp",
+          "alt": "Metapod e Kakuna de Bugsy em Pokémon Adventures."
+        }
       },
       {
         "code": "ET02",
@@ -7552,7 +7560,11 @@
         "category": "The Electric Tale of Pikachu",
         "appearance": "Metapod de Ash",
         "description": "Caterpie de Ash evolui para Metapod; seu desenho apresenta um espinho nas costas.",
-        "title": "The Electric Tale of Pikachu — Play Misty For Me"
+        "title": "The Electric Tale of Pikachu — Play Misty For Me",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/manga/manga-et02.webp",
+          "alt": "Metapod de Ash no mangá The Electric Tale of Pikachu."
+        }
       },
       {
         "code": "PPP02",
@@ -7576,7 +7588,11 @@
         "category": "Gold & Silver",
         "appearance": "Metapod de Bugsy",
         "description": "Butterfree de Bugsy aparece em sua fase Metapod.",
-        "title": "Pokémon Gold & Silver: The Golden Boys — Let's Aim For The Goal!"
+        "title": "Pokémon Gold & Silver: The Golden Boys — Let's Aim For The Goal!",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/manga/manga-gb04.webp",
+          "alt": "Metapod e Kakuna de Bugsy durante o torneio em Pokémon Gold & Silver: The Golden Boys."
+        }
       },
       {
         "title_en": "Pokémon: Yeah! I Got Pokémon! · Shu and Pikachu's Debut!",
