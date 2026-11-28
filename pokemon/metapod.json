@@ -7484,7 +7484,11 @@
         "title_ja": "ピカチュウたんけんたい",
         "year": 1999,
         "category": "Curta-metragem",
-        "description": "Um Metapod selvagem aparece no curta."
+        "description": "Um Metapod selvagem aparece no curta.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/animations/animacoes-pk02.webp",
+          "alt": "Metapod selvagem ao lado de Caterpie, Weedle, Arbok, Magnemite e Mankey em A Aventura de Resgate de Pikachu."
+        }
       },
       {
         "code": "PO01",
@@ -7493,7 +7497,11 @@
         "title_ja": "レポート1 レッド",
         "year": 2013,
         "category": "Pokémon Origins",
-        "description": "Red usa Metapod para reduzir a velocidade de Onix com String Shot; acaba derrotado. Outro Metapod aparece na introdução do Professor Oak."
+        "description": "Red usa Metapod para reduzir a velocidade de Onix com String Shot; acaba derrotado. Outro Metapod aparece na introdução do Professor Oak.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/animations/animacoes-po01.webp",
+          "alt": "Metapod de Red no primeiro episódio de Pokémon Origens."
+        }
       }
     ],
     "manga": [
