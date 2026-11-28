@@ -7167,7 +7167,11 @@
         "title_en": "Lillie's Egg-xhilarating Challenge!",
         "title_ja": "タマゴ係はだ～れだ？",
         "appearance": "Pokémon selvagem",
-        "description": "Metapod aparece no jardim de Lillie."
+        "description": "Metapod aparece no jardim de Lillie.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-sm008.webp",
+          "alt": "Metapod entre os Pokémon selvagens do jardim de Lillie."
+        }
       },
       {
         "jp_number": 969,
