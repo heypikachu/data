@@ -7032,7 +7032,11 @@
         "title_en": "Battle Aboard the St. Anne",
         "title_ja": "サントアンヌごうのたたかい！",
         "appearance": "Imaginação",
-        "description": "Aparece na fantasia de James sobre o plano da Equipe Rocket."
+        "description": "Aparece na fantasia de James sobre o plano da Equipe Rocket.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep015.webp",
+          "alt": "Metapod e Pikachu de Ash em uma recordação."
+        }
       },
       {
         "jp_number": 57,
@@ -7043,7 +7047,11 @@
         "title_en": "The Breeding Center Secret",
         "title_ja": "そだてやのひみつ！",
         "appearance": "Pokémon de treinador",
-        "description": "Um cliente leva seu Metapod ao centro de criação."
+        "description": "Um cliente leva seu Metapod ao centro de criação.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep057.webp",
+          "alt": "Metapod entre os Pokémon dos clientes do centro de criação."
+        }
       },
       {
         "jp_number": 97,
@@ -7054,7 +7062,11 @@
         "title_en": "Tracey Gets Bugged",
         "title_ja": "ストライクせんしのほこり",
         "appearance": "Pokémon selvagem",
-        "description": "Vive entre os Pokémon insetos da ilha Murcott."
+        "description": "Vive entre os Pokémon insetos da ilha Murcott.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep097.webp",
+          "alt": "Metapod selvagem na Ilha Murcott."
+        }
       },
       {
         "jp_number": 121,
@@ -7095,7 +7107,11 @@
         "title_en": "Gonna Rule The School!",
         "title_ja": "勉強します！ポケモントレーナーズスクール！！",
         "appearance": "Pokémon da escola",
-        "description": "Um Metapod é emprestado a um estudante da escola de treinadores."
+        "description": "Um Metapod é emprestado a um estudante da escola de treinadores.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ag015.webp",
+          "alt": "Metapod entre os Pokémon da escola de treinadores."
+        }
       },
       {
         "jp_number": 416,
@@ -7121,7 +7137,11 @@
         "title_en": "Riding the Winds of Change!",
         "title_ja": "グライオンとグライガー！風の迷路をぬけて！",
         "appearance": "Participação breve",
-        "description": "Um Metapod aparece no viveiro do Centro Pokémon."
+        "description": "Um Metapod aparece no viveiro do Centro Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-dp064.webp",
+          "alt": "Metapod no episódio Os Ventos da Mudança."
+        }
       },
       {
         "jp_number": 787,
@@ -7173,7 +7193,11 @@
         "title_en": "I Choose Paradise!",
         "title_ja": "ココにきめた！ポケモン湯けむりパラダイス！！",
         "appearance": "Pokémon de treinador",
-        "description": "Visita o resort Pokémon com seu treinador."
+        "description": "Visita o resort Pokémon com seu treinador.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-sm086.webp",
+          "alt": "Metapod acompanhado de Bagon, Salandit e Slowpoke no resort Pokémon."
+        }
       },
       {
         "jp_number": 1029,
@@ -7184,7 +7208,11 @@
         "title_en": "Securing the Future!",
         "title_ja": "未来へつなげ！かがやきさまの伝説！！",
         "appearance": "Pokémon de treinador",
-        "description": "Dois Metapod contribuem com luz para restaurar Necrozma."
+        "description": "Dois Metapod contribuem com luz para restaurar Necrozma.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-sm090.webp",
+          "alt": "Metapod entre os Pokémon que contribuem com sua luz para ajudar Necrozma."
+        }
       },
       {
         "jp_number": 1070,
@@ -7240,7 +7268,11 @@
         "title_en": "The Sinnoh Iceberg Race!",
         "title_ja": "負けるなポッチャマ！シンオウ地方の流氷レース！！",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn008.webp",
+          "alt": "Metapod e Scorbunny de Goh em uma recordação."
+        }
       },
       {
         "jp_number": 1096,
@@ -7251,7 +7283,11 @@
         "title_en": "Best Friend... Worst Nightmare!",
         "title_ja": "コハルとワンパチと、時々、ゲンガー",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn011.webp",
+          "alt": "Metapod ao lado dos demais Pokémon insetos de Goh."
+        }
       },
       {
         "jp_number": 1099,
@@ -7262,7 +7298,11 @@
         "title_en": "Raid Battle in the Ruins!",
         "title_ja": "初イッシュ地方！遺跡でレイドバトル！！",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn014.webp",
+          "alt": "Metapod entre os Pokémon de Goh no episódio Batalha de Reide nas Ruínas."
+        }
       },
       {
         "jp_number": 1106,
@@ -7273,7 +7313,11 @@
         "title_en": "Caring for a Mystery!",
         "title_ja": "とどけ波導！サトシと不思議なタマゴ！！",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn021.webp",
+          "alt": "Metapod ao lado de Sentret e Skwovet de Goh."
+        }
       },
       {
         "jp_number": 1108,
@@ -7284,7 +7328,11 @@
         "title_en": "Panic in the Park!",
         "title_ja": "大パニック！サクラギパーク！",
         "appearance": "Metapod de Goh",
-        "description": "Participa do episódio no parque do Laboratório Cerejeira."
+        "description": "Participa do episódio no parque do Laboratório Cerejeira.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn023.webp",
+          "alt": "Metapod de Goh no episódio Pânico no Parque."
+        }
       },
       {
         "jp_number": 1116,
@@ -7295,7 +7343,11 @@
         "title_en": "The Cuteness Quotient!",
         "title_ja": "ヒンバスのきれいなウロコ",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn031.webp",
+          "alt": "Metapod reunido com outros Pokémon de Goh."
+        }
       },
       {
         "jp_number": 1139,
@@ -7306,7 +7358,11 @@
         "title_en": "Sobble Spies a Stealthy Strategy!",
         "title_ja": "メッソン・イン・ポッシブル！",
         "appearance": "Metapod de Goh",
-        "description": "Aparece entre os Pokémon de Goh."
+        "description": "Aparece entre os Pokémon de Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn054.webp",
+          "alt": "Metapod acompanhado de Cubone e Weedle de Goh."
+        }
       },
       {
         "jp_number": 1147,
@@ -7332,7 +7388,11 @@
         "title_en": "Take My Thief! Please!",
         "title_ja": "おねがい！モルペコゲットして！！",
         "appearance": "Pokémon de treinador",
-        "description": "Metapod está entre os Pokémon capturados pela Equipe Rocket e posteriormente resgatados."
+        "description": "Metapod está entre os Pokémon capturados pela Equipe Rocket e posteriormente resgatados.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn070.webp",
+          "alt": "Metapod entre os Pokémon capturados pela Equipe Rocket."
+        }
       },
       {
         "jp_number": 1220,
@@ -7343,7 +7403,11 @@
         "title_en": "Heroes Unite!",
         "title_ja": "ポケモン！きみにあえてよかった！",
         "appearance": "Pokémon selvagem",
-        "description": "Diversos Metapod evoluem para Butterfree."
+        "description": "Diversos Metapod evoluem para Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn135.webp",
+          "alt": "Metapod selvagens antes de evoluírem para Butterfree."
+        }
       },
       {
         "jp_number": 1221,
@@ -7354,7 +7418,11 @@
         "title_en": "This Could be the Start of Something Big!",
         "title_ja": "サトシとゴウ！あらたなる旅立ち！！",
         "appearance": "Metapod de Goh",
-        "description": "Aparece no episódio de despedida da jornada de Ash e Goh."
+        "description": "Aparece no episódio de despedida da jornada de Ash e Goh.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn136.webp",
+          "alt": "Metapod entre os Pokémon de Goh durante a despedida no Parque Cerejeira."
+        }
       },
       {
         "jp_number": 1279,
@@ -7365,7 +7433,11 @@
         "title_en": "Put Your Heart Into It!",
         "title_ja": "リコとニャローテ、心をこめて",
         "appearance": "Pokémon de treinador",
-        "description": "Um treinador apresenta seu Metapod na confeitaria."
+        "description": "Um treinador apresenta seu Metapod na confeitaria.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-hz047.webp",
+          "alt": "Metapod ao lado de Karrablast e Charjabug em Horizontes Pokémon."
+        }
       }
     ],
     "films": [
