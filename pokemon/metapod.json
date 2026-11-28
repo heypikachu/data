@@ -7002,7 +7002,11 @@
         "title_en": "Ash Catches a Pokémon",
         "title_ja": "ポケモン ゲットだぜ！",
         "appearance": "Estreia",
-        "description": "Caterpie de Ash evolui ao fim do episódio."
+        "description": "Caterpie de Ash evolui ao fim do episódio.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep003.webp",
+          "alt": "Metapod de Ash logo após evoluir de Caterpie na Floresta de Viridian."
+        }
       },
       {
         "jp_number": 4,
@@ -7013,7 +7017,11 @@
         "title_en": "Challenge of the Samurai",
         "title_ja": "サムライしょうねんのちょうせん！",
         "appearance": "Metapod de Ash e do Samurai",
-        "description": "Os dois Metapod usam Harden durante a batalha. Após o ataque de Beedrill, o Metapod de Ash evolui para Butterfree."
+        "description": "Os dois Metapod usam Harden durante a batalha. Após o ataque de Beedrill, o Metapod de Ash evolui para Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep004.webp",
+          "alt": "Metapod de Ash enfrentando o Metapod do Samurai."
+        }
       },
       {
         "jp_number": 15,
@@ -7057,7 +7065,11 @@
         "title_en": "Illusion Confusion!",
         "title_ja": "ホーホーとあやしいもり！",
         "appearance": "Ilusão",
-        "description": "Haunter e Gengar criam uma ilusão de Metapod."
+        "description": "Haunter e Gengar criam uma ilusão de Metapod.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep121.webp",
+          "alt": "Ilusão de Metapod e outros Pokémon do tipo Inseto assustando Misty."
+        }
       },
       {
         "jp_number": 144,
@@ -7068,7 +7080,11 @@
         "title_en": "Gettin' The Bugs Out",
         "title_ja": "ヒワダジム！もりのバトルフィールド！！",
         "appearance": "Metapod de Bugsy",
-        "description": "Bugsy utiliza Metapod na batalha de ginásio contra Ash. Depois de enfrentar Chikorita, é vencido por Pikachu."
+        "description": "Bugsy utiliza Metapod na batalha de ginásio contra Ash. Depois de enfrentar Chikorita, é vencido por Pikachu.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ep144.webp",
+          "alt": "Metapod de Bugsy durante a batalha no Ginásio de Azalea."
+        }
       },
       {
         "jp_number": 289,
@@ -7090,7 +7106,11 @@
         "title_en": "Caterpie's Big Dilemma",
         "title_ja": "進化！その神秘と奇跡！！",
         "appearance": "Metapod de Zander",
-        "description": "O Caterpie de Xander cresce de forma descomunal após ingerir doces experimentais e passa por Metapod antes de evoluir para Butterfree."
+        "description": "O Caterpie de Xander cresce de forma descomunal após ingerir doces experimentais e passa por Metapod antes de evoluir para Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-ag142.webp",
+          "alt": "Metapod gigante de Zander após a evolução de Caterpie."
+        }
       },
       {
         "jp_number": 530,
@@ -7112,7 +7132,11 @@
         "title_en": "Butterfree and Me!",
         "title_ja": "サトシとバタフリー！また会う日まで！！",
         "appearance": "Pokémon selvagem",
-        "description": "Ash ajuda um Caterpie a evoluir para Metapod e depois Butterfree."
+        "description": "Ash ajuda um Caterpie a evoluir para Metapod e depois Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-bw130.webp",
+          "alt": "Ash acompanhando Metapod durante sua aventura na Ilha Wayfarer."
+        }
       },
       {
         "jp_number": 947,
@@ -7134,7 +7158,11 @@
         "title_en": "The Ol' Raise and Switch!",
         "title_ja": "リーリエ、ピカチュウをかわいがってあげてね",
         "appearance": "Pokémon selvagem",
-        "description": "Metapod volta a aparecer no jardim de Lillie."
+        "description": "Metapod volta a aparecer no jardim de Lillie.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-sm030.webp",
+          "alt": "Metapod entre os Pokémon que habitam o jardim de Lillie."
+        }
       },
       {
         "jp_number": 1025,
@@ -7167,7 +7195,11 @@
         "title_en": "The Battlefield of Truth and Love!",
         "title_ja": "ムサシVSコジロウ！愛と真実のバトルフィールド！！",
         "appearance": "Pokémon selvagem",
-        "description": "Observa a apresentação de Bewear e Stufful nas águas termais."
+        "description": "Observa a apresentação de Bewear e Stufful nas águas termais.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-sm131.webp",
+          "alt": "Metapod entre os Pokémon que visitam Bewear e Stufful."
+        }
       },
       {
         "jp_number": 1091,
@@ -7178,7 +7210,11 @@
         "title_en": "Working My Way Back to Mew!",
         "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
         "appearance": "Metapod de Goh",
-        "description": "Goh captura um Metapod em uma floresta de Kanto."
+        "description": "Goh captura um Metapod em uma floresta de Kanto.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn006.webp",
+          "alt": "Metapod entre os Pokémon do tipo Inseto capturados por Goh."
+        }
       },
       {
         "jp_number": 1092,
@@ -7189,7 +7225,11 @@
         "title_en": "Serving Up the Flute Cup!",
         "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
         "appearance": "Metapod de Goh",
-        "description": "Metapod de Goh aparece no episódio."
+        "description": "Metapod de Goh aparece no episódio.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn007.webp",
+          "alt": "Metapod de Goh durante o episódio A Copa da Flauta."
+        }
       },
       {
         "jp_number": 1093,
@@ -7277,7 +7317,11 @@
         "title_en": "Not Too Close for Comfort!",
         "title_ja": "じめじめジメレオン",
         "appearance": "Imagem",
-        "description": "Um vídeo demonstra a evolução de Metapod para Butterfree."
+        "description": "Um vídeo demonstra a evolução de Metapod para Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/anime/anime-jn062.webp",
+          "alt": "Metapod entre os Pokémon de Goh no Parque Cerejeira."
+        }
       },
       {
         "jp_number": 1155,
