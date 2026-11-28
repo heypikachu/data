@@ -7448,7 +7448,11 @@
         "title_ja": "劇場版ポケットモンスター セレビィ 時を超えた遭遇",
         "year": 2001,
         "category": "Pokémon selvagem",
-        "description": "Ash e Sam testemunham a evolução de vários Metapod para Butterfree."
+        "description": "Ash e Sam testemunham a evolução de vários Metapod para Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/films/filmes-m04.webp",
+          "alt": "Metapod selvagens na floresta antes de evoluírem para Butterfree em Pokémon 4: Viajantes do Tempo."
+        }
       },
       {
         "code": "M19",
@@ -7466,7 +7470,11 @@
         "title_ja": "劇場版ポケットモンスター キミにきめた！",
         "year": 2017,
         "category": "Metapod de Ash",
-        "description": "Na continuidade alternativa, Caterpie evolui durante uma batalha contra Pinsir e depois se torna Butterfree após enfrentar Primeape."
+        "description": "Na continuidade alternativa, Caterpie evolui durante uma batalha contra Pinsir e depois se torna Butterfree após enfrentar Primeape.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/metapod/films/filmes-m20.webp",
+          "alt": "Metapod de Ash na continuidade alternativa de Pokémon, o Filme: Eu Escolho Você!"
+        }
       }
     ],
     "animations": [
