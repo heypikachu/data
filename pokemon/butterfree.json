@@ -23483,7 +23483,11 @@
         "title_ja": "なきむしマリル！",
         "title_pt": "Marill Chorão",
         "appearance": "Aparição",
-        "description": "Vários exemplares brincam com Marill de Wilhomena."
+        "description": "Vários exemplares brincam com Marill de Wilhomena.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep132.webp",
+          "alt": "Butterfree durante a aventura com Marill de Wilhomena."
+        }
       },
       {
         "episode_code": "EP207",
@@ -23636,7 +23640,11 @@
         "title_ja": "タマゴ係はだ～れだ？",
         "title_pt": "O Desafio de Lillie com o Ovo!",
         "appearance": "Aparição",
-        "description": "Recebe alimento ao passar pela varanda de Lillie."
+        "description": "Recebe alimento ao passar pela varanda de Lillie.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-sm008.webp",
+          "alt": "Butterfree durante sua visita à residência de Lillie."
+        }
       },
       {
         "episode_code": "SM027",
@@ -23736,7 +23744,11 @@
         "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
         "title_pt": "A Copa da Flauta!",
         "appearance": "Butterfree de Goh",
-        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn007.webp",
+          "alt": "Butterfree de Goh durante Jornadas Pokémon."
+        }
       },
       {
         "episode_code": "JN009",
