@@ -23505,7 +23505,11 @@
         "title_ja": "せいぼミルタンク！さばくのひみつ！",
         "title_pt": "A Miltank",
         "appearance": "Aparição",
-        "description": "Reside em um oásis frequentado por Pokémon."
+        "description": "Reside em um oásis frequentado por Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep207.webp",
+          "alt": "Butterfree selvagem no oásis do deserto."
+        }
       },
       {
         "episode_code": "AG142",
@@ -23628,7 +23632,11 @@
         "title_ja": "迷いの森…進化の夜明け！",
         "title_pt": "Vendo a Floresta Além das Árvores!",
         "appearance": "Aparição",
-        "description": "Aparece em flashback."
+        "description": "Aparece em flashback.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-xy121.webp",
+          "alt": "Butterfree abrigado da chuva com Ash durante sua infância."
+        }
       },
       {
         "episode_code": "SM008",
@@ -23798,7 +23806,11 @@
         "title_ja": "とどけ波導！サトシと不思議なタマゴ！！",
         "title_pt": "Cuidando de um Mistério!",
         "appearance": "Aparição",
-        "description": "Enfrenta Riolu selvagem após ser atacado."
+        "description": "Enfrenta Riolu selvagem após ser atacado.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn021.webp",
+          "alt": "Butterfree selvagem usando Stun Spore contra Riolu."
+        }
       },
       {
         "episode_code": "JN023",
@@ -23824,7 +23836,11 @@
         "title_ja": "パチパチやきもち！ワンパチのきもち",
         "title_pt": "Há um Novo Garoto na Cidade!",
         "appearance": "Butterfree de Goh",
-        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn029.webp",
+          "alt": "Butterfree e Venomoth de Goh usando Stun Spore."
+        }
       },
       {
         "episode_code": "JN031",
@@ -24038,7 +24054,11 @@
         "title_ja": "冒険の先に",
         "title_pt": "Aonde a Aventura Leva",
         "appearance": "Butterfree de estudante",
-        "description": "Um estudante possui um Butterfree."
+        "description": "Um estudante possui um Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-hz089.webp",
+          "alt": "Butterfree junto aos estudantes da Academia Índigo."
+        }
       }
     ],
     "films": [
