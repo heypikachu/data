@@ -22986,7 +22986,11 @@
         "year": 1999,
         "category": "Batalha",
         "description": "Participa das batalhas como espécie de aluguel ou transferida de um cartucho compatível.",
-        "obtaining": "Participa das batalhas como espécie de aluguel ou transferida de um cartucho compatível."
+        "obtaining": "Participa das batalhas como espécie de aluguel ou transferida de um cartucho compatível.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-stadium.png",
+          "alt": "Sprite de menu de Butterfree em Pokémon Stadium"
+        }
       },
       {
         "game": "Pokémon Snap",
@@ -23000,14 +23004,22 @@
         "year": 1999,
         "category": "Pinball",
         "description": "Evolua Metapod durante uma partida para registrar Butterfree.",
-        "obtaining": "Evolua Metapod durante uma partida para registrar Butterfree."
+        "obtaining": "Evolua Metapod durante uma partida para registrar Butterfree.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-pinball.png",
+          "alt": "Sprite original de Butterfree em Pokémon Pinball"
+        }
       },
       {
         "game": "Super Smash Bros.",
         "year": 1999,
         "category": "Luta / crossover",
         "description": "Vários Butterfree voam ao fundo do cenário Saffron City.",
-        "obtaining": "Participação de cenário; não é personagem jogável."
+        "obtaining": "Participação de cenário; não é personagem jogável.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-smash-64.png",
+          "alt": "Sprite de cenário de Butterfree em Super Smash Bros."
+        }
       },
       {
         "game": "Pokémon Stadium 2",
@@ -23021,21 +23033,33 @@
         "year": 2003,
         "category": "Simulação",
         "description": "Pode ser observado na área Forest durante as explorações.",
-        "obtaining": "Pode ser observado na área Forest durante as explorações."
+        "obtaining": "Pode ser observado na área Forest durante as explorações.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-channel.png",
+          "alt": "Arte do jogo de Butterfree em Pokémon Channel"
+        }
       },
       {
         "game": "Pokémon XD: Gale of Darkness",
         "year": 2005,
         "category": "RPG",
         "description": "Capture o Shadow Butterfree no quarto andar do Cipher Key Lair e purifique-o.",
-        "obtaining": "Capture o Shadow Butterfree no quarto andar do Cipher Key Lair e purifique-o."
+        "obtaining": "Capture o Shadow Butterfree no quarto andar do Cipher Key Lair e purifique-o.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-xd.png",
+          "alt": "Sprite de menu de Butterfree em Pokémon XD: Gale of Darkness"
+        }
       },
       {
         "game": "Pokémon Trozei!",
         "year": 2005,
         "category": "Quebra-cabeça",
         "description": "Disponível em Secret Storage 1 e Mr. Who’s Den.",
-        "obtaining": "Disponível em Secret Storage 1 e Mr. Who’s Den."
+        "obtaining": "Disponível em Secret Storage 1 e Mr. Who’s Den.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-trozei.png",
+          "alt": "Ícone de quebra-cabeça de Butterfree em Pokémon Trozei!"
+        }
       },
       {
         "game": "Pokémon Mystery Dungeon: Red Rescue Team / Blue Rescue Team",
@@ -23049,28 +23073,44 @@
         "year": 2007,
         "category": "RPG de exploração",
         "description": "Em Explorers of Time, recrute em Apple Woods, andares 1–7; em Darkness, evolua Metapod.",
-        "obtaining": "Em Explorers of Time, recrute em Apple Woods, andares 1–7; em Darkness, evolua Metapod."
+        "obtaining": "Em Explorers of Time, recrute em Apple Woods, andares 1–7; em Darkness, evolua Metapod.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-md-time-darkness.png",
+          "alt": "Retrato de Butterfree em Pokémon Mystery Dungeon: Explorers of Time / Darkness"
+        }
       },
       {
         "game": "Pokémon Mystery Dungeon: Explorers of Sky",
         "year": 2009,
         "category": "RPG de exploração",
         "description": "Recrute em Apple Woods, andares 1–7, ou evolua Metapod.",
-        "obtaining": "Recrute em Apple Woods, andares 1–7, ou evolua Metapod."
+        "obtaining": "Recrute em Apple Woods, andares 1–7, ou evolua Metapod.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-md-sky.png",
+          "alt": "Retrato de Butterfree em Pokémon Mystery Dungeon: Explorers of Sky"
+        }
       },
       {
         "game": "Pokémon Rumble",
         "year": 2009,
         "category": "Ação",
         "description": "Aparece em Silent Forest nos níveis de dificuldade Normal C, A e S.",
-        "obtaining": "Aparece em Silent Forest nos níveis de dificuldade Normal C, A e S."
+        "obtaining": "Aparece em Silent Forest nos níveis de dificuldade Normal C, A e S.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-rumble.png",
+          "alt": "Modelo do jogo de Butterfree em Pokémon Rumble"
+        }
       },
       {
         "game": "PokéPark Wii: Pikachu’s Adventure",
         "year": 2009,
         "category": "Aventura",
         "description": "Pode ser encontrado na Meadow Zone e participar da atração de Pelipper.",
-        "obtaining": "Pode ser encontrado na Meadow Zone e participar da atração de Pelipper."
+        "obtaining": "Pode ser encontrado na Meadow Zone e participar da atração de Pelipper.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-pokepark.png",
+          "alt": "Ícone do jogo de Butterfree em PokéPark Wii: Pikachu’s Adventure"
+        }
       },
       {
         "game": "Pokémon Rumble Blast",
@@ -23091,21 +23131,33 @@
         "year": 2014,
         "category": "Quebra-cabeça",
         "description": "Aparece no estágio 2 de Safari Jungle aos domingos.",
-        "obtaining": "Aparece no estágio 2 de Safari Jungle aos domingos."
+        "obtaining": "Aparece no estágio 2 de Safari Jungle aos domingos.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-battle-trozei.png",
+          "alt": "Ícone de quebra-cabeça de Butterfree em Pokémon Battle Trozei"
+        }
       },
       {
         "game": "Pokémon Shuffle",
         "year": 2015,
         "category": "Quebra-cabeça",
         "description": "Disponibilizado em Great Chance a Day; possui a habilidade Rock Shot.",
-        "obtaining": "Disponibilizado em Great Chance a Day; possui a habilidade Rock Shot."
+        "obtaining": "Disponibilizado em Great Chance a Day; possui a habilidade Rock Shot.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-shuffle.png",
+          "alt": "Ícone de quebra-cabeça de Butterfree em Pokémon Shuffle"
+        }
       },
       {
         "game": "Pokémon Picross",
         "year": 2015,
         "category": "Quebra-cabeça",
         "description": "Área 26, estágio 7; habilidade Hyper Scan.",
-        "obtaining": "Área 26, estágio 7; habilidade Hyper Scan."
+        "obtaining": "Área 26, estágio 7; habilidade Hyper Scan.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-picross.png",
+          "alt": "Sprite de Picross de Butterfree em Pokémon Picross"
+        }
       },
       {
         "game": "Pokémon Rumble World",
@@ -23119,21 +23171,33 @@
         "year": 2015,
         "category": "RPG de exploração",
         "description": "Conecte-se por meio da Connection Orb a partir de Tranquill.",
-        "obtaining": "Conecte-se por meio da Connection Orb a partir de Tranquill."
+        "obtaining": "Conecte-se por meio da Connection Orb a partir de Tranquill.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-smd.png",
+          "alt": "Retrato de Butterfree em Pokémon Super Mystery Dungeon"
+        }
       },
       {
         "game": "Pokémon GO",
         "year": 2016,
         "category": "Realidade aumentada",
         "description": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum.",
-        "obtaining": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum."
+        "obtaining": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-go.png",
+          "alt": "Ícone do jogo de Butterfree em Pokémon GO"
+        }
       },
       {
         "game": "Pokémon Quest",
         "year": 2018,
         "category": "RPG de ação",
         "description": "Evolua Metapod no nível 10.",
-        "obtaining": "Evolua Metapod no nível 10."
+        "obtaining": "Evolua Metapod no nível 10.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-quest.png",
+          "alt": "Modelo tridimensional de Butterfree em Pokémon Quest"
+        }
       },
       {
         "game": "Super Smash Bros. Ultimate",
@@ -23147,28 +23211,44 @@
         "year": 2019,
         "category": "Ação",
         "description": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020.",
-        "obtaining": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020."
+        "obtaining": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-rumble-rush.png",
+          "alt": "Modelo do jogo de Butterfree em Pokémon Rumble Rush"
+        }
       },
       {
         "game": "Pokémon Masters EX",
         "year": 2019,
         "category": "RPG de batalha",
         "description": "Pode integrar uma dupla com o protagonista por meio da linha de Caterpie obtida em ovos e evoluída.",
-        "obtaining": "Pode integrar uma dupla com o protagonista por meio da linha de Caterpie obtida em ovos e evoluída."
+        "obtaining": "Pode integrar uma dupla com o protagonista por meio da linha de Caterpie obtida em ovos e evoluída.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-masters.png",
+          "alt": "Ícone do jogo de Butterfree em Pokémon Masters EX"
+        }
       },
       {
         "game": "Pokémon Mystery Dungeon: Rescue Team DX",
         "year": 2020,
         "category": "RPG de exploração",
         "description": "Aparece em Pitfall Valley (andares 4–9), Remains Island como Pokémon desmaiado e Howling Forest como inimigo forte.",
-        "obtaining": "Aparece em Pitfall Valley (andares 4–9), Remains Island como Pokémon desmaiado e Howling Forest como inimigo forte."
+        "obtaining": "Aparece em Pitfall Valley (andares 4–9), Remains Island como Pokémon desmaiado e Howling Forest como inimigo forte.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-md-dx.png",
+          "alt": "Retrato de Butterfree em Pokémon Mystery Dungeon: Rescue Team DX"
+        }
       },
       {
         "game": "Pokémon Sleep",
         "year": 2023,
         "category": "Simulação",
         "description": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2.",
-        "obtaining": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2."
+        "obtaining": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-sleep.png",
+          "alt": "Arte do jogo de Butterfree em Pokémon Sleep"
+        }
       }
     ]
   },
