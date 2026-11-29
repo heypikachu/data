@@ -23172,7 +23172,11 @@
         "year": 2015,
         "category": "Ação",
         "description": "Pode ser encontrado em Pixie Glen, na área Fairy Land.",
-        "obtaining": "Pode ser encontrado em Pixie Glen, na área Fairy Land."
+        "obtaining": "Pode ser encontrado em Pixie Glen, na área Fairy Land.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-rumble-world.png",
+          "alt": "Ícone de Butterfree em Pokémon Rumble World"
+        }
       },
       {
         "game": "Pokémon Super Mystery Dungeon",
