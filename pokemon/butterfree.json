@@ -75,7 +75,8 @@
     "origin": [
       "Inspirado em borboletas, com metamorfose completa, olhos compostos, antenas, asas recobertas por escamas e hábito de buscar néctar.",
       "O nome provavelmente combina butterfly (borboleta) e free (livre).",
-      "Na forma Gigantamax, as asas brilham pela energia Gigantamax cristalizada em escamas tóxicas."
+      "Na forma Gigantamax, as asas brilham pela energia Gigantamax cristalizada em escamas tóxicas.",
+      "Seu corpo violeta, olhos compostos avermelhados, antenas sensíveis e asas escamosas remetem a características das borboletas adultas. As escamas repelem água e auxiliam na defesa; suas antenas detectam flores distantes."
     ],
     "curiosity": "Butterfree recebeu um aumento de 10 pontos no Ataque Especial na Geração VI, passando de 80 para 90. As fêmeas possuem marcas escuras adicionais na parte inferior das asas. A Butterfree rosa do anime não corresponde à coloração Shiny dos jogos."
   },
@@ -23002,6 +23003,13 @@
         "obtaining": "Evolua Metapod durante uma partida para registrar Butterfree."
       },
       {
+        "game": "Super Smash Bros.",
+        "year": 1999,
+        "category": "Luta / crossover",
+        "description": "Vários Butterfree voam ao fundo do cenário Saffron City.",
+        "obtaining": "Participação de cenário; não é personagem jogável."
+      },
+      {
         "game": "Pokémon Stadium 2",
         "year": 2000,
         "category": "Batalha",
@@ -23013,7 +23021,7 @@
         "year": 2003,
         "category": "Simulação",
         "description": "Pode ser observado na área Forest durante as explorações.",
-        "obtaining": "Pode ser encontrado na região de Viridian Forest."
+        "obtaining": "Pode ser observado na área Forest durante as explorações."
       },
       {
         "game": "Pokémon XD: Gale of Darkness",
@@ -23118,7 +23126,7 @@
         "year": 2016,
         "category": "Realidade aumentada",
         "description": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum.",
-        "obtaining": "Evolua Metapod com 50 doces de Caterpie. Distância de companheiro de 1 km. Possui variante brilhante e forma Gigantamax para Max Battles."
+        "obtaining": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum."
       },
       {
         "game": "Pokémon Quest",
@@ -23128,11 +23136,18 @@
         "obtaining": "Evolua Metapod no nível 10."
       },
       {
+        "game": "Super Smash Bros. Ultimate",
+        "year": 2018,
+        "category": "Luta / crossover",
+        "description": "Butterfree retorna como elemento de fundo no cenário Saffron City.",
+        "obtaining": "Participação de cenário; não é personagem jogável."
+      },
+      {
         "game": "Pokémon Rumble Rush",
         "year": 2019,
         "category": "Ação",
         "description": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020.",
-        "obtaining": "Disponível no tutorial e em Butterfree Sea durante o período de funcionamento do jogo."
+        "obtaining": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020."
       },
       {
         "game": "Pokémon Masters EX",
@@ -23153,7 +23168,7 @@
         "year": 2023,
         "category": "Simulação",
         "description": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2.",
-        "obtaining": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Aparece em Greengrass Isle a partir de Ultra 5 e Old Gold Power Plant a partir de Great 3."
+        "obtaining": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2."
       }
     ]
   },
@@ -23167,10 +23182,10 @@
         "season_reference": 1,
         "season": "Liga Índigo",
         "title_en": "Ash Catches a Pokémon",
-        "title_ja": "ポケモンゲットだぜ！",
+        "title_ja": "ポケモン ゲットだぜ！",
         "title_pt": "Ash Pega um Pokémon",
         "appearance": "Imaginação",
-        "description": "A evolução final de Caterpie é imaginada por Ash."
+        "description": "Caterpie de Ash imagina sua forma final, Butterfree."
       },
       {
         "episode_code": "EP004",
@@ -23327,6 +23342,28 @@
         "description": "Happy aparece com Ritchie na fase final da Liga Índigo."
       },
       {
+        "episode_code": "EP132",
+        "jp_number": 132,
+        "season_reference": 3,
+        "season": "A Jornada Johto",
+        "title_en": "For Crying Out Loud",
+        "title_ja": "なきむしマリル！",
+        "title_pt": "Marill Chorão",
+        "appearance": "Aparição",
+        "description": "Vários exemplares brincam com Marill de Wilhomena."
+      },
+      {
+        "episode_code": "EP207",
+        "jp_number": 207,
+        "season_reference": 4,
+        "season": "Campeões da Liga Johto",
+        "title_en": "Got Miltank?",
+        "title_ja": "せいぼミルタンク！さばくのひみつ！",
+        "title_pt": "A Miltank",
+        "appearance": "Aparição",
+        "description": "Reside em um oásis frequentado por Pokémon."
+      },
+      {
         "episode_code": "AG142",
         "jp_number": 416,
         "season_reference": 8,
@@ -23334,8 +23371,8 @@
         "title_en": "Caterpie's Big Dilemma",
         "title_ja": "進化！その神秘と奇跡！！",
         "title_pt": "O Grande Dilema de Caterpie",
-        "appearance": "Butterfree de Xander",
-        "description": "O Caterpie de Xander passa por uma transformação de tamanho anormal e chega à forma final, Butterfree."
+        "appearance": "Butterfree de Zander",
+        "description": "Após crescer de forma anormal, o Metapod de Zander evolui para perseguir a Equipe Rocket e retorna ao tamanho normal ao fim da aventura."
       },
       {
         "episode_code": "AG151",
@@ -23346,7 +23383,18 @@
         "title_ja": "",
         "title_pt": "Guerreiro de Fim de Semana",
         "appearance": "Butterfree de Jeremy",
-        "description": "Jeremy utiliza Butterfree em uma competição Pokémon."
+        "description": "Jeremy apresenta Butterfree na etapa de exibição do concurso de Silver Town."
+      },
+      {
+        "episode_code": "AG155",
+        "jp_number": 429,
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "The Green Guardian",
+        "title_ja": "ポケモンレンジャー登場！セレビィ救出作戦！",
+        "title_pt": "Guardião Verde",
+        "appearance": "Aparição",
+        "description": "Aparece na aventura com Celebi."
       },
       {
         "episode_code": "AG182",
@@ -23360,10 +23408,43 @@
         "description": "Solidad utiliza Butterfree durante o Grande Festival de Kanto."
       },
       {
+        "episode_code": "AG187",
+        "jp_number": 461,
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "The Unbeatable Lightness of Seeing!",
+        "title_ja": "ハルカVSシュウ！ライバルよ永遠に！！",
+        "title_pt": "A Incrível Leveza de Ver!",
+        "appearance": "Butterfree de Drew",
+        "description": "Drew utiliza Butterfree com Roselia e vence May, que luta com Combusken e Beautifly."
+      },
+      {
+        "episode_code": "DP064",
+        "jp_number": 530,
+        "season_reference": 11,
+        "season": "Dimensão de Batalha",
+        "title_en": "Riding the Winds of Change!",
+        "title_ja": "グライオンとグライガー！風の迷路をぬけて！",
+        "title_pt": "Os Ventos da Mudança!",
+        "appearance": "Aparição",
+        "description": "Ajuda Officer Jenny e Nurse Joy a afastar Gligar da cidade usando o vento."
+      },
+      {
+        "episode_code": "DP072",
+        "jp_number": 538,
+        "season_reference": 11,
+        "season": "Dimensão de Batalha",
+        "title_en": "Pokémon Ranger and the Kidnapped Riolu! Part 2",
+        "title_ja": "ポケモンレンジャー！波導のリオル！！(後編)",
+        "title_pt": "O Patrulheiro Pokémon e o Riolu sequestrado! Segunda Parte",
+        "appearance": "Aparição",
+        "description": "Dois exemplares aparecem na continuação."
+      },
+      {
         "episode_code": "BW130",
-        "jp_number": 130,
+        "jp_number": 787,
         "season_reference": 16,
-        "season": "Preto e Branco: Aventuras em Unova e Mais Além",
+        "season": "Aventuras em Unova e Mais Além",
         "title_en": "Butterfree and Me!",
         "title_ja": "サトシとバタフリー！また会う日まで！！",
         "title_pt": "Butterfree e Eu!",
@@ -23371,13 +23452,101 @@
         "description": "Ash recorda seu Butterfree e auxilia um Caterpie selvagem a evoluir antes da partida de um grupo de Butterfree."
       },
       {
-        "episode_code": "JN006",
-        "jp_number": 6,
+        "episode_code": "XY121",
+        "jp_number": 920,
+        "season_reference": 19,
+        "season": "XYZ",
+        "title_en": "Seeing the Forest for the Trees!",
+        "title_ja": "迷いの森…進化の夜明け！",
+        "title_pt": "Vendo a Floresta Além das Árvores!",
+        "appearance": "Aparição",
+        "description": "Aparece em flashback."
+      },
+      {
+        "episode_code": "SM008",
+        "jp_number": 947,
+        "season_reference": 20,
+        "season": "Sol e Lua",
+        "title_en": "Lillie's Egg-xhilarating Challenge!",
+        "title_ja": "タマゴ係はだ～れだ？",
+        "title_pt": "O Desafio de Lillie com o Ovo!",
+        "appearance": "Aparição",
+        "description": "Recebe alimento ao passar pela varanda de Lillie."
+      },
+      {
+        "episode_code": "SM027",
+        "jp_number": 966,
+        "season_reference": 20,
+        "season": "Sol e Lua",
+        "title_en": "A Glaring Rivalry!",
+        "title_ja": "出でよ！紅き眼差しルガルガン！！",
+        "title_pt": "Uma rivalidade de olhares!",
+        "appearance": "Aparição",
+        "description": "Reaparece o Butterfree que visitou Lillie."
+      },
+      {
+        "episode_code": "SM029",
+        "jp_number": 968,
+        "season_reference": 20,
+        "season": "Sol e Lua",
+        "title_en": "Lulled to La-La Land!",
+        "title_ja": "ネマシュの森であなたも寝ましゅ？",
+        "title_pt": "Embalados para o Mundo dos Sonhos!",
+        "appearance": "Aparição",
+        "description": "Dois exemplares aparecem em flashback."
+      },
+      {
+        "episode_code": "SM042",
+        "jp_number": 981,
+        "season_reference": 20,
+        "season": "Sol e Lua",
+        "title_en": "Alola, Kanto!",
+        "title_ja": "カントーでアローラ！タケシとカスミ！！",
+        "title_pt": "Alola, Kanto!",
+        "appearance": "Aparição",
+        "description": "Quatro Butterfree selvagens aparecem; o exemplar de Ash é lembrado."
+      },
+      {
+        "episode_code": "SM059",
+        "jp_number": 998,
+        "season_reference": 21,
+        "season": "Ultra-Aventuras",
+        "title_en": "Tasting the Bitter with the Sweet!",
+        "title_ja": "マオとスイレン、にがあまメモリーズ！",
+        "title_pt": "Saboreando o Amargo e o Doce!",
+        "appearance": "Aparição",
+        "description": "Três exemplares são vistos em uma fantasia."
+      },
+      {
+        "episode_code": "JN001",
+        "jp_number": 1086,
         "season_reference": 23,
-        "season": "Jornadas Pokémon",
+        "season": "Jornadas",
+        "title_en": "Enter Pikachu!",
+        "title_ja": "ピカチュウ誕生！",
+        "title_pt": "A Chegada de Pikachu!",
+        "appearance": "Aparição",
+        "description": "Vários exemplares são vistos em flashback."
+      },
+      {
+        "episode_code": "JN002",
+        "jp_number": 1087,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Legend? Go! Friends? Go!",
+        "title_ja": "サトシとゴウ、ルギアでゴー！",
+        "title_pt": "Lendário? Sim! Amigos? Sim!",
+        "appearance": "Aparição",
+        "description": "Vários exemplares aparecem, dois em um holograma."
+      },
+      {
+        "episode_code": "JN006",
+        "jp_number": 1091,
+        "season_reference": 23,
+        "season": "Jornadas",
         "title_en": "Working My Way Back to Mew!",
         "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
-        "title_pt": "Não desistirei de Mew!",
+        "title_pt": "Não Desistirei de Mew!",
         "appearance": "Butterfree de Goh",
         "description": "Goh captura um Butterfree durante a visita à floresta de Kanto."
       },
@@ -23435,6 +23604,17 @@
         "title_pt": "Procurando em um Dia de Neve!",
         "appearance": "Butterfree de Goh",
         "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN021",
+        "jp_number": 1106,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Caring for a Mystery!",
+        "title_ja": "とどけ波導！サトシと不思議なタマゴ！！",
+        "title_pt": "Cuidando de um Mistério!",
+        "appearance": "Aparição",
+        "description": "Enfrenta Riolu selvagem após ser atacado."
       },
       {
         "episode_code": "JN023",
@@ -23602,15 +23782,59 @@
         "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
       },
       {
-        "episode_code": "JN136",
-        "jp_number": 136,
+        "episode_code": "JN120",
+        "jp_number": 1205,
         "season_reference": 25,
-        "season": "Jornadas Supremas Pokémon",
+        "season": "Jornadas Supremas",
+        "title_en": "Infinite Possibilities!",
+        "title_ja": "コハルとイーブイ、可能性は無限大！",
+        "title_pt": "Possibilidades Infinitas!",
+        "appearance": "Aparição",
+        "description": "Três exemplares aparecem durante o episódio."
+      },
+      {
+        "episode_code": "JN135",
+        "jp_number": 1220,
+        "season_reference": 25,
+        "season": "Jornadas Supremas",
+        "title_en": "Heroes Unite!",
+        "title_ja": "ポケモン！きみにあえてよかった！",
+        "title_pt": "Heróis Unidos!",
+        "appearance": "Aparição",
+        "description": "Metapod evoluem em Butterfree; Ash também imagina seu antigo companheiro."
+      },
+      {
+        "episode_code": "JN136",
+        "jp_number": 1221,
+        "season_reference": 25,
+        "season": "Jornadas Supremas",
         "title_en": "This Could Be the Start of Something Big!",
         "title_ja": "サトシとゴウ！あらたなる旅立ち！！",
         "title_pt": "Esse pode ser o começo de uma coisa maior!",
         "appearance": "Butterfree de Ash",
         "description": "Ash reencontra seu Butterfree e a Butterfree rosa."
+      },
+      {
+        "episode_code": "JN147",
+        "jp_number": 1232,
+        "season_reference": 25,
+        "season": "Jornadas Supremas",
+        "title_en": "The Rainbow and the Pokémon Master!",
+        "title_ja": "虹とポケモンマスター！",
+        "title_pt": "O Arco-Íris e o Mestre Pokémon!",
+        "appearance": "Aparição",
+        "description": "Aparece no último episódio da jornada de Ash."
+      },
+      {
+        "episode_code": "HZ089",
+        "jp_number": 1321,
+        "season_reference": 27,
+        "season": "Horizontes Pokémon",
+        "title_en": "Where the Adventure Leads",
+        "title_ja": "冒険の先に",
+        "title_pt": "Aonde a Aventura Leva",
+        "appearance": "Butterfree de estudante",
+        "description": "Um estudante possui um Butterfree."
       }
     ],
     "films": [
@@ -23741,6 +23965,27 @@
         "year": 2021,
         "appearance": "Wait for Me, Magikarp!",
         "description": "Butterfree aparece no curta protagonizado por Magikarp."
+      },
+      {
+        "title_en": "Summer Days with Wartortle",
+        "title_pt": "Dias de Verão com Wartortle",
+        "year": 2024,
+        "appearance": "POKÉTOON",
+        "description": "Um Butterfree aparece no curta protagonizado por Wartortle."
+      },
+      {
+        "title_en": "Pokémon Evolutions – The Show",
+        "title_pt": "Pokémon Evolutions – O Espetáculo",
+        "year": 2021,
+        "appearance": "Série animada",
+        "description": "Butterfree contribui com efeitos especiais durante a apresentação das Kimono Girls."
+      },
+      {
+        "title_en": "Pokémon Evolutions – The Discovery",
+        "title_pt": "Pokémon Evolutions – A Descoberta",
+        "year": 2021,
+        "appearance": "Série animada",
+        "description": "Butterfree é visto numa imagem imaginada de uma floresta de Kanto."
       }
     ],
     "manga": [
@@ -23838,12 +24083,42 @@
         "title_en": "Pokémon Journeys: The Series",
         "appearance": "Caring for a Mystery!",
         "description": "Butterfree aparece na adaptação do anime."
+      },
+      {
+        "title_en": "Pokémon Adventures",
+        "appearance": "Ooh Shiny!! Legendary Equipment",
+        "description": "Butterfree aparece em um flashback."
+      },
+      {
+        "title_en": "Pokémon Adventures",
+        "appearance": "Rumble!! The Darkest Day Returns",
+        "description": "Butterfree está entre os Pokémon que assumem inesperadamente a forma Gigantamax."
+      },
+      {
+        "title_en": "Pokémon: Yeah! I Got Pokémon!",
+        "appearance": "Shu and Pikachu's Debut!",
+        "description": "Vários exemplares aparecem na estreia de Shu e Pikachu."
+      },
+      {
+        "title_en": "Pokémon: Yeah! I Got Pokémon!",
+        "appearance": "GDZ23",
+        "description": "Um exemplar aparece no capítulo."
+      },
+      {
+        "title_en": "Pokémon: Yeah! I Got Pokémon!",
+        "appearance": "GDZ48",
+        "description": "Um exemplar aparece no capítulo."
+      },
+      {
+        "title_en": "Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon",
+        "appearance": "Mangá",
+        "description": "Butterfree aparece nesta adaptação centrada no Pokéathlon."
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "2026-11-29",
-    "notes": "Revisão incremental da ficha preexistente: mantidas as 36 edições e todas as listas de golpes; corrigida a precisão histórica de Mimic na geração I, ampliadas as formas, os encontros de Johto, trocas e métodos históricos de migração, participações no anime, filmes e informações de spin-offs. Títulos em português adicionados sem localização oficial confirmada são traduções editoriais; títulos japoneses não confirmados permanecem em branco. Auditoria ainda parcial: falta conferência individual integral de golpes, distribuições, títulos, mangás, cenas e ícones; pegada visual não validada."
+    "notes": "Revisão incremental da ficha preexistente: mantidas as 36 edições e todas as listas de golpes; corrigida a precisão histórica de Mimic na geração I, ampliadas as formas, os encontros de Johto, trocas e métodos históricos de migração, participações no anime, filmes e informações de spin-offs. Títulos em português adicionados sem localização oficial confirmada são traduções editoriais; títulos japoneses não confirmados permanecem em branco. Auditoria ainda parcial: falta conferência individual integral de golpes, distribuições, títulos, mangás, cenas e ícones; pegada visual não validada. Segunda revisão: ampliados os registros de anime com metadados reaproveitados das fichas oficiais existentes, acrescentados Pokémon Evolutions, POKÉTOON, mangás e participações em Super Smash Bros. Os dados novos e preexistentes ainda não equivalem a uma auditoria exaustiva."
   }
 }
