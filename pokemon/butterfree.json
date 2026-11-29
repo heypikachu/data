@@ -23839,64 +23839,104 @@
     ],
     "films": [
       {
-        "title_en": "Pokémon: The Movie 2000",
+        "title_en": "The Power of One",
         "year": 1999,
         "title_pt": "Pokémon 2: O Poder de Um",
-        "description": "Butterfree aparece entre os Pokémon que reagem ao desequilíbrio climático."
+        "description": "Diversos Butterfree aparecem na abertura; outros percebem o desequilíbrio ambiental provocado por Lawrence III.",
+        "code": "M02",
+        "title_ja": "劇場版ポケットモンスター 幻のポケモン ルギア爆誕",
+        "category": "Abertura e Pokémon selvagens",
+        "title": "Pokémon 2: O Poder de Um"
       },
       {
         "title_en": "Spell of the Unown: Entei",
         "title_pt": "Pokémon 3: O Feitiço dos Unown",
         "year": 2000,
-        "description": "Lisa utiliza Butterfree em uma batalha contra o Bulbasaur de Ash."
+        "description": "Lisa usa Butterfree contra o Bulbasaur de Ash durante a batalha entre os treinadores.",
+        "code": "M03",
+        "title_ja": "劇場版ポケットモンスター 結晶塔の帝王 ENTEI",
+        "category": "Butterfree de Lisa",
+        "title": "Pokémon 3: O Feitiço dos Unown"
       },
       {
-        "title_en": "Pokémon 4Ever",
+        "title_en": "Celebi: The Voice of the Forest",
         "year": 2001,
         "title_pt": "Pokémon 4: Viajantes do Tempo",
-        "description": "Butterfree aparece na apresentação do mundo Pokémon."
+        "description": "Vários Butterfree aparecem na abertura. Ash e Sam também testemunham a evolução de Metapod na floresta.",
+        "code": "M04",
+        "title_ja": "劇場版ポケットモンスター セレビィ 時を超えた遭遇",
+        "category": "Abertura e Pokémon selvagens",
+        "title": "Pokémon 4: Viajantes do Tempo"
       },
       {
         "title_en": "Pokémon Heroes: Latios & Latias",
         "year": 2002,
         "title_pt": "Heróis Pokémon: Latios e Latias",
-        "description": "Aparece na introdução do filme."
+        "description": "Diversos Butterfree aparecem na sequência de abertura do filme.",
+        "code": "M05",
+        "title_ja": "劇場版ポケットモンスター 水の都の護神 ラティアスとラティオス",
+        "category": "Abertura",
+        "title": "Heróis Pokémon: Latios e Latias"
       },
       {
         "title_en": "Destiny Deoxys",
         "year": 2004,
         "title_pt": "Pokémon: Alma Gêmea",
-        "description": "Aparece na apresentação inicial do mundo Pokémon."
+        "description": "Vários Butterfree são mostrados na apresentação inicial do mundo Pokémon.",
+        "code": "M07",
+        "title_ja": "劇場版ポケットモンスター アドバンスジェネレーション 裂空の訪問者 デオキシス",
+        "category": "Abertura",
+        "title": "Pokémon: Alma Gêmea"
       },
       {
         "title_en": "Giratina and the Sky Warrior",
         "year": 2008,
         "title_pt": "Giratina e o Cavaleiro do Céu",
-        "description": "Aparece na apresentação do mundo Pokémon."
+        "description": "Vários exemplares aparecem na sequência de abertura.",
+        "code": "M11",
+        "title_ja": "劇場版ポケットモンスター ダイヤモンド＆パール ギラティナと氷空の花束 シェイミ",
+        "category": "Abertura",
+        "title": "Giratina e o Cavaleiro do Céu"
       },
       {
         "title_en": "Genesect and the Legend Awakened",
         "year": 2013,
         "title_pt": "Genesect e a Lenda Revelada",
-        "description": "Butterfree aparece entre os Pokémon do Pokémon Hills."
+        "description": "Butterfree habitam Pokémon Hills, o parque que serve de refúgio aos Pokémon na cidade.",
+        "code": "M16",
+        "title_ja": "劇場版ポケットモンスター ベストウイッシュ 神速のゲノセクト ミュウツー覚醒",
+        "category": "Pokémon selvagem",
+        "title": "Genesect e a Lenda Revelada"
       },
       {
         "title_en": "I Choose You!",
         "year": 2017,
         "title_pt": "Pokémon, o Filme: Eu Escolho Você!",
-        "description": "Na continuidade alternativa, o Butterfree de Ash evolui e parte com uma Butterfree rosa."
+        "description": "Na continuidade alternativa, Metapod de Ash evolui para Butterfree. Mais tarde, junta-se a outros exemplares na cerimônia de acasalamento e parte com uma Butterfree rosa.",
+        "code": "M20",
+        "title_ja": "劇場版ポケットモンスター キミにきめた！",
+        "category": "Butterfree de Ash",
+        "title": "Pokémon, o Filme: Eu Escolho Você!"
       },
       {
-        "title_en": "Pokémon the Movie: The Power of Us",
+        "title_en": "The Power of Us",
         "title_pt": "Pokémon, o Filme: O Poder de Todos",
         "year": 2018,
-        "description": "Um Butterfree de um treinador aparece em Fula City."
+        "description": "Um Butterfree acompanhado de seu treinador aparece durante os acontecimentos em Fula City.",
+        "code": "M21",
+        "title_ja": "劇場版ポケットモンスター みんなの物語",
+        "category": "Pokémon de treinador",
+        "title": "Pokémon, o Filme: O Poder de Todos"
       },
       {
         "title_en": "Secrets of the Jungle",
         "year": 2020,
         "title_pt": "Pokémon, o Filme: Segredos da Selva",
-        "description": "Aparece entre os Pokémon da floresta."
+        "description": "Registro anterior de Butterfree na floresta; a cena específica ainda precisa de confirmação.",
+        "code": "M23",
+        "title_ja": "劇場版ポケットモンスター ココ",
+        "category": "Participação em revisão",
+        "title": "Pokémon, o Filme: Segredos da Selva"
       }
     ],
     "animations": [
@@ -23990,129 +24030,344 @@
     ],
     "manga": [
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "The Might of... Metapod?!",
-        "description": "Kitty, o Metapod de Yellow, evolui para Butterfree."
+        "title_en": "The Might of... Metapod?!",
+        "appearance": "Kitty de Yellow",
+        "description": "Durante o confronto contra Lance, Kitty passa pela evolução de Caterpie a Metapod e finalmente torna-se Butterfree.",
+        "series": "Pokémon Adventures",
+        "code": "PS089",
+        "chapter": 89,
+        "title_pt": "O Poder de... Metapod?!",
+        "title_ja": "VS トランセル",
+        "category": "Yellow",
+        "title": "Pokémon Adventures — O Poder de... Metapod?!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Just a Spearow Carrier",
-        "description": "Um Butterfree de Wilton aparece neste capítulo."
+        "title_en": "Just a Spearow Carrier",
+        "appearance": "Butterfree de Wilton",
+        "description": "Estreia do Butterfree do pescador Wilton, tio de Yellow. O Pokémon também é usado como meio de transporte aéreo.",
+        "series": "Pokémon Adventures",
+        "code": "PS039",
+        "chapter": 39,
+        "title_pt": "Apenas um Mensageiro Spearow",
+        "title_ja": "VS オニスズメ",
+        "category": "Red, Green & Blue",
+        "title": "Pokémon Adventures — Apenas um Mensageiro Spearow",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "The Last Battle XIII",
-        "description": "Um Butterfree é enviado para participar da luta em Ilex Forest."
+        "title_en": "The Last Battle XIII",
+        "appearance": "Pokémon participante da batalha",
+        "description": "Butterfree integra o grupo de Pokémon enviado ao combate em Ilex Forest.",
+        "series": "Pokémon Adventures",
+        "code": "PS179",
+        "chapter": 179,
+        "title_pt": "A Batalha Final XIII",
+        "title_ja": "最終決戦 XIII",
+        "category": "Gold, Silver & Crystal",
+        "title": "Pokémon Adventures — A Batalha Final XIII",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 14
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Wake Up—You’re Snorlax!",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Wake Up—You're Snorlax!",
+        "appearance": "Pokémon selvagem",
+        "description": "Primeira aparição de Butterfree no mangá: recebe uma descarga elétrica de Pika, de Red, em uma floresta.",
+        "series": "Pokémon Adventures",
+        "code": "PS012",
+        "chapter": 12,
+        "title_pt": "Acorde, Snorlax!",
+        "title_ja": "VS カビゴン",
+        "category": "Red, Green & Blue",
+        "title": "Pokémon Adventures — Acorde, Snorlax!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Out-Odding Oddish",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Out-Odding Oddish",
+        "appearance": "Pokémon de treinador",
+        "description": "Um participante do Pokéathlon aparece acompanhado de seu Butterfree no Pokéathlon Dome.",
+        "series": "Pokémon Adventures",
+        "code": "PS442",
+        "chapter": 442,
+        "title_pt": "Superando Oddish",
+        "title_ja": "VS ナゾノクサ — 挑戦 ポケスロン！",
+        "category": "HeartGold & SoulSilver",
+        "title": "Pokémon Adventures — Superando Oddish",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 41
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Weavile Wobbles But It Won’t Fall Down",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Weavile Wobbles But It Won't Fall Down",
+        "appearance": "Pokémon de treinador",
+        "description": "Um treinador aparece com Butterfree na Safari Zone.",
+        "series": "Pokémon Adventures",
+        "code": "PS446",
+        "chapter": 446,
+        "title_pt": "Weavile Cambaleia, mas Não Cai",
+        "title_ja": "VS マニューラ — サファリゾーンの戦い！",
+        "category": "HeartGold & SoulSilver",
+        "title": "Pokémon Adventures — Weavile Cambaleia, mas Não Cai",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 41
       },
       {
-        "title_en": "Pokémon Adventures",
+        "title_en": "Dream World",
         "appearance": "Dream World",
-        "description": "Butterfree aparece no contexto do Dream World."
+        "description": "Butterfree é visto durante a sequência relacionada ao Dream World.",
+        "series": "Pokémon Adventures",
+        "code": "PS544",
+        "chapter": 544,
+        "title_pt": "Mundo dos Sonhos",
+        "title_ja": "VS ブラックキュレム",
+        "category": "Black 2 & White 2",
+        "title": "Pokémon Adventures — Mundo dos Sonhos",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 54
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Zap!! A Rising Beam of Light",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Zap!! A Rising Beam of Light",
+        "appearance": "Pokémon selvagem",
+        "description": "Um Butterfree selvagem aparece na Wild Area de Galar.",
+        "series": "Pokémon Adventures",
+        "code": "PASS04",
+        "chapter": 4,
+        "title_pt": "Um Feixe de Luz se Eleva!",
+        "title_ja": "ホワホワ！！あがる光柱",
+        "category": "Sword & Shield",
+        "title": "Pokémon Adventures — Um Feixe de Luz se Eleva!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "The Electric Tale of Pikachu",
-        "appearance": "Play Misty for Me",
-        "description": "Butterfree aparece na adaptação da jornada de Ash."
+        "title_en": "Play Misty For Me",
+        "appearance": "Butterfree de Ash",
+        "description": "O Metapod de Ash evolui para Butterfree durante a batalha de ginásio contra Misty.",
+        "series": "The Electric Tale of Pikachu",
+        "code": "ET02",
+        "chapter": 2,
+        "title_pt": "Misty",
+        "title_ja": "カスミ",
+        "category": "The Electric Tale of Pikachu",
+        "title": "The Electric Tale of Pikachu — Misty",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "The Electric Tale of Pikachu",
-        "appearance": "Pikachu’s Excellent Adventure",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Pikachu's Excellent Adventure",
+        "appearance": "Pokémon sob os cuidados de Melanie",
+        "description": "Melanie cuida de três Butterfree, junto de outros Pokémon.",
+        "series": "The Electric Tale of Pikachu",
+        "code": "ET07",
+        "chapter": 7,
+        "title_pt": "A Excelente Aventura de Pikachu",
+        "title_ja": "ピカチュウエレキ旅",
+        "category": "The Electric Tale of Pikachu",
+        "title": "The Electric Tale of Pikachu — A Excelente Aventura de Pikachu",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon Pocket Monsters",
-        "appearance": "Catch That Pokémon Thief!!",
-        "description": "Aparição de Butterfree nesta história."
+        "title_en": "Catch That Pokémon Thief!!",
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece na história em que Red e Clefairy se envolvem na busca pelo ladrão.",
+        "series": "Pokémon Pocket Monsters",
+        "code": "PM008",
+        "chapter": 8,
+        "title_pt": "Capture o Pokémon Ladrão!",
+        "title_ja": "強盗ポケモンをつかまえろ！！",
+        "category": "Pokémon Pocket Monsters",
+        "title": "Pokémon Pocket Monsters — Capture o Pokémon Ladrão!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 2
       },
       {
-        "title_en": "Pokémon Pocket Monsters",
-        "appearance": "Pikachu’s Birthday Party",
-        "description": "Butterfree aparece na história da festa."
+        "title_en": "Pikachu's Birthday Party",
+        "appearance": "Participação breve",
+        "description": "Butterfree é mostrado durante a história centrada no aniversário de Pikachu.",
+        "series": "Pokémon Pocket Monsters",
+        "code": "PM051",
+        "chapter": 51,
+        "title_pt": "A Festa de Aniversário de Pikachu",
+        "title_ja": "ピカチュウの誕生会",
+        "category": "Pokémon Pocket Monsters",
+        "title": "Pokémon Pocket Monsters — A Festa de Aniversário de Pikachu",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 7
       },
       {
-        "title_en": "Pokémon Pocket Monsters",
-        "appearance": "Pokémon Hair Salon Opens!!",
-        "description": "Aparição de Butterfree nesta história."
+        "title_en": "Pokémon Hair Salon Opens!!",
+        "appearance": "Butterfree de Giovanni",
+        "description": "Giovanni possui um Butterfree e o utiliza no salão de cabeleireiro que abriu.",
+        "series": "Pokémon Pocket Monsters",
+        "code": "PM077",
+        "chapter": 77,
+        "title_pt": "Inauguração do Salão de Beleza Pokémon!",
+        "title_ja": "開店！！　ポケモン美容院",
+        "category": "Pokémon Pocket Monsters",
+        "title": "Pokémon Pocket Monsters — Inauguração do Salão de Beleza Pokémon!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 10
       },
       {
-        "title_en": "Pokémon Gold & Silver: The Golden Boys",
-        "appearance": "Falkner the Bird Keeper’s Challenge",
-        "description": "Butterfree aparece durante a aventura."
+        "title_en": "Falkner, the Bird Keeper's Challenge!!",
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece na aventura de Gold relacionada ao líder de ginásio Falkner.",
+        "series": "Pokémon Gold & Silver: The Golden Boys",
+        "code": "GB02",
+        "chapter": 2,
+        "title_pt": "O Desafio de Falkner, o Criador de Aves!",
+        "title_ja": "挑戦、鳥使い・ハヤト!!",
+        "category": "The Golden Boys",
+        "title": "Pokémon Gold & Silver: The Golden Boys — O Desafio de Falkner, o Criador de Aves!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "Pokémon Gold & Silver: The Golden Boys",
-        "appearance": "Let’s Aim for the Goal!",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Let's Aim for the Goal!!",
+        "appearance": "Participação breve",
+        "description": "Butterfree é registrado no capítulo centrado em uma disputa de basquete.",
+        "series": "Pokémon Gold & Silver: The Golden Boys",
+        "code": "GB04",
+        "chapter": 4,
+        "title_pt": "Vamos Alcançar o Objetivo!",
+        "title_ja": "バスケでゲットだぜ!!",
+        "category": "The Golden Boys",
+        "title": "Pokémon Gold & Silver: The Golden Boys — Vamos Alcançar o Objetivo!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "How I Became a Pokémon Card",
-        "appearance": "PW10",
-        "description": "Butterfree aparece na história de Midori."
+        "title_en": "The Pokémon Trainer and His Butterfree",
+        "appearance": "Butterfree de Midori",
+        "description": "Estreia do Butterfree pertencente a Midori, personagem desta história.",
+        "series": "How I Became a Pokémon Card",
+        "code": "PW10",
+        "chapter": 10,
+        "title_pt": "O Treinador Pokémon e seu Butterfree",
+        "title_ja": "ポケモントレーナーとバタフリー",
+        "category": "How I Became a Pokémon Card",
+        "title": "How I Became a Pokémon Card — O Treinador Pokémon e seu Butterfree",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon Journeys: The Series",
-        "appearance": "Legend? Check! Friends? Check!",
-        "description": "Butterfree aparece na adaptação do anime."
+        "title_en": "Legend? Check! Friends? Check!",
+        "appearance": "Participação breve",
+        "description": "Diversos Butterfree aparecem na adaptação em mangá da jornada de Ash e Goh.",
+        "series": "Pokémon Journeys: The Series",
+        "code": "JNM01",
+        "chapter": 1,
+        "title_pt": "Lendário? Sim! Amigos? Sim!",
+        "title_ja": "サトシとゴウ、ルギアでゴー！",
+        "category": "Pokémon Journeys",
+        "title": "Pokémon Journeys: The Series — Lendário? Sim! Amigos? Sim!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "Pokémon Journeys: The Series",
-        "appearance": "Battle Frontier Challenge: Flute Cup!",
-        "description": "Aparição de Butterfree neste capítulo."
+        "title_en": "Battle Frontier Challenge: The Flute Cup!",
+        "appearance": "Butterfree de Goh",
+        "description": "Goh captura Butterfree, que passa a fazer parte de sua coleção.",
+        "series": "Pokémon Journeys: The Series",
+        "code": "JNM03",
+        "chapter": 3,
+        "title_pt": "Desafio da Batalha da Fronteira: A Copa da Flauta!",
+        "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
+        "category": "Pokémon Journeys",
+        "title": "Pokémon Journeys: The Series — Desafio da Batalha da Fronteira: A Copa da Flauta!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "Pokémon Journeys: The Series",
-        "appearance": "Caring for a Mystery!",
-        "description": "Butterfree aparece na adaptação do anime."
+        "title_en": "Caring for a Mystery!",
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece na adaptação da história do misterioso ovo de Pokémon de Ash.",
+        "series": "Pokémon Journeys: The Series",
+        "code": "JNM08",
+        "chapter": 8,
+        "title_pt": "Cuidando de um Mistério!",
+        "title_ja": "とどけ波導！サトシと不思議なタマゴ！！",
+        "category": "Pokémon Journeys",
+        "title": "Pokémon Journeys: The Series — Cuidando de um Mistério!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 2
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Ooh Shiny!! Legendary Equipment",
-        "description": "Butterfree aparece em um flashback."
+        "title_en": "Ooh Shiny!! Legendary Equipment",
+        "appearance": "Flashback",
+        "description": "Butterfree aparece em uma lembrança durante os acontecimentos do capítulo.",
+        "series": "Pokémon Adventures",
+        "code": "PASS05",
+        "chapter": 5,
+        "title_pt": "Brilhante! Equipamento Lendário",
+        "title_ja": "ピカピカ！！伝説の身具",
+        "category": "Sword & Shield",
+        "title": "Pokémon Adventures — Brilhante! Equipamento Lendário",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon Adventures",
-        "appearance": "Rumble!! The Darkest Day Returns",
-        "description": "Butterfree está entre os Pokémon que assumem inesperadamente a forma Gigantamax."
+        "title_en": "Rumble!! The Darkest Day Returns",
+        "appearance": "Butterfree Gigantamax",
+        "description": "Butterfree assume a forma Gigantamax na Crown Tundra em meio ao retorno do Darkest Day.",
+        "series": "Pokémon Adventures",
+        "code": "PASS40",
+        "chapter": 40,
+        "title_pt": "O Retorno do Darkest Day!",
+        "title_ja": "ゴロゴロ！！ブラックナイト再び",
+        "category": "Sword & Shield",
+        "title": "Pokémon Adventures — O Retorno do Darkest Day!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       },
       {
-        "title_en": "Pokémon: Yeah! I Got Pokémon!",
-        "appearance": "Shu and Pikachu's Debut!",
-        "description": "Vários exemplares aparecem na estreia de Shu e Pikachu."
+        "title_en": "Shu and Pikachu's Debut!",
+        "appearance": "Participação breve",
+        "description": "Vários Butterfree aparecem no capítulo de estreia da série.",
+        "series": "Pokémon: Yeah! I Got Pokémon!",
+        "code": "GDZ01",
+        "chapter": 1,
+        "title_pt": "A Estreia de Shu e Pikachu!",
+        "title_ja": "シュウ&ピカチュウ登場!",
+        "category": "Pokémon: Yeah! I Got Pokémon!",
+        "title": "Pokémon: Yeah! I Got Pokémon! — A Estreia de Shu e Pikachu!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 1
       },
       {
-        "title_en": "Pokémon: Yeah! I Got Pokémon!",
-        "appearance": "GDZ23",
-        "description": "Um exemplar aparece no capítulo."
+        "title_en": "Shu's Christmas",
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece na história natalina de Shu.",
+        "series": "Pokémon: Yeah! I Got Pokémon!",
+        "code": "GDZ23",
+        "chapter": 23,
+        "title_pt": "O Natal de Shu",
+        "title_ja": "シュウのクリスマス",
+        "category": "Pokémon: Yeah! I Got Pokémon!",
+        "title": "Pokémon: Yeah! I Got Pokémon! — O Natal de Shu",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 2
       },
       {
-        "title_en": "Pokémon: Yeah! I Got Pokémon!",
-        "appearance": "GDZ48",
-        "description": "Um exemplar aparece no capítulo."
+        "title_en": "Aim for a Big One, the Bug-Catching Contest!",
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece no capítulo centrado no concurso de captura de insetos.",
+        "series": "Pokémon: Yeah! I Got Pokémon!",
+        "code": "GDZ48",
+        "chapter": 48,
+        "title_pt": "Em Busca de um Grande Pokémon no Concurso de Insetos!",
+        "title_ja": "ねらうは大物、むしとり大会！",
+        "category": "Pokémon: Yeah! I Got Pokémon!",
+        "title": "Pokémon: Yeah! I Got Pokémon! — Em Busca de um Grande Pokémon no Concurso de Insetos!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada.",
+        "volume": 4
       },
       {
         "title_en": "Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon",
-        "appearance": "Mangá",
-        "description": "Butterfree aparece nesta adaptação centrada no Pokéathlon."
+        "appearance": "Participação breve",
+        "description": "Butterfree aparece no mangá de capítulo único sobre Takashi e o Pokéathlon.",
+        "series": "Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon",
+        "chapter": 1,
+        "title_pt": "Pokémon HeartGold & SoulSilver — Vamos ao Pokéathlon!",
+        "title_ja": "ポケットモンスターハートゴールドソウルシルバーGO! GO! ポケスロン",
+        "category": "Mangá de capítulo único",
+        "title": "Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon — Pokémon HeartGold & SoulSilver — Vamos ao Pokéathlon!",
+        "title_pt_note": "Tradução editorial do título; localização oficial brasileira não confirmada."
       }
     ]
   },
