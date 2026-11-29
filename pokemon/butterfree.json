@@ -23277,7 +23277,11 @@
         "title_ja": "ポケモン ゲットだぜ！",
         "title_pt": "Ash Pega um Pokémon",
         "appearance": "Imaginação",
-        "description": "Caterpie de Ash imagina sua forma final, Butterfree."
+        "description": "Caterpie de Ash imagina sua forma final, Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep003.webp",
+          "alt": "Butterfree voando diante da lua na imaginação de Caterpie de Ash."
+        }
       },
       {
         "episode_code": "EP004",
@@ -23288,7 +23292,11 @@
         "title_ja": "サムライしょうねんのちょうせん！",
         "title_pt": "O Desafio do Samurai",
         "appearance": "Butterfree de Ash",
-        "description": "O Metapod de Ash evolui durante o confronto com Beedrill e usa Sleep Powder."
+        "description": "O Metapod de Ash evolui durante o confronto com Beedrill e usa Sleep Powder.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep004.webp",
+          "alt": "Butterfree de Ash usando Sleep Powder após evoluir de Metapod."
+        }
       },
       {
         "episode_code": "EP005",
@@ -23396,7 +23404,11 @@
         "title_ja": "メノクラゲドククラゲ",
         "title_pt": "Tentacool e Tentacruel",
         "appearance": "Butterfree de Ash",
-        "description": "Participa dos acontecimentos na cidade costeira ameaçada pelos Tentacool e Tentacruel."
+        "description": "Participa dos acontecimentos na cidade costeira ameaçada pelos Tentacool e Tentacruel.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep019.webp",
+          "alt": "Butterfree carregando Bulbasaur, ao lado de Pidgeotto e Zubat."
+        }
       },
       {
         "episode_code": "EP021",
@@ -23422,7 +23434,11 @@
         "title_ja": "ロコン！ブリーダーたいけつ！",
         "title_pt": "Na Moda dos Pokémon",
         "appearance": "Aparição",
-        "description": "Butterfree aparece durante os acontecimentos ligados à moda Pokémon."
+        "description": "Butterfree aparece durante os acontecimentos ligados à moda Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep028.webp",
+          "alt": "Butterfree com asas decoradas entre os Pokémon de Scissor Street."
+        }
       },
       {
         "episode_code": "EP078",
@@ -23433,7 +23449,11 @@
         "title_ja": "ライバルとうじょう！",
         "title_pt": "Um Amigo de Verdade",
         "appearance": "Happy de Ritchie",
-        "description": "Happy, o Butterfree de Ritchie, aparece durante a Liga Índigo."
+        "description": "Happy, o Butterfree de Ritchie, aparece durante a Liga Índigo.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep078.webp",
+          "alt": "Happy de Ritchie e Pidgeotto de Ash resgatam seus treinadores."
+        }
       },
       {
         "episode_code": "EP079",
@@ -23459,7 +23479,11 @@
         "title_ja": "ポケモンリーグ！さいごのたたかい！",
         "title_pt": "Amigos até o Fim",
         "appearance": "Happy de Ritchie",
-        "description": "Happy aparece com Ritchie na fase final da Liga Índigo."
+        "description": "Happy aparece com Ritchie na fase final da Liga Índigo.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep080.webp",
+          "alt": "Happy de Ritchie enfrenta Venomoth de Assunta na Liga Índigo."
+        }
       },
       {
         "episode_code": "EP132",
@@ -23563,7 +23587,11 @@
         "title_ja": "グライオンとグライガー！風の迷路をぬけて！",
         "title_pt": "Os Ventos da Mudança!",
         "appearance": "Aparição",
-        "description": "Ajuda Officer Jenny e Nurse Joy a afastar Gligar da cidade usando o vento."
+        "description": "Ajuda Officer Jenny e Nurse Joy a afastar Gligar da cidade usando o vento.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-dp064.webp",
+          "alt": "Butterfree voa junto a outros Pokémon voadores durante os acontecimentos na cidade."
+        }
       },
       {
         "episode_code": "DP072",
