@@ -23026,7 +23026,11 @@
         "year": 2000,
         "category": "Batalha",
         "description": "Pode participar das batalhas com equipes de aluguel ou Pokémon compatíveis transferidos.",
-        "obtaining": "Pode participar das batalhas com equipes de aluguel ou Pokémon compatíveis transferidos."
+        "obtaining": "Pode participar das batalhas com equipes de aluguel ou Pokémon compatíveis transferidos.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-stadium2.png",
+          "alt": "Sprite de Butterfree em Pokémon Stadium 2"
+        }
       },
       {
         "game": "Pokémon Channel",
@@ -23066,7 +23070,11 @@
         "year": 2005,
         "category": "RPG de exploração",
         "description": "A mãe de Caterpie pede ajuda para resgatá-lo em Tiny Woods. Butterfree também pode ser obtido por evolução de Metapod.",
-        "obtaining": "A mãe de Caterpie pede ajuda para resgatá-lo em Tiny Woods. Butterfree também pode ser obtido por evolução de Metapod."
+        "obtaining": "A mãe de Caterpie pede ajuda para resgatá-lo em Tiny Woods. Butterfree também pode ser obtido por evolução de Metapod.",
+        "icon": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/spinoff/0012-md.gif",
+          "alt": "Sprite animado de Butterfree em Pokémon Mystery Dungeon Red e Blue Rescue Team"
+        }
       },
       {
         "game": "Pokémon Mystery Dungeon: Explorers of Time / Darkness",
