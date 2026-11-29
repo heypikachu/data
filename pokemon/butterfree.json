@@ -23310,7 +23310,11 @@
         "title_ja": "ピッピとつきのいし",
         "title_pt": "Clefairy e a Pedra da Lua",
         "appearance": "Butterfree de Ash",
-        "description": "Acompanha Ash durante a aventura no Mt. Moon."
+        "description": "Acompanha Ash durante a aventura no Mt. Moon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep006.webp",
+          "alt": "Butterfree de Ash usando Whirlwind durante a aventura no Mt. Moon."
+        }
       },
       {
         "episode_code": "EP007",
@@ -23321,7 +23325,11 @@
         "title_ja": "ハナダシティのすいちゅうか！",
         "title_pt": "As Flores Aquáticas da Cidade de Cerulean",
         "appearance": "Butterfree de Ash",
-        "description": "Ash o utiliza na batalha contra Misty."
+        "description": "Ash o utiliza na batalha contra Misty.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep007.webp",
+          "alt": "Butterfree de Ash usando Sleep Powder no Ginásio de Cerulean."
+        }
       },
       {
         "episode_code": "EP008",
@@ -23332,7 +23340,11 @@
         "title_ja": "ポケモンリーグへのみち",
         "title_pt": "O Caminho para a Liga Pokémon",
         "appearance": "Pokémon de A.J.",
-        "description": "O Butterfree de A.J. aparece entre seus Pokémon em treinamento."
+        "description": "O Butterfree de A.J. aparece entre seus Pokémon em treinamento.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep008.webp",
+          "alt": "Butterfree e Beedrill de A.J. durante o treinamento."
+        }
       },
       {
         "episode_code": "EP010",
@@ -23343,7 +23355,11 @@
         "title_ja": "かくれざとのフシギダネ",
         "title_pt": "Bulbasaur e a Vila Escondida",
         "appearance": "Butterfree de Ash",
-        "description": "Ash utiliza Butterfree durante a aventura na vila protegida por Bulbasaur."
+        "description": "Ash utiliza Butterfree durante a aventura na vila protegida por Bulbasaur.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep010.webp",
+          "alt": "Butterfree de Ash voando durante a aventura na vila de Bulbasaur."
+        }
       },
       {
         "episode_code": "EP013",
@@ -23365,7 +23381,11 @@
         "title_ja": "サントアンヌごうのたたかい！",
         "title_pt": "Batalha a Bordo do St. Anne",
         "appearance": "Butterfree de Ash",
-        "description": "Ash troca Butterfree por Raticate, arrepende-se e desfaz a troca."
+        "description": "Ash troca Butterfree por Raticate, arrepende-se e desfaz a troca.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep015.webp",
+          "alt": "Butterfree de Ash usando Stun Spore a bordo do St. Anne."
+        }
       },
       {
         "episode_code": "EP019",
@@ -23387,7 +23407,11 @@
         "title_ja": "バイバイバタフリー",
         "title_pt": "Adeus, Butterfree",
         "appearance": "Butterfree de Ash e Butterfree rosa",
-        "description": "Ash liberta Butterfree para que viaje com uma Butterfree rosa durante a migração."
+        "description": "Ash liberta Butterfree para que viaje com uma Butterfree rosa durante a migração.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep021.webp",
+          "alt": "Butterfree rosa que se torna companheira de Butterfree de Ash."
+        }
       },
       {
         "episode_code": "EP028",
@@ -23420,7 +23444,11 @@
         "title_ja": "セキエイスタジアム！ＶＳヒロシ！",
         "title_pt": "Amigo e Inimigo",
         "appearance": "Happy de Ritchie",
-        "description": "Happy enfrenta os Pokémon de Ash na Liga Índigo."
+        "description": "Happy enfrenta os Pokémon de Ash na Liga Índigo.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ep079.webp",
+          "alt": "Happy, o Butterfree de Ritchie, durante a Liga Índigo."
+        }
       },
       {
         "episode_code": "EP080",
@@ -23464,7 +23492,11 @@
         "title_ja": "進化！その神秘と奇跡！！",
         "title_pt": "O Grande Dilema de Caterpie",
         "appearance": "Butterfree de Zander",
-        "description": "Após crescer de forma anormal, o Metapod de Zander evolui para perseguir a Equipe Rocket e retorna ao tamanho normal ao fim da aventura."
+        "description": "Após crescer de forma anormal, o Metapod de Zander evolui para perseguir a Equipe Rocket e retorna ao tamanho normal ao fim da aventura.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ag142.webp",
+          "alt": "Butterfree gigante de Zander durante seu voo."
+        }
       },
       {
         "episode_code": "AG151",
@@ -23475,7 +23507,11 @@
         "title_ja": "ライバルはサラリーマン！？",
         "title_pt": "Guerreiro de Fim de Semana",
         "appearance": "Butterfree de Jeremy",
-        "description": "Jeremy apresenta Butterfree na etapa de exibição do concurso de Silver Town."
+        "description": "Jeremy apresenta Butterfree na etapa de exibição do concurso de Silver Town.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ag151.webp",
+          "alt": "Butterfree de Jeremy durante a apresentação no concurso Pokémon."
+        }
       },
       {
         "episode_code": "AG155",
@@ -23497,7 +23533,11 @@
         "title_ja": "ハルカＶＳシュウ！最後の戦い！！",
         "title_pt": "Canalizando a Zona de Batalha!",
         "appearance": "Butterfree de Solidad",
-        "description": "Solidad utiliza Butterfree durante o Grande Festival de Kanto."
+        "description": "Solidad utiliza Butterfree durante o Grande Festival de Kanto.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ag182.webp",
+          "alt": "Retrato de Butterfree ao lado de Lapras no placar de vitória de Solidad."
+        }
       },
       {
         "episode_code": "AG187",
@@ -23508,7 +23548,11 @@
         "title_ja": "ハルカVSシュウ！ライバルよ永遠に！！",
         "title_pt": "A Incrível Leveza de Ver!",
         "appearance": "Butterfree de Drew",
-        "description": "Drew utiliza Butterfree com Roselia e vence May, que luta com Combusken e Beautifly."
+        "description": "Drew utiliza Butterfree com Roselia e vence May, que luta com Combusken e Beautifly.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-ag187.webp",
+          "alt": "Butterfree de Drew em batalha ao lado de Roselia."
+        }
       },
       {
         "episode_code": "DP064",
@@ -23541,7 +23585,11 @@
         "title_ja": "サトシとバタフリー！また会う日まで！！",
         "title_pt": "Butterfree e Eu!",
         "appearance": "Butterfree selvagem",
-        "description": "Ash recorda seu Butterfree e auxilia um Caterpie selvagem a evoluir antes da partida de um grupo de Butterfree."
+        "description": "Ash recorda seu Butterfree e auxilia um Caterpie selvagem a evoluir antes da partida de um grupo de Butterfree.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-bw130.webp",
+          "alt": "Butterfree que Ash ajudou a evoluir, junto de outros exemplares."
+        }
       },
       {
         "episode_code": "XY121",
@@ -23574,7 +23622,11 @@
         "title_ja": "出でよ！紅き眼差しルガルガン！！",
         "title_pt": "Uma rivalidade de olhares!",
         "appearance": "Aparição",
-        "description": "Reaparece o Butterfree que visitou Lillie."
+        "description": "Reaparece o Butterfree que visitou Lillie.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-sm027.webp",
+          "alt": "Butterfree na varanda florida da casa de Lillie."
+        }
       },
       {
         "episode_code": "SM029",
@@ -23596,7 +23648,11 @@
         "title_ja": "カントーでアローラ！タケシとカスミ！！",
         "title_pt": "Alola, Kanto!",
         "appearance": "Aparição",
-        "description": "Quatro Butterfree selvagens aparecem; o exemplar de Ash é lembrado."
+        "description": "Quatro Butterfree selvagens aparecem; o exemplar de Ash é lembrado.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-sm042.webp",
+          "alt": "Lembrança da despedida de Ash de Butterfree e sua companheira rosa."
+        }
       },
       {
         "episode_code": "SM059",
@@ -23640,7 +23696,11 @@
         "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
         "title_pt": "Não Desistirei de Mew!",
         "appearance": "Butterfree de Goh",
-        "description": "Goh captura um Butterfree durante a visita à floresta de Kanto."
+        "description": "Goh captura um Butterfree durante a visita à floresta de Kanto.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn006.webp",
+          "alt": "Butterfree de Goh no alto do beliche, junto de outros Pokémon insetos."
+        }
       },
       {
         "episode_code": "JN007",
@@ -23695,7 +23755,11 @@
         "title_ja": "雪の日、カラカラのホネはどこ？",
         "title_pt": "Procurando em um Dia de Neve!",
         "appearance": "Butterfree de Goh",
-        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn015.webp",
+          "alt": "Butterfree de Goh voando na floresta nevada."
+        }
       },
       {
         "episode_code": "JN021",
@@ -23717,7 +23781,11 @@
         "title_ja": "大パニック！サクラギパーク！",
         "title_pt": "Pânico no Parque!",
         "appearance": "Butterfree de Goh",
-        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn023.webp",
+          "alt": "Butterfree e Venomoth de Goh no parque."
+        }
       },
       {
         "episode_code": "JN029",
@@ -23761,7 +23829,11 @@
         "title_ja": "バトル＆ゲット！ミュウツーの復活",
         "title_pt": "Mais do que uma Batalha!",
         "appearance": "Butterfree de Goh",
-        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn046.webp",
+          "alt": "Butterfree selvagem entre Pidgey e Spearow na ilha Cero."
+        }
       },
       {
         "episode_code": "JN047",
@@ -23882,7 +23954,11 @@
         "title_ja": "コハルとイーブイ、可能性は無限大！",
         "title_pt": "Possibilidades Infinitas!",
         "appearance": "Aparição",
-        "description": "Três exemplares aparecem durante o episódio."
+        "description": "Três exemplares aparecem durante o episódio.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn120.webp",
+          "alt": "Três Butterfree voando."
+        }
       },
       {
         "episode_code": "JN135",
@@ -23893,7 +23969,11 @@
         "title_ja": "ポケモン！きみにあえてよかった！",
         "title_pt": "Heróis Unidos!",
         "appearance": "Aparição",
-        "description": "Metapod evoluem em Butterfree; Ash também imagina seu antigo companheiro."
+        "description": "Metapod evoluem em Butterfree; Ash também imagina seu antigo companheiro.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn135.webp",
+          "alt": "Butterfree rosa e parte da asa de seu companheiro na lembrança de Ash com outros Pokémon."
+        }
       },
       {
         "episode_code": "JN136",
@@ -23904,7 +23984,11 @@
         "title_ja": "サトシとゴウ！あらたなる旅立ち！！",
         "title_pt": "Esse pode ser o começo de uma coisa maior!",
         "appearance": "Butterfree de Ash",
-        "description": "Ash reencontra seu Butterfree e a Butterfree rosa."
+        "description": "Ash reencontra seu Butterfree e a Butterfree rosa.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/anime/anime-jn136.webp",
+          "alt": "Reencontro de Ash com Butterfree e sua companheira rosa."
+        }
       },
       {
         "episode_code": "JN147",
