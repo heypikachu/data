@@ -96,7 +96,7 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Butterfree",
-      "description": "Símbolo utilizado nas interfaces históricas da Pokédex; imagem pendente de validação."
+      "description": "A pegada histórica de Butterfree é documentada nas Pokédex que incluem esse recurso; o arquivo visual ainda precisa ser conferido antes da publicação."
     }
   },
   "records": {
@@ -412,7 +412,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -862,7 +862,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -1079,7 +1079,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolua Metapod a partir do nível 10. Também pode ser encontrado nos locais e condições listados abaixo.",
+      "obtaining": "Evolua Metapod no nível 10 ou capture Butterfree no concurso de insetos do National Park, às terças, quintas e sábados. Consulte os demais encontros abaixo.",
       "encounters": [
         {
           "pokemon": "Butterfree",
@@ -1089,43 +1089,7 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Ilex Forest",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Ilex Forest",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
           "location": "Route 34",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 34",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 34",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 35",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 35",
           "method": "Headbutt",
           "details": "Nível 10."
         },
@@ -1143,43 +1107,7 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Route 36",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 36",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
           "location": "Route 37",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 37",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 37",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 38",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 38",
           "method": "Headbutt",
           "details": "Nível 10."
         },
@@ -1197,61 +1125,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Route 39",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 39",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Lake Of Rage",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Lake Of Rage",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Lake Of Rage",
+          "location": "Lake of Rage",
           "method": "Headbutt",
           "details": "Nível 10."
         },
         {
           "pokemon": "Butterfree",
           "location": "Route 26",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 26",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 26",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 27",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Route 27",
           "method": "Headbutt",
           "details": "Nível 10."
         },
@@ -1275,21 +1155,15 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Azalea Town",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
-          "location": "Azalea Town",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
-        {
-          "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "National Park",
+          "method": "Concurso de captura de insetos",
+          "details": "Disponível às terças, quintas e sábados. Capture Butterfree durante o concurso."
         }
       ],
       "moves_by_method": {
@@ -1762,13 +1636,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolua Metapod a partir do nível 10.",
+      "obtaining": "Evolua Metapod no nível 10 ou capture Butterfree no concurso de insetos do National Park, às terças, quintas e sábados. Consulte os demais encontros abaixo.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "National Park",
+          "method": "Concurso de captura de insetos",
+          "details": "Disponível às terças, quintas e sábados. Capture Butterfree durante o concurso."
         }
       ],
       "moves_by_method": {
@@ -2241,14 +2121,8 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolua Metapod a partir do nível 10. Também pode ser encontrado nos locais e condições listados abaixo.",
+      "obtaining": "Evolua Metapod no nível 10 ou capture Butterfree no concurso de insetos do National Park, às terças, quintas e sábados. Consulte os demais encontros abaixo.",
       "encounters": [
-        {
-          "pokemon": "Butterfree",
-          "location": "Ilex Forest",
-          "method": "Headbutt",
-          "details": "Nível 10."
-        },
         {
           "pokemon": "Butterfree",
           "location": "Ilex Forest",
@@ -2296,6 +2170,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "National Park",
+          "method": "Concurso de captura de insetos",
+          "details": "Disponível às terças, quintas e sábados. Capture Butterfree durante o concurso."
         }
       ],
       "moves_by_method": {
@@ -2768,13 +2648,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha a linha por troca com um jogo compatível da Geração III e evolua Metapod.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -3257,13 +3143,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha a linha por troca com um jogo compatível da Geração III e evolua Metapod.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -4798,13 +4690,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha a linha por troca com um jogo compatível da Geração III e evolua Metapod.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -5319,7 +5217,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -5376,6 +5274,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Pal Park – Forest",
+          "method": "Migração",
+          "details": "Transfira Butterfree de um cartucho compatível da geração III usando um Nintendo DS ou DS Lite, após liberar o Pal Park."
         }
       ],
       "moves_by_method": {
@@ -5980,7 +5884,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -6037,6 +5941,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Pal Park – Forest",
+          "method": "Migração",
+          "details": "Transfira Butterfree de um cartucho compatível da geração III usando um Nintendo DS ou DS Lite, após liberar o Pal Park."
         }
       ],
       "moves_by_method": {
@@ -6641,7 +6551,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -6698,6 +6608,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Pal Park – Forest",
+          "method": "Migração",
+          "details": "Transfira Butterfree de um cartucho compatível da geração III usando um Nintendo DS ou DS Lite, após liberar o Pal Park."
         }
       ],
       "moves_by_method": {
@@ -7368,7 +7284,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -7418,7 +7334,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolua Metapod a partir do nível 10. Também pode ser encontrado nos locais e condições listados abaixo.",
+      "obtaining": "Evolua Metapod no nível 10 ou capture Butterfree no concurso de insetos do National Park, às terças, quintas e sábados. Consulte os demais encontros abaixo.",
       "encounters": [
         {
           "pokemon": "Butterfree",
@@ -7429,14 +7345,14 @@
         {
           "pokemon": "Butterfree",
           "location": "National Park",
-          "method": "Erva alta",
-          "details": "Níveis 12–15. Condições: durante o concurso, antes da National Dex."
+          "method": "Concurso de captura de insetos",
+          "details": "Níveis 12–15. Condições: durante o concurso, antes da National Dex. Disponível às terças, quintas e sábados."
         },
         {
           "pokemon": "Butterfree",
           "location": "National Park",
-          "method": "Erva alta",
-          "details": "Níveis 27–30. Condições: durante o concurso, após a National Dex, terça-feira."
+          "method": "Concurso de captura de insetos",
+          "details": "Níveis 27–30. Condições: durante o concurso, após a National Dex, terça-feira. Disponível às terças, quintas e sábados."
         },
         {
           "pokemon": "Butterfree",
@@ -7473,6 +7389,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Pal Park – Forest",
+          "method": "Migração",
+          "details": "Transfira Butterfree de um cartucho compatível da geração III usando um Nintendo DS ou DS Lite, após liberar o Pal Park."
         }
       ],
       "moves_by_method": {
@@ -8138,7 +8060,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -8188,25 +8110,31 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolua Metapod a partir do nível 10. Também pode ser encontrado nos locais e condições listados abaixo.",
+      "obtaining": "Evolua Metapod no nível 10 ou capture Butterfree no concurso de insetos do National Park, às terças, quintas e sábados. Consulte os demais encontros abaixo.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "National Park",
-          "method": "Erva alta",
-          "details": "Níveis 12–15. Condições: durante o concurso, antes da National Dex."
+          "method": "Concurso de captura de insetos",
+          "details": "Níveis 12–15. Condições: durante o concurso, antes da National Dex. Disponível às terças, quintas e sábados."
         },
         {
           "pokemon": "Butterfree",
           "location": "National Park",
-          "method": "Erva alta",
-          "details": "Níveis 27–30. Condições: durante o concurso, após a National Dex, terça-feira."
+          "method": "Concurso de captura de insetos",
+          "details": "Níveis 27–30. Condições: durante o concurso, após a National Dex, terça-feira. Disponível às terças, quintas e sábados."
         },
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Pal Park – Forest",
+          "method": "Migração",
+          "details": "Transfira Butterfree de um cartucho compatível da geração III usando um Nintendo DS ou DS Lite, após liberar o Pal Park."
         }
       ],
       "moves_by_method": {
@@ -8872,7 +8800,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -8922,13 +8850,25 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha por troca ou Poké Transfer após desbloquear o recurso; evolua Metapod no nível 10.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Windswept Sky",
+          "method": "Pokémon Dream World (histórico)",
+          "details": "Era possível obter Butterfree com a habilidade oculta Tinted Lens pelo serviço Pokémon Dream World, encerrado em 2014. Método indisponível atualmente."
         }
       ],
       "moves_by_method": {
@@ -9504,7 +9444,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -9567,6 +9507,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Windswept Sky",
+          "method": "Pokémon Dream World (histórico)",
+          "details": "Era possível obter Butterfree com a habilidade oculta Tinted Lens pelo serviço Pokémon Dream World, encerrado em 2014. Método indisponível atualmente."
         }
       ],
       "moves_by_method": {
@@ -10142,7 +10088,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -10192,13 +10138,25 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha por troca ou Poké Transfer após desbloquear o recurso; evolua Metapod no nível 10.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Windswept Sky",
+          "method": "Pokémon Dream World (histórico)",
+          "details": "Era possível obter Butterfree com a habilidade oculta Tinted Lens pelo serviço Pokémon Dream World, encerrado em 2014. Método indisponível atualmente."
         }
       ],
       "moves_by_method": {
@@ -10845,7 +10803,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -10908,6 +10866,12 @@
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Windswept Sky",
+          "method": "Pokémon Dream World (histórico)",
+          "details": "Era possível obter Butterfree com a habilidade oculta Tinted Lens pelo serviço Pokémon Dream World, encerrado em 2014. Método indisponível atualmente."
         }
       ],
       "moves_by_method": {
@@ -11554,7 +11518,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -11609,8 +11573,8 @@
         {
           "pokemon": "Butterfree",
           "location": "Friend Safari (Bug)",
-          "method": "Erva alta",
-          "details": "Nível 30. Condições: primeiro espaço do Friend Safari."
+          "method": "Friend Safari",
+          "details": "Nível 30. Condições: primeiro espaço do Friend Safari. Safari do tipo Inseto em Kiloude City, disponível após a Liga Pokémon."
         },
         {
           "pokemon": "Butterfree",
@@ -12231,7 +12195,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -12286,8 +12250,8 @@
         {
           "pokemon": "Butterfree",
           "location": "Friend Safari (Bug)",
-          "method": "Erva alta",
-          "details": "Nível 30. Condições: primeiro espaço do Friend Safari."
+          "method": "Friend Safari",
+          "details": "Nível 30. Condições: primeiro espaço do Friend Safari. Safari do tipo Inseto em Kiloude City, disponível após a Liga Pokémon."
         },
         {
           "pokemon": "Butterfree",
@@ -12908,7 +12872,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -12958,13 +12922,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha por troca ou transferência compatível pelo Pokémon Bank; evolua Metapod no nível 10.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -13642,7 +13612,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -13692,13 +13662,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha por troca ou transferência compatível pelo Pokémon Bank; evolua Metapod no nível 10.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -14376,7 +14352,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -15078,7 +15054,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -15780,7 +15756,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -16556,7 +16532,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -17332,7 +17308,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -17779,7 +17755,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -18220,7 +18196,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         },
         {
           "name": "Butterfree Gigantamax",
@@ -18289,7 +18265,7 @@
           "weight": "Desconhecido",
           "base_exp": "178",
           "gmax_move": "G-Max Befuddle",
-          "detail": "Transformação temporária de três turnos. Ataques ofensivos do tipo Inseto tornam-se G-Max Befuddle, que inflige aleatoriamente envenenamento, paralisia ou sono aos adversários. Os atributos base e tipos não mudam; o HP aumenta pela mecânica Dynamax. Pode ser encontrado em Max Raid Battles apropriadas ou receber o Gigantamax Factor com Max Soup na Isle of Armor."
+          "detail": "Forma Gigantamax, temporária, com duração de até três turnos. Seus ataques ofensivos do tipo Inseto tornam-se G-Max Befuddle, que pode causar sono, paralisia ou envenenamento aos adversários. Mantém tipos, atributos base e habilidades; a mecânica Dynamax aumenta o HP. É obtida em Max Raid Battles específicas ou ao fornecer Max Soup a um Butterfree na Isle of Armor."
         }
       ],
       "defenses": [
@@ -18451,13 +18427,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Mirror Main",
+          "location": "Giant's Mirror Main",
           "method": "Encontro visível",
           "details": "Níveis 28–30. Condições: tempo nublado, antes do Hall of Fame."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Mirror Main",
+          "location": "Giant's Mirror Main",
           "method": "Encontro visível",
           "details": "Nível 60. Condições: tempo nublado, após o Hall of Fame."
         },
@@ -18697,13 +18673,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Cap Max Den E",
+          "location": "Giant's Cap Max Den E",
           "method": "Max Raid Battle",
           "details": "Níveis 25–30. Condições: feixe raro, 2 estrelas."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Cap Max Den E",
+          "location": "Giant's Cap Max Den E",
           "method": "Max Raid Battle",
           "details": "Níveis 35–40. Condições: feixe raro, 3 estrelas."
         },
@@ -18745,13 +18721,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Foot Max Den D (The Crown Tundra)",
+          "location": "Giant's Foot Max Den D (The Crown Tundra)",
           "method": "Max Raid Battle",
           "details": "Níveis 35–40. Condições: feixe raro, 3 estrelas."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Foot Max Den D (The Crown Tundra)",
+          "location": "Giant's Foot Max Den D (The Crown Tundra)",
           "method": "Max Raid Battle",
           "details": "Níveis 45–50. Condições: feixe raro, 4 estrelas."
         },
@@ -19379,7 +19355,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         },
         {
           "name": "Butterfree Gigantamax",
@@ -19448,7 +19424,7 @@
           "weight": "Desconhecido",
           "base_exp": "178",
           "gmax_move": "G-Max Befuddle",
-          "detail": "Transformação temporária de três turnos. Ataques ofensivos do tipo Inseto tornam-se G-Max Befuddle, que inflige aleatoriamente envenenamento, paralisia ou sono aos adversários. Os atributos base e tipos não mudam; o HP aumenta pela mecânica Dynamax. Pode ser encontrado em Max Raid Battles apropriadas ou receber o Gigantamax Factor com Max Soup na Isle of Armor."
+          "detail": "Forma Gigantamax, temporária, com duração de até três turnos. Seus ataques ofensivos do tipo Inseto tornam-se G-Max Befuddle, que pode causar sono, paralisia ou envenenamento aos adversários. Mantém tipos, atributos base e habilidades; a mecânica Dynamax aumenta o HP. É obtida em Max Raid Battles específicas ou ao fornecer Max Soup a um Butterfree na Isle of Armor."
         }
       ],
       "defenses": [
@@ -19610,13 +19586,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Mirror Main",
+          "location": "Giant's Mirror Main",
           "method": "Encontro visível",
           "details": "Níveis 28–30. Condições: tempo nublado, antes do Hall of Fame."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Mirror Main",
+          "location": "Giant's Mirror Main",
           "method": "Encontro visível",
           "details": "Nível 60. Condições: tempo nublado, após o Hall of Fame."
         },
@@ -19856,13 +19832,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Cap Max Den E",
+          "location": "Giant's Cap Max Den E",
           "method": "Max Raid Battle",
           "details": "Níveis 25–30. Condições: feixe raro, 2 estrelas."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Cap Max Den E",
+          "location": "Giant's Cap Max Den E",
           "method": "Max Raid Battle",
           "details": "Níveis 35–40. Condições: feixe raro, 3 estrelas."
         },
@@ -19904,13 +19880,13 @@
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Foot Max Den D (The Crown Tundra)",
+          "location": "Giant's Foot Max Den D (The Crown Tundra)",
           "method": "Max Raid Battle",
           "details": "Níveis 35–40. Condições: feixe raro, 3 estrelas."
         },
         {
           "pokemon": "Butterfree",
-          "location": "Giants Foot Max Den D (The Crown Tundra)",
+          "location": "Giant's Foot Max Den D (The Crown Tundra)",
           "method": "Max Raid Battle",
           "details": "Níveis 45–50. Condições: feixe raro, 4 estrelas."
         },
@@ -20538,7 +20514,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -21145,7 +21121,7 @@
             "Inseto",
             "Voador"
           ],
-          "detail": "Forma padrão."
+          "detail": "Forma padrão. As fêmeas possuem marcas escuras na parte inferior das asas; os machos não apresentam essas marcas. A diferença é visual e não altera atributos ou tipos."
         }
       ],
       "defenses": [
@@ -21195,13 +21171,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Obtenha Caterpie, Metapod ou Butterfree por troca ou transferência compatível. Evolua Metapod no nível 10.",
+      "obtaining": "Obtenha Butterfree por troca com uma edição compatível ou evolua um Metapod recebido de outro jogo no nível 10.",
       "encounters": [
         {
           "pokemon": "Butterfree",
           "location": "Equipe do jogador",
           "method": "Evolução",
           "details": "Metapod evolui para Butterfree ao atingir o nível 10."
+        },
+        {
+          "pokemon": "Butterfree",
+          "location": "Jogo compatível",
+          "method": "Troca",
+          "details": "Receba Butterfree por troca ou obtenha um Caterpie ou Metapod compatível para evoluir."
         }
       ],
       "moves_by_method": {
@@ -22015,7 +21997,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -22445,7 +22427,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -22875,7 +22857,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -23030,7 +23012,7 @@
         "game": "Pokémon Channel",
         "year": 2003,
         "category": "Simulação",
-        "description": "Pode ser encontrado na região de Viridian Forest.",
+        "description": "Pode ser observado na área Forest durante as explorações.",
         "obtaining": "Pode ser encontrado na região de Viridian Forest."
       },
       {
@@ -23135,7 +23117,7 @@
         "game": "Pokémon GO",
         "year": 2016,
         "category": "Realidade aumentada",
-        "description": "Evolua Metapod com 50 doces de Caterpie. Distância de companheiro de 1 km. Possui variante brilhante e forma Gigantamax para Max Battles.",
+        "description": "Metapod evolui para Butterfree com 50 doces de Caterpie. Possui 167 de Ataque, 137 de Defesa e 155 de Resistência, distância de companheiro de 1 km e variante brilhante. A forma Gigantamax estreou em 3 de agosto de 2025, em Max Battles de seis estrelas; não resulta da evolução de um Metapod comum.",
         "obtaining": "Evolua Metapod com 50 doces de Caterpie. Distância de companheiro de 1 km. Possui variante brilhante e forma Gigantamax para Max Battles."
       },
       {
@@ -23149,7 +23131,7 @@
         "game": "Pokémon Rumble Rush",
         "year": 2019,
         "category": "Ação",
-        "description": "Disponível no tutorial e em Butterfree Sea durante o período de funcionamento do jogo.",
+        "description": "Aparecia no tutorial e nas áreas Charizard Sea, Butterfree Sea, Bulbasaur Sea e Charizard Sea (final), durante a operação do jogo, encerrada em 2020.",
         "obtaining": "Disponível no tutorial e em Butterfree Sea durante o período de funcionamento do jogo."
       },
       {
@@ -23170,7 +23152,7 @@
         "game": "Pokémon Sleep",
         "year": 2023,
         "category": "Simulação",
-        "description": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Aparece em Greengrass Isle a partir de Ultra 5 e Old Gold Power Plant a partir de Great 3.",
+        "description": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Pode ser obtido evoluindo Metapod no nível 8 com 80 doces de Caterpie. Aparece em Greengrass Isle a partir de Ultra 5, Old Gold Power Plant a partir de Great 3 e Greengrass Isle Expert a partir de Great 2.",
         "obtaining": "Especialista em frutas, coleta Lum Berry e possui Ingredient Magnet S. Aparece em Greengrass Isle a partir de Ultra 5 e Old Gold Power Plant a partir de Great 3."
       }
     ]
@@ -23246,6 +23228,17 @@
         "description": "O Butterfree de A.J. aparece entre seus Pokémon em treinamento."
       },
       {
+        "episode_code": "EP010",
+        "jp_number": 10,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Bulbasaur and the Hidden Village",
+        "title_ja": "かくれざとのフシギダネ",
+        "title_pt": "Bulbasaur e a Vila Escondida",
+        "appearance": "Butterfree de Ash",
+        "description": "Ash utiliza Butterfree durante a aventura na vila protegida por Bulbasaur."
+      },
+      {
         "episode_code": "EP013",
         "jp_number": 13,
         "season_reference": 1,
@@ -23268,6 +23261,17 @@
         "description": "Ash troca Butterfree por Raticate, arrepende-se e desfaz a troca."
       },
       {
+        "episode_code": "EP019",
+        "jp_number": 19,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Tentacool & Tentacruel",
+        "title_ja": "メノクラゲドククラゲ",
+        "title_pt": "Tentacool e Tentacruel",
+        "appearance": "Butterfree de Ash",
+        "description": "Participa dos acontecimentos na cidade costeira ameaçada pelos Tentacool e Tentacruel."
+      },
+      {
         "episode_code": "EP021",
         "jp_number": 21,
         "season_reference": 1,
@@ -23277,6 +23281,17 @@
         "title_pt": "Adeus, Butterfree",
         "appearance": "Butterfree de Ash e Butterfree rosa",
         "description": "Ash liberta Butterfree para que viaje com uma Butterfree rosa durante a migração."
+      },
+      {
+        "episode_code": "EP028",
+        "jp_number": 28,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Pokémon Fashion Flash",
+        "title_ja": "ロコン！ブリーダーたいけつ！",
+        "title_pt": "Na Moda dos Pokémon",
+        "appearance": "Aparição",
+        "description": "Butterfree aparece durante os acontecimentos ligados à moda Pokémon."
       },
       {
         "episode_code": "EP078",
@@ -23312,6 +23327,39 @@
         "description": "Happy aparece com Ritchie na fase final da Liga Índigo."
       },
       {
+        "episode_code": "AG142",
+        "jp_number": 416,
+        "season_reference": 8,
+        "season": "Batalha Avançada",
+        "title_en": "Caterpie's Big Dilemma",
+        "title_ja": "進化！その神秘と奇跡！！",
+        "title_pt": "O Grande Dilema de Caterpie",
+        "appearance": "Butterfree de Xander",
+        "description": "O Caterpie de Xander passa por uma transformação de tamanho anormal e chega à forma final, Butterfree."
+      },
+      {
+        "episode_code": "AG151",
+        "jp_number": 425,
+        "season_reference": 9,
+        "season": "Geração Avançada",
+        "title_en": "Weekend Warrior",
+        "title_ja": "",
+        "title_pt": "Guerreiro de Fim de Semana",
+        "appearance": "Butterfree de Jeremy",
+        "description": "Jeremy utiliza Butterfree em uma competição Pokémon."
+      },
+      {
+        "episode_code": "AG182",
+        "jp_number": 456,
+        "season_reference": 9,
+        "season": "Geração Avançada",
+        "title_en": "Channeling the Battle Zone!",
+        "title_ja": "",
+        "title_pt": "Canalizando a Zona de Batalha!",
+        "appearance": "Butterfree de Solidad",
+        "description": "Solidad utiliza Butterfree durante o Grande Festival de Kanto."
+      },
+      {
         "episode_code": "BW130",
         "jp_number": 130,
         "season_reference": 16,
@@ -23334,6 +23382,226 @@
         "description": "Goh captura um Butterfree durante a visita à floresta de Kanto."
       },
       {
+        "episode_code": "JN007",
+        "jp_number": 1092,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Serving Up the Flute Cup!",
+        "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
+        "title_pt": "A Copa da Flauta!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN009",
+        "jp_number": 1094,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Finding a Legend!",
+        "title_ja": "あの日の誓い！ジョウト地方のホウオウ伝説！！",
+        "title_pt": "Encontrando uma Lenda!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN011",
+        "jp_number": 1096,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Best Friend... Worst Nightmare!",
+        "title_ja": "コハルとワンパチと、時々、ゲンガー",
+        "title_pt": "Melhor Amigo… Pior Pesadelo!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN014",
+        "jp_number": 1099,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Raid Battle in The Ruins!",
+        "title_ja": "初イッシュ地方！遺跡でレイドバトル！！",
+        "title_pt": "Batalha de Reide nas Ruínas!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN015",
+        "jp_number": 1100,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "A Snow Day for Searching!",
+        "title_ja": "雪の日、カラカラのホネはどこ？",
+        "title_pt": "Procurando em um Dia de Neve!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN023",
+        "jp_number": 1108,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Panic in the Park!",
+        "title_ja": "大パニック！サクラギパーク！",
+        "title_pt": "Pânico no Parque!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN029",
+        "jp_number": 1114,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "There's a New Kid in Town!",
+        "title_ja": "",
+        "title_pt": "Há um Novo Garoto na Cidade!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN031",
+        "jp_number": 1116,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "The Cuteness Quotient!",
+        "title_ja": "ヒンバスのきれいなウロコ",
+        "title_pt": "Excesso de Fofura!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN035",
+        "jp_number": 1120,
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Gotta Catch a What?!",
+        "title_ja": "ピカチュウ、ゲットだぜ！！",
+        "title_pt": "Temos que Pegar o Quê?",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN046",
+        "jp_number": 1131,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Getting More Than You Battled For!",
+        "title_ja": "",
+        "title_pt": "Mais do que uma Batalha!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN047",
+        "jp_number": 1132,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Crowning the Chow Crusher!",
+        "title_ja": "",
+        "title_pt": "Coroando o Campeão da Comilança!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN050",
+        "jp_number": 1135,
+        "season_reference": 24,
+        "season": "Jornadas Pokémon",
+        "title_en": "A Pinch of This, a Pinch of That!",
+        "title_ja": "",
+        "title_pt": "Uma Pitada Disso, uma Pitada Daquilo!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN054",
+        "jp_number": 1139,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre Pokémon",
+        "title_en": "Sobble Spies a Stealthy Strategy!",
+        "title_ja": "メッソン・イン・ポッシブル！",
+        "title_pt": "Sobble Espia uma Estratégia Secreta!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN056",
+        "jp_number": 1141,
+        "season_reference": 24,
+        "season": "Jornadas Pokémon",
+        "title_en": "Searching for Chivalry!",
+        "title_ja": "",
+        "title_pt": "Em Busca da Cavalaria!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN060",
+        "jp_number": 1145,
+        "season_reference": 24,
+        "season": "Jornadas Pokémon",
+        "title_en": "Beyond Chivalry… Aiming to Be a Leek Master!",
+        "title_ja": "",
+        "title_pt": "Além da Cavalaria… Rumo a Mestre do Alho-Poró!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN062",
+        "jp_number": 1147,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre",
+        "title_en": "Not Too Close for Comfort!",
+        "title_ja": "じめじめジメレオン",
+        "title_pt": "Não Tão Perto para o Conforto!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN066",
+        "jp_number": 1151,
+        "season_reference": 24,
+        "season": "Jornadas Pokémon",
+        "title_en": "Under Color of Darkness!",
+        "title_ja": "",
+        "title_pt": "Sob a Cor da Escuridão!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN070",
+        "jp_number": 1155,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre",
+        "title_en": "Take My Thief! Please!",
+        "title_ja": "おねがい！モルペコゲットして！！",
+        "title_pt": "Leve Meu Ladrão, Por Favor!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN094",
+        "jp_number": 1179,
+        "season_reference": 25,
+        "season": "Jornadas Pokémon",
+        "title_en": "Suffering the Flings and Arrows!",
+        "title_ja": "",
+        "title_pt": "Sofrendo com Lançamentos e Flechas!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
+        "episode_code": "JN107",
+        "jp_number": 1192,
+        "season_reference": 25,
+        "season": "Jornadas Pokémon",
+        "title_en": "Big Brother to the Rescue!",
+        "title_ja": "",
+        "title_pt": "Irmão Mais Velho ao Resgate!",
+        "appearance": "Butterfree de Goh",
+        "description": "Aparição do Butterfree capturado por Goh, integrante de sua coleção de Pokémon."
+      },
+      {
         "episode_code": "JN136",
         "jp_number": 136,
         "season_reference": 25,
@@ -23351,6 +23619,12 @@
         "year": 1999,
         "title_pt": "Pokémon 2: O Poder de Um",
         "description": "Butterfree aparece entre os Pokémon que reagem ao desequilíbrio climático."
+      },
+      {
+        "title_en": "Spell of the Unown: Entei",
+        "title_pt": "Pokémon 3: O Feitiço dos Unown",
+        "year": 2000,
+        "description": "Lisa utiliza Butterfree em uma batalha contra o Bulbasaur de Ash."
       },
       {
         "title_en": "Pokémon 4Ever",
@@ -23387,6 +23661,12 @@
         "year": 2017,
         "title_pt": "Pokémon, o Filme: Eu Escolho Você!",
         "description": "Na continuidade alternativa, o Butterfree de Ash evolui e parte com uma Butterfree rosa."
+      },
+      {
+        "title_en": "Pokémon the Movie: The Power of Us",
+        "title_pt": "Pokémon, o Filme: O Poder de Todos",
+        "year": 2018,
+        "description": "Um Butterfree de um treinador aparece em Fula City."
       },
       {
         "title_en": "Secrets of the Jungle",
@@ -23563,7 +23843,7 @@
   },
   "audit": {
     "status": "partial",
-    "review_date": "2026-11-24",
-    "notes": "36 edições compatíveis, com dados e golpes versionados. Permanecem pendentes a confirmação individual de todos os parâmetros históricos, distribuições especiais e transferências, a cobertura integral das aparições, títulos localizados e mídias visuais. Não foram adicionadas URLs de cenas não verificadas."
+    "review_date": "2026-11-29",
+    "notes": "Revisão incremental da ficha preexistente: mantidas as 36 edições e todas as listas de golpes; corrigida a precisão histórica de Mimic na geração I, ampliadas as formas, os encontros de Johto, trocas e métodos históricos de migração, participações no anime, filmes e informações de spin-offs. Títulos em português adicionados sem localização oficial confirmada são traduções editoriais; títulos japoneses não confirmados permanecem em branco. Auditoria ainda parcial: falta conferência individual integral de golpes, distribuições, títulos, mangás, cenas e ícones; pegada visual não validada."
   }
 }
