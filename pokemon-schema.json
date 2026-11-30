@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "description": "Contrato operacional dexH!P; aplicado por scripts/validate_pokemon.cjs. Não é JSON Schema Draft.",
+  "required_top": [
+    "schema",
+    "species",
+    "name",
+    "number",
+    "japanese",
+    "types",
+    "species_name",
+    "height",
+    "weight",
+    "capture_rate",
+    "egg_cycles",
+    "egg_groups",
+    "gender_ratio",
+    "growth_rate",
+    "pokedex_color",
+    "debut_generation",
+    "experience_at_level_100",
+    "pokedex_habitat",
+    "concept_origin",
+    "morphology",
+    "evolution_line",
+    "records",
+    "unavailable_games",
+    "spin_off_games",
+    "media_appearances",
+    "audit"
+  ],
+  "required_record": [
+    "game_name",
+    "gen",
+    "console",
+    "evolves_from",
+    "evolves_to",
+    "review_status",
+    "stats",
+    "stat_names",
+    "types",
+    "abilities",
+    "breeding",
+    "pokedex_entry",
+    "ev_yield",
+    "pokedex_number",
+    "sprite",
+    "sprite_shiny",
+    "forms",
+    "defenses",
+    "obtaining",
+    "encounters",
+    "moves_by_method",
+    "learnset_notes",
+    "last_review"
+  ],
+  "move_methods": [
+    "level",
+    "evolution",
+    "tm",
+    "tr",
+    "egg",
+    "tutor",
+    "other"
+  ],
+  "media_categories": [
+    "anime",
+    "films",
+    "animations",
+    "manga"
+  ],
+  "media_fields": [
+    "title_pt",
+    "title_en",
+    "title_ja",
+    "description"
+  ],
+  "known_forms": {
+    "0003": [
+      "Mega Venusaur",
+      "Venusaur Gigantamax"
+    ],
+    "0006": [
+      "Mega Charizard X",
+      "Mega Charizard Y",
+      "Charizard Gigantamax"
+    ],
+    "0009": [
+      "Mega Blastoise",
+      "Blastoise Gigantamax"
+    ],
+    "0012": [
+      "Butterfree Gigantamax"
+    ],
+    "0015": [
+      "Mega Beedrill"
+    ]
+  },
+  "rules": {
+    "new_species": "Todos os erros são bloqueantes; revisão factual humana obrigatória.",
+    "existing_species": "Somente erros novos e remoções são bloqueantes; lacunas antigas são reportadas.",
+    "missing_rare_media": "Aviso; registrar pendência no relatório de auditoria.",
+    "footprint_absent": "status absent, descrição e fonte HTTPS de comprovação; nunca usar ausência por falta de pesquisa."
+  }
+}

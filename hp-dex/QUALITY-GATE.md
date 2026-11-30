@@ -1,0 +1,11 @@
+# Controle de qualidade dexH!P
+
+Validador incremental, sem dependências externas: `node scripts/validate_pokemon.cjs --self-test` e `node scripts/validate_pokemon.cjs --base <SHA anterior>`. O modo `--all` é auditoria estrita, inclusive fichas históricas; pode reprovar pendências antigas. O relatório dex-quality-report.json lista bloqueios, lacunas preexistentes e avisos.
+
+**Novas fichas:** estrutura completa, morfologia, pegada (ou ausência comprovada com fonte), jogos, formas, títulos PT/EN/JP e códigos, fontes de pesquisa (audit.sources, pelo menos dois domínios) e audit.form_review = {"status":"reviewed","source":"https://...","forms":[]} (listar nomes de todas as formas especiais pesquisadas). Categoria de mídia vazia exige audit.empty_media_review com URL de fonte para a categoria. Imagem rara ausente é aviso, não inventar URL. As URLs internas do H!P em main precisam apontar a arquivos existentes. A lista de formas conhecidas no contrato é inicial e não exaustiva.
+
+**Atualizações existentes:** erros preexistentes aparecem no relatório, sem bloquear por si só; erros novos bloqueiam. Remoções de propriedades, registros de jogos, formas, golpes, cenas e outros dados são detectadas quando a estrutura tem identificadores estáveis. Não é prova de equivalência factual, e alterações de títulos/códigos que renomeiam identificadores podem exigir revisão explícita. Não desative o gate para contornar erros; uma correção intencional de remoção exige aprovação e tratamento específico do contrato.
+
+**Ativação de bloqueio:** em Settings > Rules > Rulesets (ou Branches > Branch protection rules), exigir o check dex-quality-gate para main e PRs. Enquanto isso não estiver configurado, pushes diretos apenas geram diagnóstico depois da alteração; não são bloqueados. Atenção: obrigar PRs afeta o Assistente de Mídias que escreve diretamente em main; adaptar seu fluxo antes de ativar. Nenhum dado ou tema é modificado pelo validador.
+
+**Limites:** HTTPS externo é verificado estruturalmente, não por HTTP; imagens externas e veracidade de dados exigem revisão humana. O check não publica posts no Blogger nem comprova renderização ou navegação; a sincronização existente continua responsável pelo registry. Não confundir relatório aprovado com pesquisa enciclopédica completa.

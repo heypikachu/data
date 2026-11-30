@@ -1,0 +1,37 @@
+name: dexH!P - Controle de qualidade
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    name: dex-quality-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Testar validador
+        run: node scripts/validate_pokemon.cjs --self-test
+      - name: Auditar alterações
+        env:
+          BASE_PR: ${{ github.event.pull_request.base.sha }}
+          BASE_PUSH: ${{ github.event.before }}
+        run: |
+          BASE="${BASE_PR:-$BASE_PUSH}"
+          if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then
+            node scripts/validate_pokemon.cjs --all
+          else
+            node scripts/validate_pokemon.cjs --base "$BASE"
+          fi
+      - name: Anexar relatório de qualidade
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dex-quality-report
+          path: dex-quality-report.json
+          if-no-files-found: ignore
