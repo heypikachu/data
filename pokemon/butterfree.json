@@ -24081,7 +24081,11 @@
         "code": "M03",
         "title_ja": "劇場版ポケットモンスター 結晶塔の帝王 ENTEI",
         "category": "Butterfree de Lisa",
-        "title": "Pokémon 3: O Feitiço dos Unown"
+        "title": "Pokémon 3: O Feitiço dos Unown",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/films/filmes-m03.webp",
+          "alt": "Butterfree de Lisa durante sua batalha contra Ash."
+        }
       },
       {
         "title_en": "Celebi: The Voice of the Forest",
@@ -24091,7 +24095,11 @@
         "code": "M04",
         "title_ja": "劇場版ポケットモンスター セレビィ 時を超えた遭遇",
         "category": "Abertura e Pokémon selvagens",
-        "title": "Pokémon 4: Viajantes do Tempo"
+        "title": "Pokémon 4: Viajantes do Tempo",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/films/filmes-m04.webp",
+          "alt": "Butterfree selvagem nas proximidades do Lago da Vida."
+        }
       },
       {
         "title_en": "Pokémon Heroes: Latios & Latias",
@@ -24101,7 +24109,11 @@
         "code": "M05",
         "title_ja": "劇場版ポケットモンスター 水の都の護神 ラティアスとラティオス",
         "category": "Abertura",
-        "title": "Heróis Pokémon: Latios e Latias"
+        "title": "Heróis Pokémon: Latios e Latias",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/films/filmes-m05.webp",
+          "alt": "Três Butterfree voando pelo Jardim Secreto de Latias e Latios."
+        }
       },
       {
         "title_en": "Destiny Deoxys",
@@ -24111,7 +24123,11 @@
         "code": "M07",
         "title_ja": "劇場版ポケットモンスター アドバンスジェネレーション 裂空の訪問者 デオキシス",
         "category": "Abertura",
-        "title": "Pokémon: Alma Gêmea"
+        "title": "Pokémon: Alma Gêmea",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/films/filmes-m07.webp",
+          "alt": "Butterfree voando entre diversos Pokémon na sequência de abertura do filme."
+        }
       },
       {
         "title_en": "Giratina and the Sky Warrior",
@@ -24141,7 +24157,11 @@
         "code": "M20",
         "title_ja": "劇場版ポケットモンスター キミにきめた！",
         "category": "Butterfree de Ash",
-        "title": "Pokémon, o Filme: Eu Escolho Você!"
+        "title": "Pokémon, o Filme: Eu Escolho Você!",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/butterfree/films/filmes-m20.webp",
+          "alt": "Butterfree de Ash voando diante do céu iluminado pelo pôr do sol."
+        }
       },
       {
         "title_en": "The Power of Us",
