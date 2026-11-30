@@ -311,7 +311,7 @@ async function hpDexRender() {
     img.style.removeProperty('--hp-retro-transform');
   }
 
-  function enquadrarSpriteRetro(pixels, largura, altura) {
+  function enquadrarSpriteRetro(pixels, largura, altura, ocupacaoAlvo = 1.125) {
     let esquerda = largura, topo = altura, direita = -1, base = -1;
     for (let y = 0; y < altura; y++) {
       for (let x = 0; x < largura; x++) {
@@ -324,16 +324,17 @@ async function hpDexRender() {
     }
     if (direita < 0) return '';
     const ocupacao = Math.max((direita - esquerda + 1) / largura, (base - topo + 1) / altura);
-    // A caixa retrô tem 76% do painel. 1,125 mantém a arte visível abaixo de 86%.
-    const escala = Math.min(3, 1.125 / ocupacao);
+    // A caixa retrô tem 76% do painel. A moderna já usa até 96%.
+    const escala = Math.max(1, Math.min(3, ocupacaoAlvo / ocupacao));
     const x = (largura - esquerda - direita - 1) * 50 / largura;
     const y = (altura - topo - base - 1) * 50 / altura;
     return `scale(${escala}) translate(${x}%, ${y}%)`;
   }
 
-  async function ampliarAreaVisivelRetro(img, url) {
-    // Analisa apenas PNG estático. O GIF continua no elemento original, com todos os quadros.
-    if (!/\.png(?:[?#]|$)/i.test(url)) return;
+  async function ampliarAreaVisivelRetro(img, url, ocupacaoAlvo) {
+    // GIFs e WebPs animados não podem ser enquadrados por apenas um quadro.
+    const moderno = ocupacaoAlvo !== undefined;
+    if (!/\.png(?:[?#]|$)/i.test(url) && !(moderno && /\.webp(?:[?#]|$)/i.test(url))) return;
     const carregamento = img.onload;
     try {
       const amostra = new Image();
@@ -348,8 +349,8 @@ async function hpDexRender() {
       canvas.height = altura;
       const ctx = canvas.getContext('2d');
       ctx.drawImage(amostra, 0, 0);
-      const transform = enquadrarSpriteRetro(ctx.getImageData(0, 0, largura, altura).data, largura, altura);
-      if (transform) img.style.setProperty('--hp-retro-transform', transform);
+      const transform = enquadrarSpriteRetro(ctx.getImageData(0, 0, largura, altura).data, largura, altura, ocupacaoAlvo);
+      if (transform) img.style.setProperty(moderno ? '--hp-modern-transform' : '--hp-retro-transform', transform);
     } catch {
       // A ampliação inicial continua disponível quando o servidor não libera a leitura dos pixels.
     }
@@ -371,6 +372,7 @@ async function hpDexRender() {
     if (!img || !pending) return;
     limparEscalaSpriteRetro(img);
     img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion');
+    img.style.removeProperty('--hp-modern-transform');
 
     const candidatos = gerarCandidatosSprite(rec, {
       shiny: IS_SHINY,
@@ -397,6 +399,7 @@ async function hpDexRender() {
         const imagemModernaEstatica = /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:png|webp)(?:[?#]|$)/i.test(url);
         img.classList.toggle('hp-hero-3ds', modelo3ds);
         img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
+        if (imagemModernaEstatica && !/\/champions\//i.test(url)) ampliarAreaVisivelRetro(img, url, 0.93);
         img.style.display = 'block';
         pending.style.display = 'none';
       };
