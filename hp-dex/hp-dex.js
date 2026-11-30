@@ -745,7 +745,11 @@ async function hpDexRender() {
   }
 
   function renderizarMovimentos() {
-    const rec = POKEDEX_DATA.records[CURRENT_GAME]; const allMoves = (rec.moves_by_method && rec.moves_by_method[CURRENT_METHOD]) || [];
+    const rec = POKEDEX_DATA.records[CURRENT_GAME];
+    const selectedForm = formaAtual(rec);
+    // Uma tabela própria da forma é integral: categoria vazia não herda golpes da forma base.
+    const moveTable = (selectedForm && selectedForm.moves_by_method) || rec.moves_by_method;
+    const allMoves = (moveTable && moveTable[CURRENT_METHOD]) || [];
     const moves = allMoves.filter(m => `${m.name||m.movement||''} ${m.type||''}`.toLocaleLowerCase('pt-BR').includes(MOVE_QUERY.toLocaleLowerCase('pt-BR')));
     const panel = document.getElementById('specieshint');
     if(panel) panel.innerHTML = `<div class="hp-review-meta"><div class="hp-review-chip"><span class="hp-review-kicker">STATUS DA EDIÇÃO</span><strong class="hp-review-status">${rec.review_status === 'approved' ? 'Revisado' : 'Revisão parcial'}</strong></div><div class="hp-review-chip"><span class="hp-review-kicker">ÚLTIMA REVISÃO</span><strong class="hp-review-date">${rec.last_review || 'Data não informada'}</strong></div></div><div class="hp-review-note"><div class="hp-review-label">O QUE VOCÊ ENCONTRA AQUI</div><p class="hp-review-description">${rec.learnset_notes || 'Movimentos listados para esta edição; auditoria factual em andamento.'}</p></div>`;
