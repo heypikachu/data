@@ -373,6 +373,11 @@ async function hpDexRender() {
     limparEscalaSpriteRetro(img);
     img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion');
     img.style.removeProperty('--hp-modern-transform');
+    const charizardLegado = pokemonId === 'charizard' && !app.dataset.hpDexRuntimeCommit;
+    if (charizardLegado) {
+      img.style.removeProperty('width');
+      img.style.removeProperty('max-height');
+    }
 
     const candidatos = gerarCandidatosSprite(rec, {
       shiny: IS_SHINY,
@@ -398,6 +403,11 @@ async function hpDexRender() {
         const modelo3ds = /\/versions\/generation-(?:vi\/|vii\/ultra-sun-ultra-moon\/)/i.test(url);
         const imagemModernaEstatica = /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:png|webp)(?:[?#]|$)/i.test(url);
         img.classList.toggle('hp-hero-3ds', modelo3ds);
+        if (charizardLegado && modelo3ds) {
+          // A postagem legada pode manter uma folha @main antiga no cache.
+          img.style.width = 'min(84%, 390px)';
+          img.style.maxHeight = 'min(390px, 84%)';
+        }
         img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
         if (imagemModernaEstatica && !/\/champions\//i.test(url)) ampliarAreaVisivelRetro(img, url, 0.93);
         img.style.display = 'block';
