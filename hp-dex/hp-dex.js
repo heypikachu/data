@@ -765,6 +765,34 @@ async function hpDexRender() {
     configurarAbasMovimentos(); renderizarMovimentos();
   }
 
+  // Organiza somente o resumo, sem alterar os encontros ou o texto editorial.
+  function organizarObtencaoRapida(rec) {
+    const texto = String(rec.obtaining || 'Obtenção não registrada nesta edição.').trim();
+    const entradas = (Array.isArray(rec.encounters) ? rec.encounters : [])
+      .filter(e => e && typeof e.location === 'string' && typeof e.details === 'string' && e.location.trim() && e.details.trim())
+      .map(e => ({local:e.location.trim(), detalhe:e.details.trim()}))
+      .map(e => ({...e, trecho:e.local + ': ' + e.detalhe}))
+      .sort((a,b) => b.trecho.length - a.trecho.length);
+    const grupos = new Map();
+    let restante = texto;
+    while (restante) {
+      // Só reconhecer trechos que correspondem aos dados reais da edição.
+      const entrada = entradas.find(e => restante.startsWith(e.trecho) &&
+        (!restante[e.trecho.length] || /[\s|]/.test(restante[e.trecho.length])));
+      if (!entrada) break;
+      if (!grupos.has(entrada.detalhe)) grupos.set(entrada.detalhe, new Set());
+      grupos.get(entrada.detalhe).add(entrada.local);
+      restante = restante.slice(entrada.trecho.length).trimStart();
+      if (restante.startsWith('|')) restante = restante.slice(1).trimStart();
+    }
+    const linhas = [...grupos].map(([detalhe, locais]) =>
+      '<span class="hp-quick-obtain-group"><span class="hp-quick-obtain-places">' +
+      escapeHtml([...locais].join(' · ')) +
+      '</span><span class="hp-quick-obtain-note">' + escapeHtml(detalhe) + '</span></span>');
+    if (restante) linhas.push('<span class="hp-quick-obtain-group hp-quick-obtain-prose">' + escapeHtml(restante) + '</span>');
+    return linhas.join('');
+  }
+
   function preencherRespostasRapidas() {
     const resHost = document.getElementById('directAnswers');
     if (!resHost) return;
@@ -777,7 +805,7 @@ async function hpDexRender() {
 
     resHost.innerHTML = `
       <div><small>COMO EVOLUIR</small><strong>${evoText}</strong></div>
-      <div><small>ONDE OBTER</small><strong>${rec.obtaining || 'Obtenção não registrada nesta edição.'}</strong></div>
+      <div><small>ONDE OBTER</small><strong class="hp-quick-obtain">${organizarObtencaoRapida(rec)}</strong></div>
       <div><small>DIFERENÇA DESTA EDIÇÃO</small><strong>${CURRENT_GAME === 'za' ? 'Combate em tempo real; recarga em segundos' : 'Consulte os detalhes da edição'}</strong></div>
     `;
   }
