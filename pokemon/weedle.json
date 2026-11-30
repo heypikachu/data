@@ -5708,7 +5708,11 @@
         "appearance": "Pokémon de treinador",
         "description": "Todd fotografa um Weedle de treinador; a cena apresenta uma coloração verde incomum.",
         "title_pt": "O teste definitivo",
-        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido."
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/weedle/anime/anime-ep056.webp",
+          "alt": "Weedle com uma coloração verde incomum devido a um erro de animação."
+        }
       },
       {
         "jp_number": 88,
@@ -5720,7 +5724,11 @@
         "appearance": "Pokémon selvagem",
         "description": "Um Weedle de coloração rosa habita Pinkan Island, onde os frutos alteram a coloração dos Pokémon.",
         "title_pt": "A ilha dos Pokémon rosa",
-        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido."
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/weedle/anime/anime-ep088.webp",
+          "alt": "Weedle de coloração rosa entre os Pokémon da Ilha Pinkan."
+        }
       },
       {
         "jp_number": 97,
@@ -5732,7 +5740,11 @@
         "appearance": "Pokémon selvagem",
         "description": "Weedle aparece entre os Pokémon insetos de Murcott Island.",
         "title_pt": "Tracey e os insetos",
-        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido."
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "image": {
+          "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/weedle/anime/anime-ep097.webp",
+          "alt": "Weedle e Caterpie na Ilha Murcott."
+        }
       },
       {
         "jp_number": 121,
