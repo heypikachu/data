@@ -766,6 +766,25 @@ async function hpDexRender() {
   }
 
   // Organiza somente o resumo, sem alterar os encontros ou o texto editorial.
+  // Notas de auditoria permanecem no JSON; apresentar somente conteúdo editorial.
+  // Créditos e avisos de licença fora deste campo permanecem intactos.
+  function notaPublicaMovimentos(rec) {
+    const original = typeof rec.learnset_notes === 'string' ? rec.learnset_notes.trim() : '';
+    if (!original) return 'Movimentos listados para esta edição; auditoria factual em andamento.';
+    return original
+      .replace(/Learnset por versão PokeAPI e tabela de Legends: Z-A de Serebii: níveis Plus, potência, recarga, máquinas e golpe Alfa\./gi, 'Movimentos de Pokémon Legends: Z-A, com níveis de aprendizado e níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa.')
+      .replace(/Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes\./gi, 'Movimentos e propriedades históricas específicos desta edição.')
+      .replace(/Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração;/gi, 'Transferências históricas e métodos especiais desta geração:')
+      .replace(/Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações\./gi, 'Movimentos, métodos de aprendizado e propriedades históricas específicos desta edição.')
+      .replace(/Conferência específica de golpes de pré-evolução: https:\/\/pokemondb\.net\/\S+?\/moves\/\d+\./gi, 'Golpes de pré-evolução considerados separadamente.')
+      .replace(/Revisão de métodos especiais e dados históricos: https:\/\/bulbapedia\.bulbagarden\.net\/\S+?_learnset\./gi, 'Métodos especiais e dados históricos considerados.')
+      .replace(/Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database \(geração \d+\);/gi, 'Golpes por nível e por tutores desta edição;')
+      .replace(/Potência, recarga e Plus conferidos com Serebii\./gi, 'Potência, recarga e níveis Plus específicos desta edição.')
+      .replace(/confrontados com a tabela específica de Legends: Z-A de Serebii/gi, 'específicos de Legends: Z-A')
+      .replace(/Golpes importados do conjunto de dados Pokémon\/6 da base de dados versionada pelo grupo de versão \d+\. Números TM\/HM\/TR verificados pelo identificador de item em machines\.csv; valores antigos restaurados por move_changelog\.csv, divisão físico\/especial histórica respeitada\./gi, 'Golpes, números de máquinas e propriedades históricas desta edição, respeitando a divisão entre ataques físicos e especiais.')
+      .replace(/Golpes e máquinas aproveitados do JSON histórico de Charmeleon, ainda sujeitos a conferência factual item a item\./gi, 'Golpes e máquinas desta edição, ainda sujeitos a conferência factual individual.');
+  }
+
   function organizarObtencaoRapida(rec) {
     const texto = String(rec.obtaining || 'Obtenção não registrada nesta edição.').trim();
     const entradas = (Array.isArray(rec.encounters) ? rec.encounters : [])
@@ -932,7 +951,7 @@ async function hpDexRender() {
     const rec = POKEDEX_DATA.records[CURRENT_GAME]; const allMoves = (rec.moves_by_method && rec.moves_by_method[CURRENT_METHOD]) || [];
     const moves = allMoves.filter(m => `${m.name||m.movement||''} ${m.type||''}`.toLocaleLowerCase('pt-BR').includes(MOVE_QUERY.toLocaleLowerCase('pt-BR')));
     const panel = document.getElementById('specieshint');
-    if(panel) panel.innerHTML = `<div class="hp-review-meta"><div class="hp-review-chip"><span class="hp-review-kicker">STATUS DA EDIÇÃO</span><strong class="hp-review-status">${rec.review_status === 'approved' ? 'Revisado' : 'Revisão parcial'}</strong></div><div class="hp-review-chip"><span class="hp-review-kicker">ÚLTIMA REVISÃO</span><strong class="hp-review-date">${rec.last_review || 'Data não informada'}</strong></div></div><div class="hp-review-note"><div class="hp-review-label">O QUE VOCÊ ENCONTRA AQUI</div><p class="hp-review-description">${rec.learnset_notes || 'Movimentos listados para esta edição; auditoria factual em andamento.'}</p></div>`;
+    if(panel) panel.innerHTML = `<div class="hp-review-meta"><div class="hp-review-chip"><span class="hp-review-kicker">STATUS DA EDIÇÃO</span><strong class="hp-review-status">${rec.review_status === 'approved' ? 'Revisado' : 'Revisão parcial'}</strong></div><div class="hp-review-chip"><span class="hp-review-kicker">ÚLTIMA REVISÃO</span><strong class="hp-review-date">${rec.last_review || 'Data não informada'}</strong></div></div><div class="hp-review-note"><div class="hp-review-label">O QUE VOCÊ ENCONTRA AQUI</div><p class="hp-review-description">${escapeHtml(notaPublicaMovimentos(rec))}</p></div>`;
     document.getElementById('learnbadge').textContent = `${GAME_NAMES[CURRENT_GAME]||CURRENT_GAME} · ${moves.length} REGISTROS`;
     
     if (moves && moves.length > 0) {
