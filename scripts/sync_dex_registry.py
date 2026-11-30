@@ -155,14 +155,19 @@ def official_alternate(url):
 
 
 def verified_url(slug, post_url):
-    # Prioridade ao permalink curto; se não for roteado, usar permalink Blogger no domínio oficial.
+    # O feed identifica a postagem; somente uma página real com o marcador
+    # correspondente confirma o endereço. O Blogger pode entregar HTML diferente
+    # para desktop e mobile. Não adivinhar permalinks nem ativar páginas de erro.
     candidates = [f"{SITE}/{slug}", official_alternate(post_url)]
     for candidate in dict.fromkeys(x for x in candidates if x):
-        try:
-            if slug in detect_slugs(fetch(candidate)):
-                return candidate
-        except RuntimeError:
-            pass
+        for url in (candidate, candidate + "?m=1"):
+            try:
+                slugs = detect_slugs(fetch(url))
+                if slug in slugs:
+                    return url
+                print(f"AVISO: {slug}: marcador ausente em {url}; encontrados: {sorted(slugs)}", file=sys.stderr)
+            except RuntimeError as exc:
+                print(f"AVISO: {slug}: {url}: {exc}", file=sys.stderr)
     return None
 
 
