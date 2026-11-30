@@ -5908,6 +5908,123 @@
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
       },
       {
+        "episode_code": "JN007",
+        "jp_number": 7,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Serving Up the Flute Cup!",
+        "title_pt": "A Copa da Flauta!",
+        "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN009",
+        "jp_number": 9,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Finding a Legend!",
+        "title_pt": "Encontrando uma Lenda!",
+        "title_ja": "あの日の誓い！ジョウト地方のホウオウ伝説！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN011",
+        "jp_number": 11,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Best Friend... Worst Nightmare!",
+        "title_pt": "Melhor Amigo… Pior Pesadelo!",
+        "title_ja": "コハルとワンパチと、時々、ゲンガー",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN014",
+        "jp_number": 14,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Raid Battle in the Ruins!",
+        "title_pt": "Batalha de Reide nas Ruínas!",
+        "title_ja": "初イッシュ地方！遺跡でレイドバトル！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN023",
+        "jp_number": 23,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Panic in the Park!",
+        "title_pt": "Pânico no Parque!",
+        "title_ja": "大パニック！サクラギパーク！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN031",
+        "jp_number": 31,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "The Cuteness Quotient!",
+        "title_pt": "Excesso de Fofura!",
+        "title_ja": "ヒンバスのきれいなウロコ",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN035",
+        "jp_number": 35,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Gotta Catch a What?!",
+        "title_pt": "Temos que Pegar o Quê?",
+        "title_ja": "ピカチュウ、ゲットだぜ！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN050",
+        "jp_number": 50,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre Pokémon",
+        "title_en": "A Pinch of This, a Pinch of That!",
+        "title_pt": "Uma Pitada Disso, uma Pitada Daquilo!",
+        "title_ja": "ガラルの化石！がっちゃんこ！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN062",
+        "jp_number": 62,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre Pokémon",
+        "title_en": "Not Too Close for Comfort!",
+        "title_pt": "Não Tão Perto para o Conforto!",
+        "title_ja": "じめじめジメレオン",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
         "episode_code": "JN070",
         "jp_number": 70,
         "season_reference": 24,
@@ -5919,6 +6036,32 @@
         "appearance": "Participação confirmada",
         "description": "Um Kakuna pertence a um treinador.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN070"
+      },
+      {
+        "episode_code": "JN094",
+        "jp_number": 94,
+        "season_reference": 25,
+        "season": "Jornadas Supremas Pokémon",
+        "title_en": "Suffering the Flings and Arrows!",
+        "title_pt": "Sofrendo com Lançamentos e Flechas!",
+        "title_ja": "ヘラクロスロス、恋するカイロス",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
+      },
+      {
+        "episode_code": "JN136",
+        "jp_number": 136,
+        "season_reference": 25,
+        "season": "Jornadas Supremas Pokémon",
+        "title_en": "These Could Be the Start of Something Big!",
+        "title_pt": "Esse pode ser o começo de uma coisa maior!",
+        "title_ja": "サトシとゴウ！あらたなる旅立ち！！",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna de Goh aparece neste episódio.",
+        "source": "https://www.serebii.net/anime/dex/014.shtml"
       },
       {
         "episode_code": "JN137",
@@ -6077,7 +6220,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação.",
     "sources": [
       "https://pokemondb.net/pokedex/kakuna",
       "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)",
@@ -6088,7 +6231,8 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_footprint",
       "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png",
       "https://www.serebii.net/pokedex-sv/kakuna/",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes",
+      "https://www.serebii.net/anime/dex/014.shtml"
     ],
     "pending_verification": [
       "Revisar individualmente todos os golpes históricos, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
