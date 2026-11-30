@@ -102,3 +102,35 @@ test('registro válido porém antigo não bloqueia o próximo Pokémon publicado
   assert.equal(calls.find(c=>c.url.includes('api.github.com')).options.headers.Accept,'application/vnd.github.raw+json');
   assert.match(ENGINE,/revalidarLinksDex\(true\)/);
 });
+
+test('hero retro: escala inteira e limitada somente para pixel art de gerações I–V',()=>{
+  const start = ENGINE.indexOf('  function escalaSpriteRetro(');
+  const end = ENGINE.indexOf('  function atualizarImagem(',start);
+  assert.ok(start >= 0 && end > start);
+  const ctx = vm.runInNewContext('(()=>{'+ENGINE.slice(start,end)+'return {escalaSpriteRetro,dimensionarSpriteRetro};})()');
+  const retro = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/yellow/transparent/16.png';
+  const emerald = retro.replace('generation-i/yellow/transparent','generation-iii/emerald');
+  const gif = retro.replace('generation-i/yellow/transparent/16.png','generation-v/black-white/animated/16.gif');
+  const modern = retro.replace('generation-i/yellow/transparent/16.png','generation-ix/legends-za/16.webp');
+  const home = 'https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/16.png';
+  assert.equal(ctx.escalaSpriteRetro(retro,56,56),280);
+  assert.equal(ctx.escalaSpriteRetro(emerald,64,64),320);
+  assert.equal(ctx.escalaSpriteRetro(gif,40,60),200);
+  assert.equal(ctx.escalaSpriteRetro(modern,64,64),0);
+  assert.equal(ctx.escalaSpriteRetro(home,64,64),0);
+  assert.equal(ctx.escalaSpriteRetro(retro,256,256),0);
+  assert.equal(ctx.escalaSpriteRetro(retro,0,0),0);
+  const classes = new Set(), styles = new Map();
+  const img = {naturalWidth:56,naturalHeight:56,
+    classList:{add:k=>classes.add(k),remove:k=>classes.delete(k)},
+    style:{setProperty:(k,v)=>styles.set(k,v),removeProperty:k=>styles.delete(k)}};
+  ctx.dimensionarSpriteRetro(img,retro);
+  assert.equal(classes.has('hp-hero-retro'),true);
+  assert.equal(styles.get('--hp-retro-width'),'280px');
+  ctx.dimensionarSpriteRetro(img,modern);
+  assert.equal(classes.has('hp-hero-retro'),false);
+  assert.equal(styles.has('--hp-retro-width'),false);
+  const css = fs.readFileSync(path.join(__dirname,'..','hp-dex','hp-dex.css'),'utf8');
+  assert.match(css,/#hp-dex-app #charart\.hp-hero-retro\s*\{[^}]*image-rendering:\s*pixelated/);
+  assert.match(ENGINE,/img\.onload = \(\) => \{\s*dimensionarSpriteRetro\(img, url\)/);
+});
