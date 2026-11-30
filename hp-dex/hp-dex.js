@@ -24,6 +24,31 @@ async function hpDexRender() {
 
   const GAME_LIST = { "I": ["rb", "yellow", "red-jp", "green-jp", "blue-jp"], "II": ["gold", "silver", "crystal"], "III": ["ruby", "sapphire", "emerald", "firered", "leafgreen"], "IV": ["diamond", "pearl", "platinum", "heartgold", "soulsilver"], "V": ["black", "white", "black2", "white2"], "VI": ["x", "y", "omega-ruby", "alpha-sapphire"], "VII": ["sun", "moon", "ultra-sun", "ultra-moon", "lets-go-pikachu", "lets-go-eevee"], "VIII": ["sword", "shield", "brilliant-diamond", "shining-pearl", "legends-arceus"], "IX": ["scarlet", "violet", "za"] };
   
+  const SPRITE_POR_EDICAO = [
+    ['rb blue-jp', 'i/red-blue/transparent'],
+    ['red-jp green-jp', 'i/red-green-japan'],
+    ['yellow', 'i/yellow/transparent'],
+    ['gold', 'ii/gold/transparent'],
+    ['silver', 'ii/silver/transparent'],
+    ['crystal', 'ii/crystal/transparent'],
+    ['ruby sapphire', 'iii/ruby-sapphire'],
+    ['emerald', 'iii/emerald'],
+    ['firered leafgreen', 'iii/firered-leafgreen'],
+    ['diamond pearl', 'iv/diamond-pearl'],
+    ['platinum', 'iv/platinum'],
+    ['heartgold soulsilver', 'iv/heartgold-soulsilver'],
+    ['black white black2 white2', 'v/black-white'],
+    ['x y', 'vi/x-y'],
+    ['omega-ruby alpha-sapphire', 'vi/omega-ruby-alpha-sapphire'],
+    ['sun moon ultra-sun ultra-moon', 'vii/ultra-sun-ultra-moon', 'gif'],
+    ['lets-go-pikachu lets-go-eevee', 'vii/lets-go-pikachu-lets-go-eevee', 'gif'],
+    ['sword shield', 'viii/sword-shield', 'webp'],
+    ['brilliant-diamond shining-pearl', 'viii/brilliant-diamond-shining-pearl', 'webp'],
+    ['legends-arceus', 'viii/legends-arceus', 'webp'],
+    ['scarlet violet', 'ix/scarlet-violet', 'webp'],
+    ['za', 'ix/legends-za', 'webp']
+  ];
+
   // Seleção persistente por espécie: visita inicial = última edição cadastrada.
   // Cada espécie tem seu próprio jogo salvo; nenhum outro Pokémon é afetado.
   const GAME_STORAGE_KEY = `hp-dex-ultimo-jogo:${pokemonId}`;
@@ -178,6 +203,22 @@ async function hpDexRender() {
   // ============================================================
   //  GERA LISTA ORDENADA DE CANDIDATOS A SPRITE
   // ============================================================
+  function candidatosSpriteDaEdicao(jogo, numero, shiny, sex) {
+    const edicao = SPRITE_POR_EDICAO.find(([jogos]) => jogos.split(' ').includes(jogo));
+    if (!edicao || !Number.isInteger(numero) || numero < 1) return [];
+    const [, pasta, extensao = 'png'] = edicao;
+    const geracao = pasta.split('/')[0];
+    const temShiny = shiny && geracao !== 'i';
+    const temFemea = sex === 'female' && !['i', 'ii', 'iii'].includes(geracao);
+    const variantes = [];
+    if (temShiny && temFemea) variantes.push('shiny/female/');
+    if (temShiny) variantes.push('shiny/');
+    if (temFemea) variantes.push('female/');
+    variantes.push('');
+    const base = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-';
+    return variantes.map(variante => `${base}${pasta}/${variante}${numero}.${extensao}`);
+  }
+
   function gerarCandidatosSprite(rec, { shiny = false, sex = 'male', formSprite = null } = {}) {
     const homeDefault = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/${parseInt(POKEDEX_DATA.number,10)}.png`;
     const base = formSprite || rec.sprite || homeDefault;
@@ -195,9 +236,13 @@ async function hpDexRender() {
       push(formSprite);
       return cands;
     }
-    if (shiny && sex === 'female' && rec.sprite_female_shiny) push(rec.sprite_female_shiny);
-    if (shiny && rec.sprite_shiny) push(rec.sprite_shiny);
-    if (sex === 'female' && rec.sprite_female) push(rec.sprite_female);
+    const variantes = [
+      shiny && sex === 'female' && rec.sprite_female_shiny,
+      shiny && rec.sprite_shiny,
+      sex === 'female' && rec.sprite_female
+    ].filter(Boolean);
+    const spriteHome = url => /\/other\/home\//i.test(url);
+    for (const url of variantes.filter(url => !spriteHome(url))) push(url);
 
     if (SPRITE_BASE_URL) {
       const id = POKEDEX_DATA.number;
@@ -210,6 +255,12 @@ async function hpDexRender() {
         push(`${SPRITE_BASE_URL}/${gameKey}/${nome}.png`);
       }
     }
+
+    const daEdicao = candidatosSpriteDaEdicao(CURRENT_GAME, parseInt(POKEDEX_DATA.number, 10), shiny, sex);
+    daEdicao.slice(0, -1).forEach(push);
+    if (!spriteHome(base)) push(base);
+    daEdicao.forEach(push);
+    for (const url of variantes.filter(spriteHome)) push(url);
 
     const m = base.match(/^(.*\/other\/home\/)(?:shiny\/)?(?:female\/)?([^/]+\.png)$/);
     if (m) {
@@ -319,6 +370,7 @@ async function hpDexRender() {
     const pending = document.getElementById('formArtworkPending');
     if (!img || !pending) return;
     limparEscalaSpriteRetro(img);
+    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion');
 
     const candidatos = gerarCandidatosSprite(rec, {
       shiny: IS_SHINY,
@@ -341,6 +393,10 @@ async function hpDexRender() {
       const [url, ...resto] = lista;
       img.onload = () => {
         dimensionarSpriteRetro(img, url);
+        const modelo3ds = /\/versions\/generation-(?:vi\/|vii\/ultra-sun-ultra-moon\/)/i.test(url);
+        const imagemModernaEstatica = /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:png|webp)(?:[?#]|$)/i.test(url);
+        img.classList.toggle('hp-hero-3ds', modelo3ds);
+        img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
         img.style.display = 'block';
         pending.style.display = 'none';
       };
