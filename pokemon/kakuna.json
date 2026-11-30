@@ -502,9 +502,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -849,9 +870,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -992,9 +1034,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1123,9 +1186,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1254,9 +1338,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1422,9 +1527,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1578,9 +1704,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1709,9 +1856,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1847,9 +2015,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -1985,9 +2174,30 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -2133,9 +2343,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -2305,9 +2546,40 @@
             "pp": 20
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -2657,9 +2929,40 @@
             "pp": 20
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_exp": "71",
       "base_friendship": "70"
@@ -2801,9 +3104,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -2932,9 +3266,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3091,9 +3456,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3250,9 +3646,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3399,9 +3826,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3542,9 +4000,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3706,9 +4195,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -3870,9 +4390,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -4006,9 +4557,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -4142,9 +4724,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -4306,9 +4919,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -4470,9 +5114,40 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Bug Bite",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/kakuna/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "72"
@@ -6301,7 +6976,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida, golpes herdados de Red/Blue/Yellow, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida, golpes herdados de Red/Blue/Yellow, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão. Prioridade editorial absoluta: auditoria de golpes antes da liberação. Nesta revisão, os movimentos herdados foram conferidos nas tabelas por versão das gerações II–VII (exceto Let's Go); registrados em other. Não certifica todos os demais golpes, propriedades, transferências ou edições. Divergência de Harden em Yellow entre fontes: manter provisoriamente o registro até reconciliação do código e das tabelas.",
     "sources": [
       "https://pokemondb.net/pokedex/kakuna",
       "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)",
@@ -6318,10 +6993,18 @@
       "https://www.pokemythology.net/guia-de-episodios/temporada23/",
       "https://bulbapedia.bulbagarden.net/wiki/JNM03",
       "https://bulbapedia.bulbagarden.net/wiki/PM008",
-      "https://bulbapedia.bulbagarden.net/wiki/PM079"
+      "https://bulbapedia.bulbagarden.net/wiki/PM079",
+      "https://pokemondb.net/pokedex/kakuna/moves/2",
+      "https://pokemondb.net/pokedex/kakuna/moves/3",
+      "https://pokemondb.net/pokedex/kakuna/moves/4",
+      "https://pokemondb.net/pokedex/kakuna/moves/5",
+      "https://pokemondb.net/pokedex/kakuna/moves/6",
+      "https://pokemondb.net/pokedex/kakuna/moves/7",
+      "https://bulbapedia.bulbagarden.net/wiki/String_Shot",
+      "https://github.com/pret/pokeyellow/blob/master/data/pokemon/evos_moves.asm"
     ],
     "pending_verification": [
-      "Revisar golpes das gerações II–VIII e dados exclusivos de Red/Green/Blue japoneses; conferir sprites por versão, locais de encontro e entradas exclusivas. Geração I internacional revisada parcialmente (golpes herdados e propriedades históricas pontuais).",
+      "BLOQUEIO EDITORIAL: concluir auditoria de todos os learnsets por edição e método, incluindo níveis, máquinas, PP, precisão, potência, categoria histórica e transferências legais; conferir divergência de Harden em Yellow, edições japonesas, Let's Go, BDSP e Legends: Z-A. Golpes herdados de gerações II–VII (exceto Let's Go) revisados, não equivalem a revisão integral.",
       "Completar inventário de anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR restantes e confrontar títulos da temporada 23 com fonte primária, quando disponível.",
       "Preparar candidatos de capturas/ícones reais, aprovar no Assistente v1.9 pelo fluxo permitido e conferir renderização e registry."
     ],
