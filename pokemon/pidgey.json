@@ -576,7 +576,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "yellow": {
@@ -972,7 +972,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "gold": {
@@ -1640,7 +1640,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "silver": {
@@ -2302,7 +2302,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "crystal": {
@@ -2991,7 +2991,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ruby": {
@@ -3485,7 +3485,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "sapphire": {
@@ -3979,7 +3979,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "firered": {
@@ -4568,7 +4568,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "leafgreen": {
@@ -5157,7 +5157,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "emerald": {
@@ -5642,7 +5642,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "diamond": {
@@ -6303,7 +6303,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "pearl": {
@@ -6964,7 +6964,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "platinum": {
@@ -7654,7 +7654,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "heartgold": {
@@ -8665,7 +8665,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "soulsilver": {
@@ -9646,7 +9646,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "black": {
@@ -10327,7 +10327,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "white": {
@@ -11008,7 +11008,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "black2": {
@@ -11714,7 +11714,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "white2": {
@@ -12420,7 +12420,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "x": {
@@ -13138,7 +13138,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "y": {
@@ -13856,7 +13856,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "omega-ruby": {
@@ -14571,7 +14571,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "alpha-sapphire": {
@@ -15286,7 +15286,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "sun": {
@@ -16051,7 +16051,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "moon": {
@@ -16816,7 +16816,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ultra-sun": {
@@ -17606,7 +17606,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ultra-moon": {
@@ -18396,7 +18396,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais desta geração: Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "lets-go-pikachu": {
@@ -18940,7 +18940,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "lets-go-eevee": {
@@ -19484,7 +19484,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "brilliant-diamond": {
@@ -19967,7 +19967,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "shining-pearl": {
@@ -20450,7 +20450,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "red-jp": {
@@ -20852,7 +20852,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "green-jp": {
@@ -21254,7 +21254,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "blue-jp": {
@@ -21656,7 +21656,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
       "last_review": "30/11/2026"
     },
     "za": {
@@ -22085,7 +22085,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset por versão PokeAPI e tabela de Legends: Z-A de Serebii: níveis Plus, potência, recarga, máquinas e golpe Alfa.",
+      "learnset_notes": "Movimentos de Pokémon Legends: Z-A, com níveis de aprendizado e níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa.",
       "last_review": "30/11/2026"
     }
   },
@@ -22227,6 +22227,43 @@
     ]
   },
   "audit": {
+    "editorial_note_archive": {
+      "rb": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "yellow": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "gold": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "silver": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "crystal": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "ruby": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "sapphire": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "firered": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "leafgreen": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "emerald": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "diamond": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "pearl": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "platinum": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "heartgold": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "soulsilver": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "black": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "white": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "black2": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "white2": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "x": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "y": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "omega-ruby": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "alpha-sapphire": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "sun": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "moon": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "ultra-sun": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "ultra-moon": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
+      "lets-go-pikachu": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "lets-go-eevee": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "brilliant-diamond": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "shining-pearl": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "red-jp": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "green-jp": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "blue-jp": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "za": "Learnset por versão PokeAPI e tabela de Legends: Z-A de Serebii: níveis Plus, potência, recarga, máquinas e golpe Alfa."
+    },
     "status": "partial",
     "review_date": "30/11/2026",
     "notes": "Ficha inédita. Aprendizado direto extraído de grupos de versão PokeAPI e propriedades retroativas do changelog; Z-A confrontado com Serebii e amostras históricas Pokémon Database. Não certifica inventário integral de transferências intergeracionais e eventos, nem revisão independente de todos os atributos. Não publicar até concluir revisão factual. As pegadas referenciam o arquivo original verificado no repositório pret; hospedagem H!P a concluir. 35 edições, 1347 registros diretos, 63 registros de métodos adicionais. Complemento: 190 registros por edição de transferências documentadas e métodos especiais (8 registros XD/Dream World); 5 correções de precisão de Mimic na geração I.",
