@@ -1174,7 +1174,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -1805,7 +1805,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -2244,7 +2244,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -2677,7 +2677,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -3110,7 +3110,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -3543,7 +3543,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -4013,7 +4013,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -4483,7 +4483,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -5047,7 +5047,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -5680,7 +5680,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -6313,7 +6313,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -6604,6 +6604,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -7023,7 +7033,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -7341,6 +7351,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -7802,7 +7822,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -8120,6 +8140,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -8513,7 +8543,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -8720,6 +8750,26 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
           }
         ]
       },
@@ -9106,7 +9156,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -9313,6 +9363,26 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
           }
         ]
       },
@@ -9706,7 +9776,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -10004,6 +10074,36 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
           }
         ]
       },
@@ -10390,7 +10490,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -10688,6 +10788,36 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
           }
         ]
       },
@@ -10940,7 +11070,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Cut",
@@ -11109,7 +11239,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -11588,7 +11718,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Cut",
@@ -11757,7 +11887,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -12305,7 +12435,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Cut",
@@ -12484,7 +12614,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -12784,6 +12914,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -13105,7 +13245,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Cut",
@@ -13284,7 +13424,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -13584,6 +13724,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -13925,7 +14075,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Toxic",
@@ -14084,7 +14234,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -14632,7 +14782,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Toxic",
@@ -14791,7 +14941,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -15346,7 +15496,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Toxic",
@@ -15505,7 +15655,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -15812,6 +15962,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -16160,7 +16320,7 @@
             "power": "—",
             "accuracy": "—",
             "pp": 20,
-            "machine": "HM00"
+            "machine": "TM100"
           },
           {
             "name": "Toxic",
@@ -16319,7 +16479,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -16626,6 +16786,16 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Iron Defense",
+            "method": "other",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
           }
         ]
       },
@@ -16919,7 +17089,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM05"
           },
           {
@@ -17086,7 +17256,38 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          }
+        ]
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
@@ -17385,7 +17586,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM05"
           },
           {
@@ -17552,7 +17753,38 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          }
+        ]
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
@@ -17952,7 +18184,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -18539,7 +18771,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -18976,7 +19208,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -19037,7 +19269,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -19054,7 +19286,38 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          }
+        ]
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
@@ -19303,7 +19566,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -19364,7 +19627,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -19381,7 +19644,38 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          }
+        ]
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
@@ -19630,7 +19924,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -19691,7 +19985,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -19708,7 +20002,38 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          }
+        ]
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
@@ -20272,9 +20597,19 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Outrage",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Físico",
+            "power": 120,
+            "cooldown": 15,
+            "note": "Golpe garantido de exemplares Alfa da espécie."
+          }
+        ]
       },
-      "learnset_notes": "Golpes de Legends: Z-A com potência e recarga em segundos próprias da edição; níveis de golpes Plus informados para aprendizado por nível e evolução. Localizações registradas sem estimativa de nível ou frequência.",
+      "learnset_notes": "Golpes de Legends: Z-A com potência e recarga em segundos próprias da edição; níveis de golpes Plus informados para aprendizado por nível e evolução. Localizações registradas sem estimativa de nível ou frequência. Níveis, golpes de evolução, máquinas, potência, recarga e níveis Plus confrontados com a tabela específica de Legends: Z-A de Serebii; golpe Alfa garantido também cadastrado.",
       "last_review": "30/11/2026"
     }
   },
@@ -21156,7 +21491,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida e autoria de Mega Beedrill por Hitoshi Ariga, golpes herdados de Red/Blue/Yellow, correções de precisão de Mimic e PP de Rest, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo; Pokémon XD cadastrado como derivado. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão. Prioridade editorial absoluta: auditoria de golpes antes da liberação. Nesta revisão, os movimentos herdados foram conferidos nas tabelas por versão das gerações II–VII (exceto Let's Go); registrados em other. Não certifica todos os demais golpes, propriedades, transferências ou edições. Divergência de Harden em Yellow entre fontes: manter provisoriamente o registro até reconciliação do código e das tabelas.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida e autoria de Mega Beedrill por Hitoshi Ariga, golpes herdados de Red/Blue/Yellow, correções de precisão de Mimic e PP de Rest, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo; Pokémon XD cadastrado como derivado. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão. Prioridade editorial absoluta: auditoria de golpes antes da liberação. Nesta revisão, os movimentos herdados foram conferidos nas tabelas por versão das gerações II–VII (exceto Let's Go); registrados em other. Não certifica todos os demais golpes, propriedades, transferências ou edições. Divergência de Harden em Yellow entre fontes: manter provisoriamente o registro até reconciliação do código e das tabelas. Auditoria prioritária de golpes: comparação automatizada dos 35 registros de edição com os grupos de versão da base PokeAPI (nível, evolução, máquinas, ovos e tutores), incluindo versões japonesas e Legends: Z-A; 1.447 registros diretos coincidentes antes das correções pontuais de códigos/atributos. Comparação de potência, PP e precisão numérica histórica via moves.csv e move_changelog.csv; códigos de máquinas comparados com machines.csv. Esta base não constitui fonte independente de geração dos dados; verificações adicionais com Bulbapedia, Pokémon Database e Serebii revelaram lacunas. Rest corrigido para 10 PP nas gerações I–VIII, Mimic para 100% na I, Confide TM100, Iron Defense herdado de Kakuna e movimentos históricos Dream World na V. Pré-evoluções nas edições japonesas e Let's Go complementadas. Legends: Z-A: tabela de poder/recarga/Plus confrontada com Serebii e golpe Alfa incluído. Não certifica transferências, eventos e todos os atributos históricos por uma segunda fonte. Não liberar editorialmente até conclusão.",
     "sources": [
       "https://pokemondb.net/pokedex/beedrill",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)",
@@ -21186,10 +21521,23 @@
       "https://pokemondb.net/pokedex/beedrill/moves/6",
       "https://pokemondb.net/pokedex/beedrill/moves/7",
       "https://bulbapedia.bulbagarden.net/wiki/String_Shot",
-      "https://github.com/pret/pokeyellow/blob/master/data/pokemon/evos_moves.asm"
+      "https://github.com/pret/pokeyellow/blob/master/data/pokemon/evos_moves.asm",
+      "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/15/index.json",
+      "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/13/index.json",
+      "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/moves.csv",
+      "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/move_changelog.csv",
+      "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/machines.csv",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VIII_learnset",
+      "https://pokemondb.net/move/rest/1000",
+      "https://bulbapedia.bulbagarden.net/wiki/TM100",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_I_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
     ],
     "pending_verification": [
-      "BLOQUEIO EDITORIAL: concluir auditoria de todos os learnsets por edição e método, incluindo níveis, máquinas, PP, precisão, potência, categoria histórica e transferências legais; conferir divergência de Harden em Yellow, edições japonesas, Let's Go, BDSP e Legends: Z-A. Golpes herdados de gerações II–VII (exceto Let's Go) revisados, não equivalem a revisão integral.",
+      "BLOQUEIO EDITORIAL: comparação direta 35/35 edições concluída com fonte estruturada, mas falta validação independente integral de todos os atributos históricos e inventário de eventos/transferências legais (incluindo XD e Pokémon Bank); resolver divergência de Harden em Yellow entre fontes e confirmar exceções. Não marcar complete.",
       "Completar inventário de anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR restantes e confrontar títulos da temporada 23 com fonte primária, quando disponível.",
       "Preparar candidatos de capturas/ícones reais, aprovar no Assistente v1.9 pelo fluxo permitido e conferir renderização e registry."
     ],
