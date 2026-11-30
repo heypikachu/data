@@ -77,7 +77,7 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Fearow",
-      "description": "Arquivo original do jogo; referência a conferir e hospedar no H!P.",
+      "description": "Pegada original de Pokémon Emerald; arquivo de origem verificado. Cópia transparente no H!P ainda pendente.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/fearow/footprint.png",
       "icon": {
         "name": "F0022.png",
@@ -168,8 +168,39 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Red · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Blue · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Red · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Blue · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Red · nível 38–43"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Blue · nível 38–43"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -496,8 +527,34 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Yellow · nível 19"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Yellow · nível 24"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Yellow · nível 27–29"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Yellow · nível 24"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Yellow · nível 40–45"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -826,8 +883,69 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 18 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 18 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 28–30 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 28–30 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 7 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Gold · nível 7 · Time Day"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -1198,6 +1316,116 @@
             "accuracy": 100,
             "pp": 40,
             "note": "Aprendido por Spearow antes de evoluir (ovo)."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Whirlwind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Pay Day",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sonic Boom",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "20 fixo",
+            "accuracy": 90,
+            "pp": 20,
+            "note": "Distribuição histórica no Pokémon Center de Nova York; Fearow pode herdar por evolução."
           }
         ]
       },
@@ -1288,8 +1516,69 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 18 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 18 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 28–30 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 28–30 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 7 · Time Day"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Silver · nível 7 · Time Morning"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -1660,6 +1949,116 @@
             "accuracy": 100,
             "pp": 40,
             "note": "Aprendido por Spearow antes de evoluir (ovo)."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Whirlwind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Pay Day",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sonic Boom",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "20 fixo",
+            "accuracy": 90,
+            "pp": 20,
+            "note": "Distribuição histórica no Pokémon Center de Nova York; Fearow pode herdar por evolução."
           }
         ]
       },
@@ -1750,8 +2149,79 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Johto Route 42",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 16 · Time Day"
+        },
+        {
+          "location": "Johto Route 42",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 16 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 30–32 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 30–32 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 7 · Time Day"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Crystal · nível 7 · Time Morning"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -2122,6 +2592,116 @@
             "accuracy": 100,
             "pp": 40,
             "note": "Aprendido por Spearow antes de evoluir (ovo)."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Whirlwind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Pay Day",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Sonic Boom",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "20 fixo",
+            "accuracy": 90,
+            "pp": 20,
+            "note": "Distribuição histórica no Pokémon Center de Nova York; Fearow pode herdar por evolução."
           }
         ]
       },
@@ -2219,7 +2799,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Troca ou transferência compatível; também por evolução.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -2768,7 +3348,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Troca ou transferência compatível; também por evolução.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -3317,8 +3897,64 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 40–44"
+        },
+        {
+          "location": "Mt Ember",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 38–40"
+        },
+        {
+          "location": "Kindle Road",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 36"
+        },
+        {
+          "location": "Treasure Beach",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 36–40"
+        },
+        {
+          "location": "Cape Brink",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 36"
+        },
+        {
+          "location": "Water Path",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 48–50"
+        },
+        {
+          "location": "Ruin Valley",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 49"
+        },
+        {
+          "location": "Canyon Entrance",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 48–50"
+        },
+        {
+          "location": "Sevault Canyon",
+          "method": "Encontro selvagem",
+          "details": "Firered · nível 50"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -3864,8 +4500,64 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 40–44"
+        },
+        {
+          "location": "Mt Ember",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 38–40"
+        },
+        {
+          "location": "Kindle Road",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 36"
+        },
+        {
+          "location": "Treasure Beach",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 36–40"
+        },
+        {
+          "location": "Cape Brink",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 36"
+        },
+        {
+          "location": "Water Path",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 48–50"
+        },
+        {
+          "location": "Ruin Valley",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 49"
+        },
+        {
+          "location": "Canyon Entrance",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 48–50"
+        },
+        {
+          "location": "Sevault Canyon",
+          "method": "Encontro selvagem",
+          "details": "Leafgreen · nível 50"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -4411,7 +5103,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Troca ou transferência compatível; também por evolução.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -4952,8 +5644,69 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 54 · Time Morning"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 54 · Time Day"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 55 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 51 · Swarm No"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 50–52 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 50–52 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 54 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 54 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 55 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 52 · Swarm No"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 51–53 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Diamond · nível 51–53 · Time Day"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -5564,6 +6317,26 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -5661,8 +6434,69 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 54 · Time Morning"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 54 · Time Day"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 55 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 51 · Swarm No"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 50–52 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 50–52 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 54 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 54 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 55 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 52 · Swarm No"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 51–53 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Pearl · nível 51–53 · Time Day"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -6273,6 +7107,26 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -6370,8 +7224,64 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 51 · Time Morning"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 51 · Time Day"
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 53 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 48–50 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 48–50 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 225",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 49 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 51 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 51 · Time Day"
+        },
+        {
+          "location": "Sinnoh Route 227",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 53 · Radar Off"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 48–50 · Time Morning"
+        },
+        {
+          "location": "Sinnoh Sea Route 226",
+          "method": "Encontro selvagem",
+          "details": "Platinum · nível 48–50 · Time Day"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -6976,6 +7886,26 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -7073,8 +8003,134 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Johto Route 47",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 34"
+        },
+        {
+          "location": "Johto Route 48",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 21 · Radio Off"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 18 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 18 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 28–30 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 28–30 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 28 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 28 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 27 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 7 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 7 · Time Day"
+        },
+        {
+          "location": "Johto Safari Zone Peak",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 44 · Johto Safari Blocks Forest Min 5"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 38 · Johto Safari Blocks Plains Min 3"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 15–17 · Time Night, Johto Safari Blocks Inactive"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 41 · Time Night, Johto Safari Blocks Peak Min 6"
+        },
+        {
+          "location": "Johto Safari Zone Wasteland",
+          "method": "Encontro selvagem",
+          "details": "Heartgold · nível 15–17 · Time Night, Johto Safari Blocks Inactive"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -7687,6 +8743,26 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -7784,8 +8860,134 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Johto Route 47",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 34"
+        },
+        {
+          "location": "Johto Route 48",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 21 · Radio Off"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 15 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 15 · Time Day"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 18 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 18 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 16",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 28–30 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 28–30 · Time Day"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 28 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 28 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27–29 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27–29 · Time Day"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27 · Time Morning, Radio Off"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 27 · Time Day, Radio Off"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 7 · Time Morning"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 7 · Time Day"
+        },
+        {
+          "location": "Johto Safari Zone Peak",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 44 · Johto Safari Blocks Forest Min 5"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 38 · Johto Safari Blocks Plains Min 3"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 15–17 · Time Night, Johto Safari Blocks Inactive"
+        },
+        {
+          "location": "Johto Safari Zone Desert",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 41 · Time Night, Johto Safari Blocks Peak Min 6"
+        },
+        {
+          "location": "Johto Safari Zone Wasteland",
+          "method": "Encontro selvagem",
+          "details": "Soulsilver · nível 15–17 · Time Night, Johto Safari Blocks Inactive"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -8398,6 +9600,26 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -8495,8 +9717,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Unova Route 15",
+          "method": "Encontro selvagem",
+          "details": "Black · nível 48–50"
+        },
+        {
+          "location": "Unova Route 15",
+          "method": "Grama escura",
+          "details": "Black · nível 58–60"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -9057,6 +10290,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -9154,8 +10507,19 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Unova Route 15",
+          "method": "Encontro selvagem",
+          "details": "White · nível 48–50"
+        },
+        {
+          "location": "Unova Route 15",
+          "method": "Grama escura",
+          "details": "White · nível 58–60"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -9716,6 +11080,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -9813,7 +11297,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Método específico ainda em revisão; evolução no nível 20.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -10388,6 +11872,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -10485,7 +12089,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Método específico ainda em revisão; evolução no nível 20.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -11060,6 +12664,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -11157,8 +12881,14 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kalos Victory Road Outside",
+          "method": "Sky Ambush",
+          "details": "X · nível 57–59"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -11739,6 +13469,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -11836,8 +13686,14 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kalos Victory Road Outside",
+          "method": "Sky Ambush",
+          "details": "Y · nível 57–59"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -12418,6 +14274,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -12515,7 +14491,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Troca ou transferência compatível; também por evolução.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -13102,6 +15078,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -13199,7 +15295,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Troca ou transferência compatível; também por evolução.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -13786,6 +15882,126 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -13883,8 +16099,44 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Alola Route 10",
+          "method": "Encontro selvagem",
+          "details": "Sun · nível 24–27"
+        },
+        {
+          "location": "Alola Route 10",
+          "method": "Bubbling Spots",
+          "details": "Sun · nível 24–27"
+        },
+        {
+          "location": "Alola Route 17 Northeast",
+          "method": "Encontro selvagem",
+          "details": "Sun · nível 31–34"
+        },
+        {
+          "location": "Alola Route 17 West",
+          "method": "Encontro selvagem",
+          "details": "Sun · nível 31–34"
+        },
+        {
+          "location": "Mount Hokulani Main",
+          "method": "Encontro selvagem",
+          "details": "Sun · nível 25–28"
+        },
+        {
+          "location": "Poni Plains North",
+          "method": "Bubbling Spots",
+          "details": "Sun · nível 54–57"
+        },
+        {
+          "location": "Poni Plains West",
+          "method": "Encontro selvagem",
+          "details": "Sun · nível 54–57"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -14505,6 +16757,166 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -14602,8 +17014,44 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Alola Route 10",
+          "method": "Encontro selvagem",
+          "details": "Moon · nível 24–27"
+        },
+        {
+          "location": "Alola Route 10",
+          "method": "Bubbling Spots",
+          "details": "Moon · nível 24–27"
+        },
+        {
+          "location": "Alola Route 17 Northeast",
+          "method": "Encontro selvagem",
+          "details": "Moon · nível 31–34"
+        },
+        {
+          "location": "Alola Route 17 West",
+          "method": "Encontro selvagem",
+          "details": "Moon · nível 31–34"
+        },
+        {
+          "location": "Mount Hokulani Main",
+          "method": "Encontro selvagem",
+          "details": "Moon · nível 25–28"
+        },
+        {
+          "location": "Poni Plains North",
+          "method": "Bubbling Spots",
+          "details": "Moon · nível 54–57"
+        },
+        {
+          "location": "Poni Plains West",
+          "method": "Encontro selvagem",
+          "details": "Moon · nível 54–57"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -15224,6 +17672,166 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -15321,8 +17929,49 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Alola Route 10",
+          "method": "Encontro selvagem",
+          "details": "Ultra Sun · nível 26–29"
+        },
+        {
+          "location": "Alola Route 10",
+          "method": "Bubbling Spots",
+          "details": "Ultra Sun · nível 26–29"
+        },
+        {
+          "location": "Alola Route 17 Northeast",
+          "method": "Encontro selvagem",
+          "details": "Ultra Sun · nível 33–36"
+        },
+        {
+          "location": "Alola Route 17 West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Sun · nível 33–36"
+        },
+        {
+          "location": "Alola Route 17 West",
+          "method": "Sos",
+          "details": "Ultra Sun · nível 33–36"
+        },
+        {
+          "location": "Mount Hokulani West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Sun · nível 27–30"
+        },
+        {
+          "location": "Poni Plains North",
+          "method": "Bubbling Spots",
+          "details": "Ultra Sun · nível 54–57"
+        },
+        {
+          "location": "Poni Plains West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Sun · nível 54–57"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -15945,6 +18594,166 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -16042,8 +18851,44 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Alola Route 10",
+          "method": "Encontro selvagem",
+          "details": "Ultra Moon · nível 26–29"
+        },
+        {
+          "location": "Alola Route 10",
+          "method": "Bubbling Spots",
+          "details": "Ultra Moon · nível 26–29"
+        },
+        {
+          "location": "Alola Route 17 Northeast",
+          "method": "Encontro selvagem",
+          "details": "Ultra Moon · nível 33–36"
+        },
+        {
+          "location": "Alola Route 17 West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Moon · nível 33–36"
+        },
+        {
+          "location": "Mount Hokulani West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Moon · nível 27–30"
+        },
+        {
+          "location": "Poni Plains North",
+          "method": "Bubbling Spots",
+          "details": "Ultra Moon · nível 54–57"
+        },
+        {
+          "location": "Poni Plains West",
+          "method": "Encontro selvagem",
+          "details": "Ultra Moon · nível 54–57"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -16666,6 +19511,166 @@
             "accuracy": "—",
             "pp": 40,
             "note": "Golpe obtido na purificação de Spearow em Pokémon XD: Gale of Darkness, por troca com GBA e migração posterior."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Twister",
+            "method": "other",
+            "type": "Dragão",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           }
         ]
       },
@@ -16756,8 +19761,54 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 3",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 4",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Overworld",
+          "details": "Lets Go Pikachu · nível 17–22"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Overworld",
+          "details": "Lets Go Pikachu · nível 18–23"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Overworld",
+          "details": "Lets Go Pikachu · nível 41–46"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Overworld Flying",
+          "details": "Lets Go Pikachu · nível 3–56"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -17126,8 +20177,54 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 3",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 4",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Overworld",
+          "details": "Lets Go Eevee · nível 17–22"
+        },
+        {
+          "location": "Kanto Route 9",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Overworld",
+          "details": "Lets Go Eevee · nível 18–23"
+        },
+        {
+          "location": "Kanto Route 10",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 22",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Overworld",
+          "details": "Lets Go Eevee · nível 41–46"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Overworld Flying",
+          "details": "Lets Go Eevee · nível 3–56"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -17503,8 +20600,29 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Route 225",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Route 226",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Route 227",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -18081,8 +21199,29 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Route 225",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Route 226",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Route 227",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        },
+        {
+          "location": "Stark Mountain",
+          "method": "Encontro selvagem",
+          "details": "Disponibilidade após obtenção da Pokédex Nacional; níveis e taxas a conferir."
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -18650,8 +21789,24 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Red Japan · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Red Japan · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Red Japan · nível 38–43"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -18978,8 +22133,24 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
-      "encounters": [],
+      "obtaining": "Locais e métodos registrados abaixo; também por evolução no nível 20.",
+      "encounters": [
+        {
+          "location": "Kanto Route 17",
+          "method": "Encontro selvagem",
+          "details": "Green Japan · nível 25–27"
+        },
+        {
+          "location": "Kanto Route 18",
+          "method": "Encontro selvagem",
+          "details": "Green Japan · nível 25–29"
+        },
+        {
+          "location": "Kanto Route 23",
+          "method": "Encontro selvagem",
+          "details": "Green Japan · nível 38–43"
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -19306,7 +22477,7 @@
           "note": "Imunidade"
         }
       ],
-      "obtaining": "Evolução de Spearow no nível 20; locais selvagens por edição a complementar.",
+      "obtaining": "Método específico ainda em revisão; evolução no nível 20.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -19669,13 +22840,20 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/index.json",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon-species/22/index.json",
       "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv",
-      "https://pokemondb.net/pokedex/fearow/moves/8"
+      "https://pokemondb.net/pokedex/fearow/moves/8",
+      "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/encounters/index.json",
+      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/fearow/footprint.png",
+      "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_II_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_IV_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_V_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_VI_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_VII_learnset"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
