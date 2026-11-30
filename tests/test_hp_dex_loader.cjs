@@ -81,3 +81,24 @@ test('registro de navegação consulta sem cache, recupera falhas e preserva lin
   assert.match(ENGINE,/event\.persisted\) revalidarLinksDex\(true\)/);
   assert.match(ENGINE,/visibilitychange/);
 });
+
+test('registro válido porém antigo não bloqueia o próximo Pokémon publicado', async()=>{
+  const start = ENGINE.indexOf('  // Registro central:');
+  const end = ENGINE.indexOf('  const DEX_HOME_SPRITES',start);
+  const registrySource = ENGINE.slice(start,end);
+  const entry = (name,slug)=>({name,published:true,url:'https://dex.heypikachu.com/'+slug});
+  const old = {schema:1,pokemon:{12:entry('Butterfree','butterfree'),13:entry('Weedle','weedle')}};
+  const fresh = {schema:1,pokemon:{...old.pokemon,14:entry('Kakuna','2026/11/kakuna.html'),15:entry('Beedrill','2026/11/beedrill.html')}};
+  const calls = [];
+  const ctx = {fetch:async(url,options)=>{
+    calls.push({url,options});
+    return {ok:true,json:async()=>url.includes('api.github.com')?fresh:old};
+  },Date,AbortController,setTimeout,clearTimeout,console:{warn(){}}};
+  const state = await vm.runInNewContext('(async()=>{'+registrySource+'return {links:DEX_PUBLISHED,refresh:carregarRegistroDex};})()',ctx);
+  assert.equal(state.links[14],undefined);
+  assert.equal(await state.refresh(13),true);
+  assert.equal(state.links[14],fresh.pokemon[14].url);
+  assert.equal(state.links[15],fresh.pokemon[15].url);
+  assert.equal(calls.find(c=>c.url.includes('api.github.com')).options.headers.Accept,'application/vnd.github.raw+json');
+  assert.match(ENGINE,/revalidarLinksDex\(true\)/);
+});
