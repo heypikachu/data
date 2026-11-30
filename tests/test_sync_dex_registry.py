@@ -61,6 +61,42 @@ class RegistryTests(unittest.TestCase):
             self.assertEqual(sync.verified_url("beedrill", "https://dex.heypikachu.com/2026/11/beedrill.html"), "https://dex.heypikachu.com/beedrill")
             fetch.assert_called_once_with("https://dex.heypikachu.com/beedrill")
 
+    def test_rate_limit_uses_exact_published_feed_permalink(self):
+        canonical = "https://dex.heypikachu.com/2026/11/beedrill.html"
+        entry = {"content": {"$t": '<div id="hp-dex-app" data-pokemon="beedrill"></div>'},
+                 "link": [{"rel": "alternate", "href": canonical}]}
+        error = sync.FetchError(canonical, sync.HTTPError(canonical, 429, "Too Many Requests", None, None))
+        with patch.object(sync, "fetch", side_effect=error) as fetch:
+            self.assertEqual(sync.verified_url("beedrill", canonical, entry), canonical)
+            self.assertEqual(fetch.call_count, 2)
+
+    def test_rate_limit_without_full_feed_marker_stays_pending(self):
+        canonical = "https://dex.heypikachu.com/2026/11/beedrill.html"
+        error = sync.FetchError(canonical, sync.HTTPError(canonical, 429, "Too Many Requests", None, None))
+        for entry in (None, {"summary": {"$t": '<div id="hp-dex-app" data-pokemon="beedrill"></div>'},
+                             "link": [{"rel": "alternate", "href": canonical}]},
+                      {"content": {"$t": '<div id="hp-dex-app" data-pokemon="weedle"></div>'},
+                       "link": [{"rel": "alternate", "href": canonical}]}):
+            with patch.object(sync, "fetch", side_effect=error):
+                self.assertIsNone(sync.verified_url("beedrill", canonical, entry))
+
+    def test_not_found_is_not_overridden_by_feed(self):
+        canonical = "https://dex.heypikachu.com/2026/11/beedrill.html"
+        entry = {"content": {"$t": '<div id="hp-dex-app" data-pokemon="beedrill"></div>'},
+                 "link": [{"rel": "alternate", "href": canonical}]}
+        error = sync.FetchError(canonical, sync.HTTPError(canonical, 404, "Not Found", None, None))
+        with patch.object(sync, "fetch", side_effect=error):
+            self.assertIsNone(sync.verified_url("beedrill", canonical, entry))
+
+    def test_rate_limit_does_not_retry_same_request(self):
+        url = "https://dex.heypikachu.com/beedrill"
+        error = sync.HTTPError(url, 429, "Too Many Requests", None, None)
+        with patch.object(sync, "urlopen", side_effect=error) as request:
+            with self.assertRaises(sync.FetchError) as exc:
+                sync.fetch(url)
+            self.assertEqual(exc.exception.status, 429)
+            request.assert_called_once()
+
     def test_empty_feed_does_not_modify_file(self):
         with tempfile.TemporaryDirectory() as directory:
             reg = Path(directory) / "registry.json"
