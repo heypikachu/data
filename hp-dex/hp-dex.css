@@ -125,3 +125,15 @@
 #hp-dex-app #abilities .hp-ability-heading strong{font-size:13px!important;line-height:1.4!important;font-weight:750;color:var(--ink,inherit);}
 #hp-dex-app #abilities .hp-ability-heading span{font-size:10px!important;line-height:1.4!important;font-weight:500;color:var(--muted,inherit);}
 #hp-dex-app #abilities .hp-ability-effect{display:block;margin-top:4px;font-size:12px!important;line-height:1.55!important;font-weight:400!important;letter-spacing:normal;color:var(--ink,inherit);}
+
+/* Hero: ampliação exclusiva de sprites pixel art históricos (gerações I–V).
+   Mantém o arquivo original, inclusive GIFs, e o limite responsivo do painel. */
+#hp-dex-app #charart.hp-hero-retro {
+  width: min(var(--hp-retro-width), 76%, 320px);
+  height: auto;
+  max-width: 76%;
+  max-height: min(320px, 76%);
+  object-fit: contain;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
