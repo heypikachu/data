@@ -66,29 +66,56 @@ async function hpDexRender() {
   const svgAmizade = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="stroke:#f05678;fill:#f05678;"><path d="M12 21 3.9 12.9A5.35 5.35 0 0 1 11.5 5.3l.5.6.5-.6a5.35 5.35 0 0 1 7.6 7.6Z"/></svg>';
   const f = (iconSvg, label) => `<small><span class="hp-bio-fact-heading">${iconSvg}<span>${label}</span></span></small>`;
 
-  // Registo central: um link só fica ativo depois de constar no registry.json.
+  // Registro central: apenas fichas confirmadas pelo sincronizador ficam clicáveis.
   let DEX_PUBLISHED = {};
   let DEX_NAMES = {3:'Venusaur',4:'Charmander',5:'Charmeleon',6:'Charizard',7:'Squirtle'};
-  try {
-    // O registro é dinâmico: consultar o GitHub diretamente evita o cache de 12 h do jsDelivr.
-    // A chave por intervalo evita URLs novas a cada visita e atualiza em até alguns minutos.
-    const registroURL = 'https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/registry.json';
-    let registryResponse;
-    try {
-      registryResponse = await fetch(registroURL + '?v=' + Math.floor(Date.now() / 300000));
-      if (!registryResponse.ok) throw new Error('HTTP ' + registryResponse.status);
-    } catch (errorRegistro) {
-      console.warn('H!P DEX: registro direto indisponível; tentando CDN.', errorRegistro);
-      registryResponse = await fetch('https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/registry.json');
-    }
-    if (registryResponse.ok) {
-      const registry = await registryResponse.json();
-      for (const [num, item] of Object.entries(registry.pokemon || {})) {
-        if (item && item.name) DEX_NAMES[Number(num)] = item.name;
-        if (item && item.published === true && /^https:\/\//.test(item.url || '')) DEX_PUBLISHED[Number(num)] = item.url;
+  let ultimaConsultaRegistro = 0;
+  let consultaRegistroEmCurso = null;
+  function carregarRegistroDex() {
+    if (consultaRegistroEmCurso) return consultaRegistroEmCurso;
+    ultimaConsultaRegistro = Date.now();
+    const chave = '?v=' + ultimaConsultaRegistro;
+    const fontes = [
+      'https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/registry.json',
+      'https://raw.githubusercontent.com/heypikachu/data/refs/heads/main/hp-dex/registry.json',
+      'https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/registry.json'
+    ];
+    consultaRegistroEmCurso = (async () => {
+      for (const fonte of fontes) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 5000);
+        try {
+          const response = await fetch(fonte + chave, {
+            mode:'cors', cache:'no-store', credentials:'omit', signal:controller.signal
+          });
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          const registry = await response.json();
+          if (!registry || registry.schema !== 1 || !registry.pokemon ||
+              typeof registry.pokemon !== 'object' || Array.isArray(registry.pokemon) ||
+              !Object.keys(registry.pokemon).length) throw new Error('Registro inválido');
+          let mudou = false;
+          for (const [num,item] of Object.entries(registry.pokemon)) {
+            const id = Number(num);
+            if (!Number.isInteger(id) || id < 1 || !item) continue;
+            if (item.name && DEX_NAMES[id] !== item.name) {
+              DEX_NAMES[id] = item.name; mudou = true;
+            }
+            if (item.published === true && /^https:\/\//.test(item.url || '') &&
+                DEX_PUBLISHED[id] !== item.url) {
+              // O registro é cumulativo: uma resposta antiga de reserva não deve desativar links conhecidos.
+              DEX_PUBLISHED[id] = item.url; mudou = true;
+            }
+          }
+          return mudou;
+        } catch (error) {
+          console.warn('H!P DEX: falha na consulta do registro.', error);
+        } finally { clearTimeout(timer); }
       }
-    }
-  } catch(e) { console.warn('H!P DEX: registro de fichas não disponível; links não publicados ficam desativados.'); }
+      return false;
+    })().finally(() => { consultaRegistroEmCurso = null; });
+    return consultaRegistroEmCurso;
+  }
+  await carregarRegistroDex();
   const DEX_HOME_SPRITES = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/';
 
 
@@ -112,6 +139,18 @@ async function hpDexRender() {
     )));
     CURRENT_GAME = jogoInicialDisponivel(POKEDEX_DATA.records);
     renderizarNavegacaoDex(); renderizarPagina(); configurarModalJogos(); configurarBotoesExtras(); preencherRespostasRapidas();
+    // Voltar a uma ficha já aberta (inclusive cache de navegação) atualiza só seus links.
+    const revalidarLinksDex = async (forcar = false) => {
+      if (!forcar && Date.now() - ultimaConsultaRegistro < 30000) return;
+      if (await carregarRegistroDex()) {
+        renderizarNavegacaoDex();
+        renderizarLinhaEvolutiva(POKEDEX_DATA.records[CURRENT_GAME]);
+      }
+    };
+    window.addEventListener('pageshow', event => { if (event.persisted) revalidarLinksDex(true); });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') revalidarLinksDex();
+    });
   } catch (error) {
     console.error("❌ Erro ao inicializar a H!P DEX:", error);
     const heroName = document.getElementById('hero-name');

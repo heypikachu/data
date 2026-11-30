@@ -53,3 +53,31 @@ test('motor contém a soma de EVs, e não usa maior valor',()=>{
   assert.deepEqual(c.records.za.ev_yield,[0,0,0,1,0,1]);
   assert.equal(c.records.za.ev_yield.reduce((a,b)=>a+b,0),2);
 });
+
+test('registro de navegação consulta sem cache, recupera falhas e preserva links publicados', async()=>{
+  const start = ENGINE.indexOf('  // Registro central:');
+  const end = ENGINE.indexOf('  const DEX_HOME_SPRITES',start);
+  assert.ok(start >= 0 && end > start);
+  const registrySource = ENGINE.slice(start,end);
+  const calls = [];
+  let queue = [
+    {ok:false,status:503},
+    {ok:true,json:async()=>({schema:1,pokemon:{12:{name:'Butterfree',published:true,url:'https://dex.heypikachu.com/butterfree'},13:{name:'Weedle',published:true,url:'https://dex.heypikachu.com/weedle'}}})}
+  ];
+  const ctx = {fetch:async(url,options)=>{calls.push({url,options});return queue.shift();},
+    Date, AbortController, setTimeout, clearTimeout, console:{warn(){}}};
+  const state = await vm.runInNewContext('(async()=>{'+registrySource+'return {links:DEX_PUBLISHED,refresh:carregarRegistroDex};})()',ctx);
+  assert.equal(state.links[13],'https://dex.heypikachu.com/weedle');
+  assert.equal(calls.length,2);
+  assert.equal(calls[0].options.cache,'no-store');
+  assert.match(calls[0].url,/\\?v=\\d+$/);
+  queue = [{ok:true,json:async()=>({schema:1,pokemon:{12:{name:'Butterfree',published:true,url:'https://dex.heypikachu.com/butterfree'}}})}];
+  await state.refresh();
+  assert.equal(state.links[13],'https://dex.heypikachu.com/weedle');
+  queue = [{ok:true,json:async()=>({schema:1,pokemon:{14:{name:'Kakuna',published:true,url:'https://dex.heypikachu.com/kakuna'},15:{name:'Beedrill',published:false,url:'https://dex.heypikachu.com/beedrill'}}})}];
+  assert.equal(await state.refresh(),true);
+  assert.equal(state.links[14],'https://dex.heypikachu.com/kakuna');
+  assert.equal(state.links[15],undefined);
+  assert.match(ENGINE,/event\.persisted\) revalidarLinksDex\(true\)/);
+  assert.match(ENGINE,/visibilitychange/);
+});

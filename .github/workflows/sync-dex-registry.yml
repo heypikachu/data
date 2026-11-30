@@ -2,7 +2,7 @@ name: dexH!P - Registro automatico de fichas
 
 on:
   schedule:
-    - cron: '27 */2 * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     paths:
