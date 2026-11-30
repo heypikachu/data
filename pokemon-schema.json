@@ -100,6 +100,11 @@
     "new_species": "Todos os erros são bloqueantes; revisão factual humana obrigatória.",
     "existing_species": "Somente erros novos e remoções são bloqueantes; lacunas antigas são reportadas.",
     "missing_rare_media": "Aviso; registrar pendência no relatório de auditoria.",
-    "footprint_absent": "status absent, descrição e fonte HTTPS de comprovação; nunca usar ausência por falta de pesquisa."
-  }
+    "footprint_absent": "status absent, descrição e fonte HTTPS de comprovação; nunca usar ausência por falta de pesquisa.",
+    "game_exceptions": "EV moderno não é exigido em gerações I/II e Let's Go; evolução anterior/posterior vazia ou nula só nas extremidades da linha evolutiva; métodos evolution/other opcionais, TR obrigatório em Sword/Shield, todos os métodos presentes devem ser listas."
+  },
+  "optional_move_methods": [
+    "evolution",
+    "other"
+  ]
 }

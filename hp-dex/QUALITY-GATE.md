@@ -9,3 +9,7 @@ Validador incremental, sem dependências externas: `node scripts/validate_pokemo
 **Ativação de bloqueio:** em Settings > Rules > Rulesets (ou Branches > Branch protection rules), exigir o check dex-quality-gate para main e PRs. Enquanto isso não estiver configurado, pushes diretos apenas geram diagnóstico depois da alteração; não são bloqueados. Atenção: obrigar PRs afeta o Assistente de Mídias que escreve diretamente em main; adaptar seu fluxo antes de ativar. Nenhum dado ou tema é modificado pelo validador.
 
 **Limites:** HTTPS externo é verificado estruturalmente, não por HTTP; imagens externas e veracidade de dados exigem revisão humana. O check não publica posts no Blogger nem comprova renderização ou navegação; a sincronização existente continua responsável pelo registry. Não confundir relatório aprovado com pesquisa enciclopédica completa.
+
+## Ajuste após a primeira auditoria integral (30/11/2026)
+
+Exceções de jogo: não exigir EVs modernos em gerações I/II ou Let's Go quando não cadastrados; validar valores presentes. Aceitar evolução anterior/posterior vazia ou nula somente quando a linha evolutiva identifica a espécie como primeira/última. Os métodos evolution/other podem ser omitidos quando não aplicáveis; TR é obrigatório em Sword/Shield. Métodos presentes continuam exigindo listas. A ausência de número de Pokédex, títulos, códigos, fontes, pegada e formas não foi liberada por essas exceções. Auditoria manual integral continua estrita; resultado vermelho com relatório pode indicar dívida preexistente. Nenhum JSON de espécie foi alterado.

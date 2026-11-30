@@ -40,9 +40,20 @@ function validate(data, schema, exists, slug) {
   else for(const [key,r] of Object.entries(data.records)){
     const p="$.records."+key;
     if(!object(r)){issue(p,"Registro não é objeto");continue;}
-    must(r,schema.required_record,p);
+    // Uma espécie inicial/final pode não ter evolução anterior/posterior.
+    const line=Array.isArray(data.evolution_line)?data.evolution_line:[];
+    const isFirst=line.length>0&&Number(line[0]?.number)===Number(data.number);
+    const isLast=line.length>0&&Number(line[line.length-1]?.number)===Number(data.number);
+    // Gerações I/II usam Stat Experience; Let's Go usa outro sistema de atributos.
+    const noModernEV=/^(I|II|1|2)$/i.test(String(r.gen||"").trim())||
+      ["lets-go-pikachu","lets-go-eevee"].includes(key);
+    must(r,schema.required_record.filter(k=>!(
+      (k==="evolves_from"&&isFirst&&Object.hasOwn(r,k)&&(r[k]===""||r[k]===null))||
+      (k==="evolves_to"&&isLast&&Object.hasOwn(r,k)&&(r[k]===""||r[k]===null))||
+      (k==="ev_yield"&&noModernEV&&r.ev_yield==null)
+    )),p);
     if(!Array.isArray(r.stats)||!Array.isArray(r.stat_names)||r.stats.length!==r.stat_names.length||![5,6].includes(r.stats.length)||r.stats.some(x=>!Number.isFinite(x)||x<=0))issue(p+".stats","Atributos inválidos ou desalinhados");
-    if(!Array.isArray(r.ev_yield)||r.ev_yield.length!==6||r.ev_yield.some(x=>!Number.isInteger(x)||x<0))issue(p+".ev_yield","EVs inválidos");
+    if(!(noModernEV&&r.ev_yield==null)&&(!Array.isArray(r.ev_yield)||r.ev_yield.length!==6||r.ev_yield.some(x=>!Number.isInteger(x)||x<0)))issue(p+".ev_yield","EVs inválidos");
     for(const k of ["types","forms","defenses","encounters"])if(!Array.isArray(r[k]))issue(p+"."+k,"Deve ser lista");
     if(!Array.isArray(r.forms)||!r.forms.length)issue(p+".forms","Forma padrão ausente");
     else for(const [i,f] of r.forms.entries()){
@@ -53,7 +64,12 @@ function validate(data, schema, exists, slug) {
     }
     for(const k of ["sprite","sprite_shiny"])if(r[k])link(r[k],p+"."+k);
     if(!object(r.moves_by_method))issue(p+".moves_by_method","Golpes por método ausentes");
-    else for(const method of schema.move_methods)if(!Array.isArray(r.moves_by_method[method]))issue(p+".moves_by_method."+method,"Método deve ser lista, ainda que vazia");
+    else for(const method of schema.move_methods){
+      const optional=(schema.optional_move_methods||[]).includes(method)||
+        (method==="tr"&&!["sword","shield"].includes(key));
+      if(optional&&!Object.hasOwn(r.moves_by_method,method))continue;
+      if(!Array.isArray(r.moves_by_method[method]))issue(p+".moves_by_method."+method,"Método deve ser lista, ainda que vazia");
+    }
   }
   const normalize=s=>String(s).toLowerCase().trim().split(/\s+/).sort().join(" ");
   const normalizedNames=new Set([...names].map(normalize));
@@ -149,6 +165,15 @@ function selftest(schema,validate,regressions,compareIssues){
   eq(compareIssues({errors:new Map([["image","Caminho antigo inválido"]])},{errors:new Map([["image","Novo caminho inválido"]]),warnings:new Map()}).blocking.length===1,"Novo caminho inválido confundido com dívida antiga");
   eq(selectFiles(["pokemon/media/test.png"],["pokemon/a.json","pokemon/b.json","pokemon/media/test.png"]).length===2,"Mudança de mídia não acionou auditoria das referências");
   eq(selectFiles(["pokemon/a.json","hp-dex/hp-dex.js"],["pokemon/a.json","pokemon/b.json"]).join(",")==="pokemon/a.json","Correção pontual não foi isolada");
+  d=copy(data);d.records.rb.evolves_from="";d.records.rb.evolves_to=null;eq(run(d).errors.size===0,"Evolução inexistente de espécie inicial/final rejeitada");
+  d=copy(data);d.evolution_line.unshift({name:"Anterior",number:998});d.records.rb.evolves_from="";eq(run(d).errors.has("$.records.rb.evolves_from"),"Evolução anterior real omitida");
+  d=copy(data);d.records.rb.gen="I";delete d.records.rb.ev_yield;eq(run(d).errors.size===0,"EV moderno exigido na geração I");
+  d=copy(data);d.records.rb.gen="II";delete d.records.rb.ev_yield;eq(run(d).errors.size===0,"EV moderno exigido na geração II");
+  d=copy(data);d.records["lets-go-pikachu"]=d.records.rb;delete d.records.rb;d.records["lets-go-pikachu"].gen="VII";delete d.records["lets-go-pikachu"].ev_yield;eq(run(d).errors.size===0,"EV moderno exigido em Let's Go");
+  d=copy(data);d.records.rb.gen="III";delete d.records.rb.ev_yield;eq(run(d).errors.has("$.records.rb.ev_yield"),"EV obrigatório omitido em geração III");
+  d=copy(data);delete d.records.rb.moves_by_method.evolution;delete d.records.rb.moves_by_method.other;delete d.records.rb.moves_by_method.tr;eq(run(d).errors.size===0,"Métodos não aplicáveis exigidos");
+  d=copy(data);d.records.sword=d.records.rb;delete d.records.rb;delete d.records.sword.moves_by_method.tr;eq(run(d).errors.has("$.records.sword.moves_by_method.tr"),"TR ausente em Sword");
+  d=copy(data);d.records.rb.moves_by_method.other="inválido";eq(run(d).errors.has("$.records.rb.moves_by_method.other"),"Método opcional com tipo incorreto aceito");
   return n;
 }
 
