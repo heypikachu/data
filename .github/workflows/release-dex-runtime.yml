@@ -11,7 +11,7 @@ on:
       - 'tests/test_hp_dex_loader.cjs'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: hp-dex-release
@@ -19,6 +19,8 @@ concurrency:
 
 jobs:
   publicar:
+    if: github.ref == 'refs/heads/main' && github.repository == 'heypikachu/data'
+    environment: dex-maintenance
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -26,6 +28,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Validar JavaScript do motor e do carregador
         run: |
@@ -85,7 +88,16 @@ jobs:
           print('Release:',current['commit'],'Fallback:',current.get('previous'))
           PY
 
+      - name: Autenticar aplicativo privado de manutencao
+        id: maintenance-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ vars.DEX_MAINTENANCE_APP_ID }}
+          private-key: ${{ secrets.DEX_MAINTENANCE_PRIVATE_KEY }}
+          permission-contents: write
       - name: Publicar manifesto somente se tudo passou
+        env:
+          GH_TOKEN: ${{ steps.maintenance-token.outputs.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -95,7 +107,9 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add hp-dex/runtime-manifest.json
+          git add -- hp-dex/runtime-manifest.json
+          test "$(git diff --cached --name-only)" = 'hp-dex/runtime-manifest.json'
           git commit -m 'dexH!P: promover release validada'
+          gh auth setup-git --hostname github.com
           git pull --rebase origin main
           git push origin HEAD:main

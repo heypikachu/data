@@ -119,15 +119,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Ataca em pleno voo usando os grandes ferrões venenosos dos braços e do abdômen.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -297,7 +290,7 @@
             "machine": "TM09"
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
@@ -423,7 +416,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159"
     },
     "yellow": {
       "game_name": "Pokémon Yellow",
@@ -452,15 +446,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Seus três ferrões permitem desferir estocadas sucessivas.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -630,7 +617,7 @@
             "machine": "TM09"
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
@@ -756,7 +743,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159"
     },
     "gold": {
       "game_name": "Pokémon Gold",
@@ -787,15 +775,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Utiliza três ferrões venenosos para enfrentar adversários e capturar presas.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Os ferrões são suas principais armas; pode atacar adversários em grupo.",
+      "ev_yield": null,
       "pokedex_number": "Johto #029",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -1156,7 +1137,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "silver": {
       "game_name": "Pokémon Silver",
@@ -1187,15 +1170,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Utiliza três ferrões venenosos para enfrentar adversários e capturar presas.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "O veneno mais potente está no ferrão abdominal, um dos três que possui.",
+      "ev_yield": null,
       "pokedex_number": "Johto #029",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -1761,7 +1737,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "crystal": {
       "game_name": "Pokémon Crystal",
@@ -1792,15 +1770,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Utiliza três ferrões venenosos para enfrentar adversários e capturar presas.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Imobiliza suas presas com ferrões e as transporta ao ninho para alimentação.",
+      "ev_yield": null,
       "pokedex_number": "Johto #029",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -2174,7 +2145,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "ruby": {
       "game_name": "Pokémon Ruby",
@@ -2205,7 +2178,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Defende intensamente seu território; quando ameaçado, o grupo pode atacar em enxame.",
+      "pokedex_entry": "Defende agressivamente seu território; aproximar-se de uma colônia pode provocar uma investida coletiva.",
       "ev_yield": [
         0,
         2,
@@ -2574,7 +2547,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "sapphire": {
       "game_name": "Pokémon Sapphire",
@@ -2605,7 +2580,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Defende intensamente seu território; quando ameaçado, o grupo pode atacar em enxame.",
+      "pokedex_entry": "Defende agressivamente seu território; aproximar-se de uma colônia pode provocar uma investida coletiva.",
       "ev_yield": [
         0,
         2,
@@ -2974,7 +2949,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "firered": {
       "game_name": "Pokémon FireRed",
@@ -3005,7 +2982,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
+      "pokedex_entry": "Pode avançar em enxame, voando rapidamente e usando o ferrão do abdômen.",
       "ev_yield": [
         0,
         2,
@@ -3381,7 +3358,7 @@
             "pp": 30
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tutor",
             "type": "Normal",
             "category": "Físico",
@@ -3411,7 +3388,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "leafgreen": {
       "game_name": "Pokémon LeafGreen",
@@ -3442,7 +3421,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
+      "pokedex_entry": "Ataca em pleno voo usando os grandes ferrões venenosos dos braços e do abdômen.",
       "ev_yield": [
         0,
         2,
@@ -3818,7 +3797,7 @@
             "pp": 30
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tutor",
             "type": "Normal",
             "category": "Físico",
@@ -3848,7 +3827,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "emerald": {
       "game_name": "Pokémon Emerald",
@@ -3879,7 +3860,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Defende intensamente seu território; quando ameaçado, o grupo pode atacar em enxame.",
+      "pokedex_entry": "É extremamente territorial e reage em grupo quando seu ninho é perturbado.",
       "ev_yield": [
         0,
         2,
@@ -4255,7 +4236,7 @@
             "pp": 30
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tutor",
             "type": "Normal",
             "category": "Físico",
@@ -4339,7 +4320,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "diamond": {
       "game_name": "Pokémon Diamond",
@@ -4370,7 +4353,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -4863,7 +4846,7 @@
             "machine": "TM78"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -4913,7 +4896,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -4939,7 +4922,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "pearl": {
       "game_name": "Pokémon Pearl",
@@ -4970,7 +4955,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -5463,7 +5448,7 @@
             "machine": "TM78"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -5513,7 +5498,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -5539,7 +5524,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "platinum": {
       "game_name": "Pokémon Platinum",
@@ -5570,7 +5557,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -6063,7 +6050,7 @@
             "machine": "TM78"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -6113,7 +6100,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -6203,7 +6190,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "heartgold": {
       "game_name": "Pokémon HeartGold",
@@ -6234,7 +6223,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Utiliza três ferrões venenosos para enfrentar adversários e capturar presas.",
+      "pokedex_entry": "Os ferrões são suas principais armas; pode atacar adversários em grupo.",
       "ev_yield": [
         0,
         2,
@@ -6730,7 +6719,7 @@
             "machine": "TM78"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -6780,7 +6769,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -6897,7 +6886,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "soulsilver": {
       "game_name": "Pokémon SoulSilver",
@@ -6928,7 +6919,7 @@
       ],
       "abilities": "Swarm (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Utiliza três ferrões venenosos para enfrentar adversários e capturar presas.",
+      "pokedex_entry": "O veneno mais potente está no ferrão abdominal, um dos três que possui.",
       "ev_yield": [
         0,
         2,
@@ -7466,7 +7457,7 @@
             "machine": "TM78"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -7516,7 +7507,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -7633,7 +7624,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159",
+      "base_friendship": "70"
     },
     "black": {
       "game_name": "Pokémon Black",
@@ -7664,7 +7657,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -8124,7 +8117,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -8154,7 +8147,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -8191,7 +8184,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "white": {
       "game_name": "Pokémon White",
@@ -8222,7 +8216,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -8287,7 +8281,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Kakuna no nível 10 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -8675,7 +8669,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -8705,7 +8699,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -8742,7 +8736,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "black2": {
       "game_name": "Pokémon Black 2",
@@ -8773,7 +8768,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -9233,7 +9228,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -9263,7 +9258,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -9391,7 +9386,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "white2": {
       "game_name": "Pokémon White 2",
@@ -9422,7 +9418,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -9487,7 +9483,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Kakuna no nível 10 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -9875,7 +9871,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -9905,7 +9901,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -10033,7 +10029,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "x": {
       "game_name": "Pokémon X",
@@ -10064,7 +10061,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
+      "pokedex_entry": "Seus três ferrões permitem desferir estocadas sucessivas.",
       "ev_yield": [
         0,
         2,
@@ -10552,7 +10549,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -10602,7 +10599,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -10639,7 +10636,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "y": {
       "game_name": "Pokémon Y",
@@ -10670,7 +10668,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
+      "pokedex_entry": "Pode avançar em enxame, voando rapidamente e usando o ferrão do abdômen.",
       "ev_yield": [
         0,
         2,
@@ -11158,7 +11156,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -11208,7 +11206,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -11245,7 +11243,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "omega-ruby": {
       "game_name": "Pokémon Omega Ruby",
@@ -11276,7 +11275,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Defende intensamente seu território; quando ameaçado, o grupo pode atacar em enxame.",
+      "pokedex_entry": "Defende agressivamente seu território; aproximar-se de uma colônia pode provocar uma investida coletiva.",
       "ev_yield": [
         0,
         2,
@@ -11795,7 +11794,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -11845,7 +11844,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -11955,7 +11954,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "alpha-sapphire": {
       "game_name": "Pokémon Alpha Sapphire",
@@ -11986,7 +11986,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Defende intensamente seu território; quando ameaçado, o grupo pode atacar em enxame.",
+      "pokedex_entry": "Defende agressivamente seu território; aproximar-se de uma colônia pode provocar uma investida coletiva.",
       "ev_yield": [
         0,
         2,
@@ -12505,7 +12505,7 @@
             "machine": "TM76"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -12555,7 +12555,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -12665,7 +12665,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "sun": {
       "game_name": "Pokémon Sun",
@@ -12696,7 +12697,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         2,
@@ -12787,7 +12788,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Kakuna no nível 10 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -13205,7 +13206,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -13255,7 +13256,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -13282,7 +13283,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "moon": {
       "game_name": "Pokémon Moon",
@@ -13313,7 +13315,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         2,
@@ -13404,7 +13406,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Kakuna no nível 10 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -13822,7 +13824,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -13872,7 +13874,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -13899,7 +13901,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "ultra-sun": {
       "game_name": "Pokémon Ultra Sun",
@@ -13930,7 +13933,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         2,
@@ -14446,7 +14449,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -14496,7 +14499,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -14623,7 +14626,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "ultra-moon": {
       "game_name": "Pokémon Ultra Moon",
@@ -14654,7 +14658,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         2,
@@ -15170,7 +15174,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -15220,7 +15224,7 @@
             "machine": "TM88"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -15347,7 +15351,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "lets-go-pikachu": {
       "game_name": "Pokémon Let's Go, Pikachu!",
@@ -15378,15 +15383,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Seus três ferrões permitem desferir estocadas sucessivas.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -15647,7 +15645,7 @@
             "machine": "TM13"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -15657,7 +15655,7 @@
             "machine": "TM18"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -15764,7 +15762,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "lets-go-eevee": {
       "game_name": "Pokémon Let's Go, Eevee!",
@@ -15795,15 +15794,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Seus três ferrões permitem desferir estocadas sucessivas.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -16071,7 +16063,7 @@
             "machine": "TM13"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -16081,7 +16073,7 @@
             "machine": "TM18"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -16188,7 +16180,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "178"
     },
     "brilliant-diamond": {
       "game_name": "Pokémon Brilliant Diamond",
@@ -16219,7 +16212,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -16289,7 +16282,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Kakuna no nível 10 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -16677,7 +16670,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -16717,7 +16710,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -16806,7 +16799,7 @@
       ],
       "abilities": "Swarm (Principal) · Sniper (Oculta).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Ataca em alta velocidade com ferrões venenosos e se afasta rapidamente.",
+      "pokedex_entry": "Sua estratégia consiste em investir com ferrões durante o voo veloz e afastar-se logo em seguida.",
       "ev_yield": [
         0,
         2,
@@ -17264,7 +17257,7 @@
             "machine": "TM75"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -17304,7 +17297,7 @@
             "machine": "TM87"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -17391,15 +17384,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Pode avançar em enxame, voando rapidamente e usando o ferrão do abdômen.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -17569,7 +17555,7 @@
             "machine": "TM09"
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
@@ -17695,7 +17681,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159"
     },
     "green-jp": {
       "game_name": "Pokémon Green (JP)",
@@ -17724,15 +17711,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Pode avançar em enxame, voando rapidamente e usando o ferrão do abdômen.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -17902,7 +17882,7 @@
             "machine": "TM09"
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
@@ -18028,7 +18008,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159"
     },
     "blue-jp": {
       "game_name": "Pokémon Blue (JP)",
@@ -18057,15 +18038,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Ataca em pleno voo usando os grandes ferrões venenosos dos braços e do abdômen.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #015",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/15.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/15.png",
@@ -18235,7 +18209,7 @@
             "machine": "TM09"
           },
           {
-            "name": "Double Edge",
+            "name": "Double-Edge",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
@@ -18361,7 +18335,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "159"
     },
     "za": {
       "game_name": "Pokémon Legends: Z-A",
@@ -18392,13 +18367,13 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
+      "pokedex_entry": "Pode avançar em enxame, voando rapidamente e usando o ferrão do abdômen.",
       "ev_yield": [
         0,
+        2,
         0,
         0,
-        0,
-        0,
+        1,
         0
       ],
       "pokedex_number": "Lumiose #020",
@@ -18483,8 +18458,33 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Kakuna no nível 10.",
-      "encounters": [],
+      "obtaining": "Vert Sector 9; Magenta Sector 4 e 6; Rouge Sector 2; Wild Zone 15 (dia). Também pode ser obtido pela evolução de Kakuna no nível 10.",
+      "encounters": [
+        {
+          "pokemon": "Beedrill",
+          "location": "Vert Sector 9",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Beedrill",
+          "location": "Magenta Sector 4 e 6",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Beedrill",
+          "location": "Rouge Sector 2",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Beedrill",
+          "location": "Wild Zone 15 (dia)",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -18538,7 +18538,7 @@
             "level": 20
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "level",
             "type": "Inseto",
             "category": "Físico",
@@ -18821,7 +18821,7 @@
             "machine": "TM80"
           },
           {
-            "name": "X Scissor",
+            "name": "X-Scissor",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -18831,7 +18831,7 @@
             "machine": "TM81"
           },
           {
-            "name": "U Turn",
+            "name": "U-turn",
             "method": "tm",
             "type": "Inseto",
             "category": "Físico",
@@ -18876,7 +18876,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes. Locais de encontro confirmados; propriedades de combate em tempo real ainda precisam de conferência específica.",
       "last_review": "30/11/2026"
     }
   },
@@ -18891,10 +18891,118 @@
         "description": "Participa das batalhas com Pokémon de Kanto."
       },
       {
+        "game": "Super Smash Bros.",
+        "year": 1999,
+        "category": "Luta",
+        "description": "Surge de uma Pokébola; um enxame atravessa o campo."
+      },
+      {
+        "game": "Pokémon Pinball",
+        "year": 1999,
+        "category": "Pinball",
+        "description": "Evolução da espécie anterior durante a partida."
+      },
+      {
         "game": "Pokémon Stadium 2",
         "year": 2000,
         "category": "Batalhas",
         "description": "Pode ser utilizado em batalhas."
+      },
+      {
+        "game": "Pokémon Channel",
+        "year": 2003,
+        "category": "Simulação",
+        "description": "Aparece na Viridian Forest."
+      },
+      {
+        "game": "Pokémon Trozei!",
+        "year": 2005,
+        "category": "Quebra-cabeça",
+        "description": "A espécie integra as peças colecionáveis dos quebra-cabeças."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Red Rescue Team / Blue Rescue Team",
+        "year": 2005,
+        "category": "Exploração",
+        "description": "Obtido pela evolução de Kakuna."
+      },
+      {
+        "game": "Pokémon Ranger",
+        "year": 2006,
+        "category": "Aventura",
+        "description": "Pode ser encontrado na Lyra Forest e auxilia na destruição de obstáculos."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Time / Darkness",
+        "year": 2007,
+        "category": "Exploração",
+        "description": "Em Time, evolui de Kakuna; em Darkness, aparece em Apple Woods e Midnight Forest."
+      },
+      {
+        "game": "Pokémon Ranger: Shadows of Almia",
+        "year": 2008,
+        "category": "Aventura",
+        "description": "Encontrado em Vien Forest e Chroma Highlands; possui assistência do tipo Inseto."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+        "year": 2009,
+        "category": "Exploração",
+        "description": "Encontrado em Apple Woods e Midnight Forest."
+      },
+      {
+        "game": "Pokémon Rumble",
+        "year": 2009,
+        "category": "Ação",
+        "description": "Encontrado na Silent Forest."
+      },
+      {
+        "game": "Pokémon Rumble Blast",
+        "year": 2011,
+        "category": "Ação",
+        "description": "Encontrado na floresta de Misty Edgewater."
+      },
+      {
+        "game": "Pokémon Conquest",
+        "year": 2012,
+        "category": "Estratégia",
+        "description": "Participa em Chrysalia e Viperia; usa Twineedle. Não evolui de Kakuna neste jogo."
+      },
+      {
+        "game": "Pokémon Rumble U",
+        "year": 2013,
+        "category": "Ação",
+        "description": "Participa dos desafios Model Train Room e Chill Battle: The Forest of Memories."
+      },
+      {
+        "game": "Pokémon Battle Trozei",
+        "year": 2014,
+        "category": "Quebra-cabeça",
+        "description": "Encontrado na fase 3 de Safari Jungle, aos domingos."
+      },
+      {
+        "game": "Pokémon Super Mystery Dungeon",
+        "year": 2015,
+        "category": "Exploração",
+        "description": "Dois Beedrill participam da batalha contra o grupo em Nectar Meadow."
+      },
+      {
+        "game": "Pokémon Shuffle",
+        "year": 2015,
+        "category": "Quebra-cabeça",
+        "description": "Disponível em evento próprio; possui Mega Evolução."
+      },
+      {
+        "game": "Pokémon Rumble World",
+        "year": 2015,
+        "category": "Ação",
+        "description": "Encontrado em Castle Farm, na região Dewdrop Bay."
+      },
+      {
+        "game": "Pokémon Picross",
+        "year": 2015,
+        "category": "Quebra-cabeça",
+        "description": "Encontrado na área 26, fase 04; também possui Mega Evolução."
       },
       {
         "game": "Pokémon GO",
@@ -18909,16 +19017,22 @@
         "description": "Evolui de Kakuna."
       },
       {
-        "game": "Super Smash Bros.",
-        "year": 1999,
-        "category": "Luta",
-        "description": "Surge de uma Pokébola; um enxame atravessa o campo."
+        "game": "Pokémon Rumble Rush",
+        "year": 2019,
+        "category": "Ação",
+        "description": "Participou das áreas temáticas de Mewtwo Sea e Bulbasaur Sea."
       },
       {
-        "game": "Pokémon Super Mystery Dungeon",
-        "year": 2015,
+        "game": "Pokémon Masters EX",
+        "year": 2019,
+        "category": "Batalhas por duplas",
+        "description": "Participa em duplas com Bugsy e Leaf, com Mega Evolução; também pode evoluir de Kakuna obtido de ovo."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Rescue Team DX",
+        "year": 2020,
         "category": "Exploração",
-        "description": "Dois Beedrill participam da batalha contra o grupo em Nectar Meadow."
+        "description": "Encontrado em Silent Chasm, Joyous Tower e Purity Forest."
       }
     ]
   },
@@ -18960,6 +19074,58 @@
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
       },
       {
+        "episode_code": "EP065",
+        "jp_number": 65,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Showdown at the Po-ké Corral",
+        "title_pt": "Confronto no laboratório",
+        "title_ja": "ライバルたいけつ！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um grupo de Beedrill investe contra a Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP065"
+      },
+      {
+        "episode_code": "EP077",
+        "jp_number": 77,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "The Fourth Round Rumble",
+        "title_pt": "O confronto da quarta rodada",
+        "title_ja": "くさのフィールド！いがいなきょうてき！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "O Beedrill de Jeanette enfrenta Bulbasaur de Ash na Liga Índigo.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP077"
+      },
+      {
+        "episode_code": "EP080",
+        "jp_number": 80,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Friends to the End",
+        "title_pt": "Amigos até o fim",
+        "title_ja": "ポケモンリーグ！さいごのたたかい！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Reaparece em uma lembrança do confronto na Liga Índigo.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP080"
+      },
+      {
+        "episode_code": "EP161",
+        "jp_number": 161,
+        "season_reference": 4,
+        "season": "Campeões da Liga Johto",
+        "title_en": "The Bug Stops Here",
+        "title_pt": "O concurso de captura de insetos",
+        "title_ja": "むしとりたいかい！しぜんこうえんでゲットだぜ！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Ash captura Beedrill no concurso e o presenteia a Casey.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP161"
+      },
+      {
         "jp_number": 207,
         "episode_code": "EP207",
         "season_reference": 4,
@@ -18971,6 +19137,19 @@
         "title_pt": "Tem Miltank?",
         "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP207"
+      },
+      {
+        "episode_code": "AG006",
+        "jp_number": 6,
+        "season_reference": 6,
+        "season": "Avançado",
+        "title_en": "A Poached Ego!",
+        "title_pt": "Um adeus da Equipe Rocket",
+        "title_ja": "ロケット団！みだれひっかきでサヨウナラ！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um grupo de Beedrill ataca a Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG006"
       },
       {
         "jp_number": 14,
@@ -19012,6 +19191,19 @@
         "source": "https://bulbapedia.bulbagarden.net/wiki/AG155"
       },
       {
+        "episode_code": "AG163",
+        "jp_number": 163,
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "Cutting the Ties that Bind!",
+        "title_pt": "Reconstruindo os laços",
+        "title_ja": "ジュカイン！復活の夜明け！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Beedrill aparecem em grupo.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG163"
+      },
+      {
         "jp_number": 168,
         "episode_code": "AG168",
         "season_reference": 9,
@@ -19038,6 +19230,58 @@
         "source": "https://bulbapedia.bulbagarden.net/wiki/AG169"
       },
       {
+        "episode_code": "DP031",
+        "jp_number": 31,
+        "season_reference": 10,
+        "season": "Diamante e Pérola",
+        "title_en": "The Grass-Type Is Always Greener!",
+        "title_pt": "O desafio dos Pokémon de Grama",
+        "title_ja": "ナエトル対ナエトル！スピード対決！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um enxame surge após a evolução dos Kakuna.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/DP031"
+      },
+      {
+        "episode_code": "DP032",
+        "jp_number": 32,
+        "season_reference": 10,
+        "season": "Diamante e Pérola",
+        "title_en": "An Angry Combeenation!",
+        "title_pt": "Uma colmeia agitada",
+        "title_ja": "琥珀の城のビークイン！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Beedrill tem uma aparição breve.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/DP032"
+      },
+      {
+        "episode_code": "BW124",
+        "jp_number": 124,
+        "season_reference": 16,
+        "season": "Preto e Branco: Aventuras em Unova e Mais Além",
+        "title_en": "Danger, Sweet as Honey!",
+        "title_pt": "Doce perigo",
+        "title_ja": "甘いハニーミツには危険がいっぱい！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Beedrill surgem após a evolução dos Kakuna na Ilha do Mel.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/BW124"
+      },
+      {
+        "episode_code": "JN001",
+        "jp_number": 1,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Enter Pikachu!",
+        "title_pt": "O nascimento de Pikachu",
+        "title_ja": "ピカチュウ誕生！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Vários Beedrill são vistos em uma lembrança.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN001"
+      },
+      {
         "episode_code": "JN006",
         "jp_number": 6,
         "season_reference": 23,
@@ -19049,6 +19293,19 @@
         "description": "Goh captura um Beedrill após encontrar o enxame.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN006",
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "episode_code": "JN070",
+        "jp_number": 70,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre Pokémon",
+        "title_en": "Take My Thief! Please!",
+        "title_pt": "Capture Morpeko, por favor!",
+        "title_ja": "おねがい！モルペコゲットして！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um Beedrill pertence a um treinador.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN070"
       },
       {
         "episode_code": "JN137",
@@ -19108,6 +19365,16 @@
         "category": "Filme",
         "description": "Mega Beedrill aparece no filme.",
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "code": "M02",
+        "title": "Pokémon: O Filme 2000",
+        "title_pt": "Pokémon: O Filme 2000",
+        "title_en": "The Power of One",
+        "title_ja": "幻のポケモン ルギア爆誕",
+        "year": 1999,
+        "category": "Filme",
+        "description": "Beedrill percebe o desequilíbrio provocado por Lawrence III."
       }
     ],
     "animations": [
@@ -19155,6 +19422,16 @@
         "description": "Mega Beedrill luta contra Mega Camerupt.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/ORASAT",
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "code": "MS01",
+        "title": "Pokémon: O Retorno de Mewtwo",
+        "title_pt": "Pokémon: O Retorno de Mewtwo",
+        "title_en": "Mewtwo Returns",
+        "title_ja": "ポケットモンスター ミュウツー！我ハココニ在リ",
+        "year": 2000,
+        "category": "Animação derivada",
+        "description": "Beedrill habita a região do Mount Quena."
       }
     ],
     "manga": [
@@ -19170,13 +19447,26 @@
         "chapter": 37,
         "title_ja": "VS ゴローニャ",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PS037"
+      },
+      {
+        "code": "PS179",
+        "chapter": 179,
+        "title_en": "The Last Battle XIII",
+        "title_ja": "最終決戦XIII",
+        "title_pt": "A batalha final XIII",
+        "title": "A batalha final XIII",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "Participa do confronto na Ilex Forest.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS179"
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente.",
     "sources": [
       "https://pokemondb.net/pokedex/beedrill",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)",
@@ -19185,13 +19475,14 @@
       "https://github.com/PokeAPI/api-data",
       "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_footprint",
-      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/beedrill/footprint.png"
+      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/beedrill/footprint.png",
+      "https://www.serebii.net/pokedex-sv/beedrill/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes"
     ],
     "pending_verification": [
-      "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
-      "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
-      "Conferir ícones de jogos derivados, capturas e integração visual no renderer. Pegada e formato corporal já cadastrados; nenhuma captura não aprovada foi vinculada.",
-      "Verificar numeração e títulos de todos os episódios previamente cadastrados; entradas provisórias não são uma filmografia exaustiva."
+      "Revisar individualmente todos os golpes históricos, propriedades específicas de Z-A, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
+      "Completar inventário de anime, filmes, animações e mangás (incluindo aparições recorrentes), títulos localizados oficiais PT-BR e jogos derivados que ainda não constem.",
+      "Preparar candidatos de capturas/ícones reais e aprovar no Assistente v1.9 depois de integração autorizada; conferir renderização e registry."
     ],
     "form_review": {
       "status": "reviewed",

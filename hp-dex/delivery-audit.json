@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-30T13:45:13.510301+00:00",
+  "purpose": "Read-only delivery diagnostics: not proof of browser rendering",
+  "assets": {
+    "hp-dex.js": {
+      "repo_sha256": "ad7b2d30d282407cfeed44242a731f98ab49b29acbb8a3de6f3f8941cbf397c4",
+      "cdn": {
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex.js",
+        "sha256": "ad7b2d30d282407cfeed44242a731f98ab49b29acbb8a3de6f3f8941cbf397c4",
+        "bytes": 71953,
+        "headers": {
+          "Cache-Control": "public, max-age=604800, s-maxage=43200",
+          "Age": "5004",
+          "X-Cache": "HIT, MISS",
+          "ETag": "W/\"11911-76c9fda749957ce0\"",
+          "Content-Type": "application/javascript; charset=utf-8",
+          "Access-Control-Allow-Origin": "*"
+        },
+        "old_ev_heading_present": false,
+        "new_ev_heading_present": true,
+        "totalEv_present": true
+      },
+      "github_raw": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/hp-dex.js",
+        "sha256": "ad7b2d30d282407cfeed44242a731f98ab49b29acbb8a3de6f3f8941cbf397c4",
+        "bytes": 71953,
+        "headers": {
+          "Cache-Control": "max-age=300",
+          "Age": null,
+          "X-Cache": "HIT",
+          "ETag": "\"602b50e16d0e62e3be19179dd8304961a535d252cad525cc7265e13e0f1ec1b7\"",
+          "Content-Type": "text/plain; charset=utf-8",
+          "Access-Control-Allow-Origin": "*"
+        },
+        "old_ev_heading_present": false,
+        "new_ev_heading_present": true,
+        "totalEv_present": true
+      },
+      "cdn_matches_repo": true,
+      "raw_matches_repo": true
+    },
+    "hp-dex.css": {
+      "repo_sha256": "287e6c2b1dc84b2c87c83867381b841aa01e71f87b74e81a83f047b06a9675ae",
+      "cdn": {
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex.css",
+        "sha256": "287e6c2b1dc84b2c87c83867381b841aa01e71f87b74e81a83f047b06a9675ae",
+        "bytes": 10136,
+        "headers": {
+          "Cache-Control": "public, max-age=604800, s-maxage=43200",
+          "Age": "11077",
+          "X-Cache": "MISS, MISS",
+          "ETag": "W/\"2798-f8ad69ca64676a0d\"",
+          "Content-Type": "text/css; charset=utf-8",
+          "Access-Control-Allow-Origin": "*"
+        }
+      },
+      "github_raw": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/hp-dex.css",
+        "sha256": "287e6c2b1dc84b2c87c83867381b841aa01e71f87b74e81a83f047b06a9675ae",
+        "bytes": 10136,
+        "headers": {
+          "Cache-Control": "max-age=300",
+          "Age": null,
+          "X-Cache": "HIT",
+          "ETag": "\"6a17f93efd1e34aa8c87582b8801bfbd24c166f1c99cccd50b69dbcaf0c376b4\"",
+          "Content-Type": "text/plain; charset=utf-8",
+          "Access-Control-Allow-Origin": "*"
+        }
+      },
+      "cdn_matches_repo": true,
+      "raw_matches_repo": true
+    }
+  },
+  "pages": {
+    "https://dex.heypikachu.com/charmander": {
+      "status": 200,
+      "final_url": "https://dex.heypikachu.com/2026/11/charmander.html",
+      "script_count": 25,
+      "dex_scripts": [
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex-loader.js"
+      ],
+      "duplicate_dex_script": false,
+      "dex_stylesheets": [],
+      "app_markers": [
+        "charmander"
+      ]
+    },
+    "https://dex.heypikachu.com/charmeleon": {
+      "status": 200,
+      "final_url": "https://dex.heypikachu.com/2026/11/charmeleon.html",
+      "script_count": 25,
+      "dex_scripts": [
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex-loader.js"
+      ],
+      "duplicate_dex_script": false,
+      "dex_stylesheets": [],
+      "app_markers": [
+        "charmeleon"
+      ]
+    },
+    "https://dex.heypikachu.com/charizard": {
+      "status": 200,
+      "final_url": "https://dex.heypikachu.com/2026/11/charizard.html",
+      "script_count": 27,
+      "dex_scripts": [
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex-loader.js",
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex.js",
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex.js"
+      ],
+      "duplicate_dex_script": true,
+      "dex_stylesheets": [
+        "https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex.css"
+      ],
+      "app_markers": [
+        "charizard",
+        "charizard"
+      ]
+    }
+  }
+}

@@ -3,29 +3,47 @@ name: dexH!P - Auditoria de entrega
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'scripts/audit_dex_delivery.py'
       - '.github/workflows/audit-dex-delivery.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   audit:
+    if: github.ref == 'refs/heads/main' && github.repository == 'heypikachu/data'
+    environment: dex-maintenance
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - name: Comparar codigo publicado e links dos posts
         run: python3 scripts/audit_dex_delivery.py
+      - name: Autenticar aplicativo privado de manutencao
+        id: maintenance-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ vars.DEX_MAINTENANCE_APP_ID }}
+          private-key: ${{ secrets.DEX_MAINTENANCE_PRIVATE_KEY }}
+          permission-contents: write
       - name: Publicar relatorio tecnico
+        env:
+          GH_TOKEN: ${{ steps.maintenance-token.outputs.token }}
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git diff --quiet -- hp-dex/delivery-audit.json; then
+          git add -- hp-dex/delivery-audit.json
+          if git diff --cached --quiet -- hp-dex/delivery-audit.json; then
+            echo "Relatorio ja esta atualizado."
             exit 0
           fi
-          git add hp-dex/delivery-audit.json
+          test "$(git diff --cached --name-only)" = 'hp-dex/delivery-audit.json'
           git commit -m 'dexH!P: relatorio tecnico de entrega CDN'
+          gh auth setup-git --hostname github.com
           git pull --rebase origin main
           git push origin HEAD:main

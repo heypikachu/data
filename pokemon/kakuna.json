@@ -115,15 +115,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Sua locomoção é muito limitada; contra predadores, a defesa consiste em endurecer a carapaça.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -241,7 +234,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71"
     },
     "yellow": {
       "game_name": "Pokémon Yellow",
@@ -270,15 +264,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Quando ameaçado, pode expor o ferrão venenoso, apesar da mobilidade reduzida.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -353,7 +340,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71"
     },
     "gold": {
       "game_name": "Pokémon Gold",
@@ -384,15 +372,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Mesmo na fase de casulo, realiza pequenos movimentos e pode expor seu ferrão ao ser atacado.",
+      "ev_yield": null,
       "pokedex_number": "Johto #028",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -482,7 +463,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "silver": {
       "game_name": "Pokémon Silver",
@@ -513,15 +496,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Enquanto a parte interna se transforma e amolece, a proteção externa se torna mais rígida.",
+      "ev_yield": null,
       "pokedex_number": "Johto #028",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -834,7 +810,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "crystal": {
       "game_name": "Pokémon Crystal",
@@ -865,15 +843,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Apoia-se em árvores robustas, quase sem movimento, até evoluir.",
+      "ev_yield": null,
       "pokedex_number": "Johto #028",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -982,7 +953,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "ruby": {
       "game_name": "Pokémon Ruby",
@@ -1013,7 +986,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "pokedex_entry": "Permanece preso ao tronco enquanto seu organismo se transforma; a atividade interna aquece a carapaça.",
       "ev_yield": [
         0,
         0,
@@ -1111,7 +1084,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "sapphire": {
       "game_name": "Pokémon Sapphire",
@@ -1142,7 +1117,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "pokedex_entry": "Permanece preso ao tronco enquanto seu organismo se transforma; a atividade interna aquece a carapaça.",
       "ev_yield": [
         0,
         0,
@@ -1240,7 +1215,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "firered": {
       "game_name": "Pokémon FireRed",
@@ -1271,7 +1248,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "pokedex_entry": "Está em uma etapa temporária de formação do corpo e dificilmente se desloca sozinho.",
       "ev_yield": [
         0,
         0,
@@ -1406,7 +1383,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "leafgreen": {
       "game_name": "Pokémon LeafGreen",
@@ -1437,7 +1416,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "pokedex_entry": "Quando está em perigo, sua defesa é endurecer o envoltório externo, pois quase não consegue se mover.",
       "ev_yield": [
         0,
         0,
@@ -1560,7 +1539,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "emerald": {
       "game_name": "Pokémon Emerald",
@@ -1591,7 +1572,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "pokedex_entry": "Durante a metamorfose, fica junto às árvores; a elevação da temperatura da carapaça revela a transformação interna.",
       "ev_yield": [
         0,
         0,
@@ -1689,7 +1670,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "diamond": {
       "game_name": "Pokémon Diamond",
@@ -1720,7 +1703,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -1825,7 +1808,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "pearl": {
       "game_name": "Pokémon Pearl",
@@ -1856,7 +1841,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -1961,7 +1946,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "platinum": {
       "game_name": "Pokémon Platinum",
@@ -1992,7 +1979,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -2107,7 +2094,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "heartgold": {
       "game_name": "Pokémon HeartGold",
@@ -2138,7 +2127,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "pokedex_entry": "Mesmo na fase de casulo, realiza pequenos movimentos e pode expor seu ferrão ao ser atacado.",
       "ev_yield": [
         0,
         0,
@@ -2277,7 +2266,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "soulsilver": {
       "game_name": "Pokémon SoulSilver",
@@ -2308,7 +2299,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "pokedex_entry": "Enquanto a parte interna se transforma e amolece, a proteção externa se torna mais rígida.",
       "ev_yield": [
         0,
         0,
@@ -2627,7 +2618,9 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71",
+      "base_friendship": "70"
     },
     "black": {
       "game_name": "Pokémon Black",
@@ -2658,7 +2651,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -2770,7 +2763,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "white": {
       "game_name": "Pokémon White",
@@ -2801,7 +2795,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -2866,7 +2860,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Weedle no nível 7 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -2900,7 +2894,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "black2": {
       "game_name": "Pokémon Black 2",
@@ -2931,7 +2926,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -3058,7 +3053,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "white2": {
       "game_name": "Pokémon White 2",
@@ -3089,7 +3085,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -3154,7 +3150,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Weedle no nível 7 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -3216,7 +3212,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "x": {
       "game_name": "Pokémon X",
@@ -3247,7 +3244,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "pokedex_entry": "A carapaça endurece para protegê-lo quando ameaçado; sua mobilidade é muito limitada.",
       "ev_yield": [
         0,
         0,
@@ -3364,7 +3361,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "y": {
       "game_name": "Pokémon Y",
@@ -3395,7 +3393,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -3506,7 +3504,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "omega-ruby": {
       "game_name": "Pokémon Omega Ruby",
@@ -3537,7 +3536,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "pokedex_entry": "Permanece preso ao tronco enquanto seu organismo se transforma; a atividade interna aquece a carapaça.",
       "ev_yield": [
         0,
         0,
@@ -3669,7 +3668,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "alpha-sapphire": {
       "game_name": "Pokémon Alpha Sapphire",
@@ -3700,7 +3700,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "pokedex_entry": "Permanece preso ao tronco enquanto seu organismo se transforma; a atividade interna aquece a carapaça.",
       "ev_yield": [
         0,
         0,
@@ -3832,7 +3832,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "sun": {
       "game_name": "Pokémon Sun",
@@ -3863,7 +3864,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         0,
@@ -3933,7 +3934,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Weedle no nível 7 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -3967,7 +3968,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "moon": {
       "game_name": "Pokémon Moon",
@@ -3998,7 +4000,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         0,
@@ -4068,7 +4070,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Weedle no nível 7 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -4102,7 +4104,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "ultra-sun": {
       "game_name": "Pokémon Ultra Sun",
@@ -4133,7 +4136,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         0,
@@ -4265,7 +4268,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "ultra-moon": {
       "game_name": "Pokémon Ultra Moon",
@@ -4296,7 +4300,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "pokedex_entry": "Sem entrada própria na Pokédex regional de Alola nesta edição.",
       "ev_yield": [
         0,
         0,
@@ -4428,7 +4432,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "lets-go-pikachu": {
       "game_name": "Pokémon Let's Go, Pikachu!",
@@ -4459,15 +4464,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Quando ameaçado, pode expor o ferrão venenoso, apesar da mobilidade reduzida.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -4570,7 +4568,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "lets-go-eevee": {
       "game_name": "Pokémon Let's Go, Eevee!",
@@ -4601,15 +4600,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Quando ameaçado, pode expor o ferrão venenoso, apesar da mobilidade reduzida.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -4712,7 +4704,8 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_friendship": "70"
+      "base_friendship": "70",
+      "base_exp": "72"
     },
     "brilliant-diamond": {
       "game_name": "Pokémon Brilliant Diamond",
@@ -4743,7 +4736,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -4813,7 +4806,7 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "obtaining": "Obtenção por troca de uma edição compatível, ou evolução de Weedle no nível 7 quando a pré-evolução estiver disponível.",
       "encounters": [],
       "moves_by_method": {
         "level": [
@@ -4879,7 +4872,7 @@
       ],
       "abilities": "Shed Skin (Principal).",
       "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
-      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "pokedex_entry": "Protege-se de predadores nas folhagens e entre galhos durante a metamorfose.",
       "ev_yield": [
         0,
         0,
@@ -5013,15 +5006,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Está em uma etapa temporária de formação do corpo e dificilmente se desloca sozinho.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -5127,7 +5113,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71"
     },
     "green-jp": {
       "game_name": "Pokémon Green (JP)",
@@ -5156,15 +5143,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Está em uma etapa temporária de formação do corpo e dificilmente se desloca sozinho.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -5239,7 +5219,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71"
     },
     "blue-jp": {
       "game_name": "Pokémon Blue (JP)",
@@ -5268,15 +5249,8 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
-      "ev_yield": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
+      "pokedex_entry": "Sua locomoção é muito limitada; contra predadores, a defesa consiste em endurecer a carapaça.",
+      "ev_yield": null,
       "pokedex_number": "Kanto #014",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
       "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
@@ -5364,7 +5338,8 @@
         "other": []
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
-      "last_review": "30/11/2026"
+      "last_review": "30/11/2026",
+      "base_exp": "71"
     },
     "za": {
       "game_name": "Pokémon Legends: Z-A",
@@ -5395,11 +5370,11 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "pokedex_entry": "Sua locomoção é muito limitada; contra predadores, a defesa consiste em endurecer a carapaça.",
       "ev_yield": [
         0,
         0,
-        0,
+        2,
         0,
         0,
         0
@@ -5465,8 +5440,51 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
-      "encounters": [],
+      "obtaining": "Vert Sector 1, 8 e 9; Wild Zone 2; Magenta Sector 6 e 9; Wild Zone 7; Rouge Street; Rouge Sector 2, 3 e 6; Jaune Sector 5. Também pode ser obtido pela evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Vert Sector 1, 8 e 9",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Wild Zone 2",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Magenta Sector 6 e 9",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Wild Zone 7",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Rouge Street",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Rouge Sector 2, 3 e 6",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Jaune Sector 5",
+          "method": "Encontro selvagem",
+          "details": "Localização em Lumiose City; nível e frequência não verificados."
+        }
+      ],
       "moves_by_method": {
         "level": [
           {
@@ -5538,7 +5556,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes. Locais de encontro confirmados; propriedades de combate em tempo real ainda precisam de conferência específica.",
       "last_review": "30/11/2026"
     }
   },
@@ -5553,10 +5571,106 @@
         "description": "Participa das batalhas com Pokémon de Kanto."
       },
       {
+        "game": "Pokémon Pinball",
+        "year": 1999,
+        "category": "Pinball",
+        "description": "Evolução da espécie anterior durante a partida."
+      },
+      {
+        "game": "Pokémon Snap",
+        "year": 1999,
+        "category": "Fotografia",
+        "description": "Pode ser fotografado na área Tunnel."
+      },
+      {
         "game": "Pokémon Stadium 2",
         "year": 2000,
         "category": "Batalhas",
         "description": "Pode ser utilizado em batalhas."
+      },
+      {
+        "game": "Pokémon Puzzle Challenge",
+        "year": 2000,
+        "category": "Quebra-cabeça",
+        "description": "A espécie integra a enciclopédia PKMN Data."
+      },
+      {
+        "game": "Pokémon Trozei!",
+        "year": 2005,
+        "category": "Quebra-cabeça",
+        "description": "A espécie integra as peças colecionáveis dos quebra-cabeças."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Red Rescue Team / Blue Rescue Team",
+        "year": 2005,
+        "category": "Exploração",
+        "description": "Encontrado na Joyous Tower, andares 9 a 13."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Time / Darkness",
+        "year": 2007,
+        "category": "Exploração",
+        "description": "Encontrado em Apple Woods, andares 8 a 12."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+        "year": 2009,
+        "category": "Exploração",
+        "description": "Encontrado em Apple Woods, andares 8 a 12."
+      },
+      {
+        "game": "Pokémon Rumble",
+        "year": 2009,
+        "category": "Ação",
+        "description": "Encontrado na Silent Forest."
+      },
+      {
+        "game": "PokéPark Wii: Pikachu’s Adventure",
+        "year": 2009,
+        "category": "Aventura",
+        "description": "Encontrado na Haunted Zone."
+      },
+      {
+        "game": "Pokémon Rumble Blast",
+        "year": 2011,
+        "category": "Ação",
+        "description": "Encontrado na floresta de Misty Edgewater."
+      },
+      {
+        "game": "PokéPark 2: Wonders Beyond",
+        "year": 2011,
+        "category": "Aventura",
+        "description": "Encontrado na Arbor Area."
+      },
+      {
+        "game": "Pokémon Rumble U",
+        "year": 2013,
+        "category": "Ação",
+        "description": "Participa dos desafios Model Train Room e Chill Battle: The Forest of Memories."
+      },
+      {
+        "game": "Pokémon Battle Trozei",
+        "year": 2014,
+        "category": "Quebra-cabeça",
+        "description": "Encontrado na fase 2 de Blade-and-Shield Path."
+      },
+      {
+        "game": "Pokémon Shuffle",
+        "year": 2015,
+        "category": "Quebra-cabeça",
+        "description": "Disponível na fase 341 de Desert Umbra."
+      },
+      {
+        "game": "Pokémon Rumble World",
+        "year": 2015,
+        "category": "Ação",
+        "description": "Encontrado em Castle Farm, na região Dewdrop Bay."
+      },
+      {
+        "game": "Pokémon Super Mystery Dungeon",
+        "year": 2015,
+        "category": "Exploração",
+        "description": "Recrutado pela missão de conexão de Kakuna."
       },
       {
         "game": "Pokémon GO",
@@ -5571,10 +5685,22 @@
         "description": "Evolui de Weedle e pode evoluir para Beedrill."
       },
       {
-        "game": "Pokémon Puzzle Challenge",
-        "year": 2000,
-        "category": "Quebra-cabeça",
-        "description": "A espécie integra a enciclopédia PKMN Data."
+        "game": "Pokémon Rumble Rush",
+        "year": 2019,
+        "category": "Ação",
+        "description": "Participou das áreas temáticas de Mewtwo Sea e Bulbasaur Sea."
+      },
+      {
+        "game": "Pokémon Masters EX",
+        "year": 2019,
+        "category": "Batalhas por duplas",
+        "description": "Pode evoluir de Weedle obtido de ovo em dupla com o protagonista."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Rescue Team DX",
+        "year": 2020,
+        "category": "Exploração",
+        "description": "Encontrado na Joyous Tower, andares 9 a 13; também aparece desmaiado em Far-Off Sea."
       }
     ]
   },
@@ -5603,6 +5729,32 @@
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
       },
       {
+        "episode_code": "EP047",
+        "jp_number": 47,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "A Chansey Operation",
+        "title_pt": "Uma operação para Chansey",
+        "title_ja": "ラッキーのカルテ",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna tem uma aparição breve.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP047"
+      },
+      {
+        "episode_code": "EP065",
+        "jp_number": 65,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Showdown at the Po-ké Corral",
+        "title_pt": "Confronto no laboratório",
+        "title_ja": "ライバルたいけつ！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Vários Kakuna aparecem.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP065"
+      },
+      {
         "jp_number": 121,
         "episode_code": "EP121",
         "season_reference": 3,
@@ -5627,6 +5779,19 @@
         "title_pt": "Batalha de insetos",
         "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP144"
+      },
+      {
+        "episode_code": "AG006",
+        "jp_number": 6,
+        "season_reference": 6,
+        "season": "Avançado",
+        "title_en": "A Poached Ego!",
+        "title_pt": "Um adeus da Equipe Rocket",
+        "title_ja": "ロケット団！みだれひっかきでサヨウナラ！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Vários Kakuna aparecem.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG006"
       },
       {
         "jp_number": 14,
@@ -5655,6 +5820,58 @@
         "source": "https://bulbapedia.bulbagarden.net/wiki/AG155"
       },
       {
+        "episode_code": "AG163",
+        "jp_number": 163,
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "Cutting the Ties that Bind!",
+        "title_pt": "Reconstruindo os laços",
+        "title_ja": "ジュカイン！復活の夜明け！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Vários Kakuna são vistos.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG163"
+      },
+      {
+        "episode_code": "DP031",
+        "jp_number": 31,
+        "season_reference": 10,
+        "season": "Diamante e Pérola",
+        "title_en": "The Grass-Type Is Always Greener!",
+        "title_pt": "O desafio dos Pokémon de Grama",
+        "title_ja": "ナエトル対ナエトル！スピード対決！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um conjunto de Kakuna evolui.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/DP031"
+      },
+      {
+        "episode_code": "DP033",
+        "jp_number": 33,
+        "season_reference": 10,
+        "season": "Diamante e Pérola",
+        "title_en": "All Dressed Up With Somewhere To Go!",
+        "title_pt": "O concurso de fantasias",
+        "title_ja": "スキです！ポケモンなりきり大会！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um Kakuna participa do concurso fantasiado de Crawdaunt.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/DP033"
+      },
+      {
+        "episode_code": "BW124",
+        "jp_number": 124,
+        "season_reference": 16,
+        "season": "Preto e Branco: Aventuras em Unova e Mais Além",
+        "title_en": "Danger, Sweet as Honey!",
+        "title_pt": "Doce perigo",
+        "title_ja": "甘いハニーミツには危険がいっぱい！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna evoluem na Ilha do Mel.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/BW124"
+      },
+      {
         "jp_number": 1,
         "episode_code": "JN001",
         "season_reference": 23,
@@ -5668,6 +5885,19 @@
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
       },
       {
+        "episode_code": "JN002",
+        "jp_number": 2,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Legend? Go! Friends? Go!",
+        "title_pt": "Lendas e novos amigos",
+        "title_ja": "サトシとゴウ、ルギアでゴー！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Dois Kakuna aparecem em uma projeção holográfica.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN002"
+      },
+      {
         "episode_code": "JN006",
         "jp_number": 6,
         "season_reference": 23,
@@ -5679,6 +5909,19 @@
         "description": "Goh captura um Kakuna.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN006",
         "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "episode_code": "JN070",
+        "jp_number": 70,
+        "season_reference": 24,
+        "season": "Jornadas de Mestre Pokémon",
+        "title_en": "Take My Thief! Please!",
+        "title_pt": "Capture Morpeko, por favor!",
+        "title_ja": "おねがい！モルペコゲットして！！",
+        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "appearance": "Participação confirmada",
+        "description": "Um Kakuna pertence a um treinador.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN070"
       },
       {
         "episode_code": "JN137",
@@ -5792,13 +6035,52 @@
         "chapter": 102,
         "title_ja": "VS リングマ",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PS102"
+      },
+      {
+        "code": "PS118",
+        "chapter": 118,
+        "title_en": "Three Cheers for Chikorita",
+        "title_ja": "VS チコリータ",
+        "title_pt": "Viva Chikorita!",
+        "title": "Viva Chikorita!",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "Crystal captura Kakuna a caminho do laboratório de Elm.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS118"
+      },
+      {
+        "code": "PS179",
+        "chapter": 179,
+        "title_en": "The Last Battle XIII",
+        "title_ja": "最終決戦XIII",
+        "title_pt": "A batalha final XIII",
+        "title": "A batalha final XIII",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "Participa do confronto na Ilex Forest.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS179"
+      },
+      {
+        "code": "PS426",
+        "chapter": 426,
+        "title_en": "Softening Up Kakuna",
+        "title_ja": "VS コクーン",
+        "title_pt": "Contra Kakuna",
+        "title": "Contra Kakuna",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "Um treinador utiliza Kakuna na Battle Factory.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS426"
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente.",
     "sources": [
       "https://pokemondb.net/pokedex/kakuna",
       "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)",
@@ -5807,13 +6089,14 @@
       "https://github.com/PokeAPI/api-data",
       "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_footprint",
-      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png"
+      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png",
+      "https://www.serebii.net/pokedex-sv/kakuna/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes"
     ],
     "pending_verification": [
-      "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
-      "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
-      "Conferir ícones de jogos derivados, capturas e integração visual no renderer. Pegada e formato corporal já cadastrados; nenhuma captura não aprovada foi vinculada.",
-      "Verificar numeração e títulos de todos os episódios previamente cadastrados; entradas provisórias não são uma filmografia exaustiva."
+      "Revisar individualmente todos os golpes históricos, propriedades específicas de Z-A, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
+      "Completar inventário de anime, filmes, animações e mangás (incluindo aparições recorrentes), títulos localizados oficiais PT-BR e jogos derivados que ainda não constem.",
+      "Preparar candidatos de capturas/ícones reais e aprovar no Assistente v1.9 depois de integração autorizada; conferir renderização e registry."
     ],
     "form_review": {
       "status": "reviewed",

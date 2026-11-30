@@ -5,12 +5,14 @@ on:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'pokemon/*.json'
       - 'scripts/sync_dex_registry.py'
+      - '.github/workflows/sync-dex-registry.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: hp-dex-registry
@@ -18,18 +20,29 @@ concurrency:
 
 jobs:
   atualizar-registro:
+    if: github.ref == 'refs/heads/main' && github.repository == 'heypikachu/data'
+    environment: dex-maintenance
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Baixar repositorio
         uses: actions/checkout@v6
         with:
-          persist-credentials: true
+          persist-credentials: false
       - name: Testar integridade do sincronizador
         run: python3 -m unittest discover -s tests -p "test_*.py"
       - name: Detectar fichas publicadas no Blogger
         run: python3 scripts/sync_dex_registry.py
+      - name: Autenticar aplicativo privado de manutencao
+        id: maintenance-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ vars.DEX_MAINTENANCE_APP_ID }}
+          private-key: ${{ secrets.DEX_MAINTENANCE_PRIVATE_KEY }}
+          permission-contents: write
       - name: Salvar registro somente quando mudar
+        env:
+          GH_TOKEN: ${{ steps.maintenance-token.outputs.token }}
         run: |
           if git diff --quiet -- hp-dex/registry.json; then
             echo 'Registro ja esta atualizado.'
@@ -37,6 +50,9 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add hp-dex/registry.json
+          git add -- hp-dex/registry.json
+          test "$(git diff --cached --name-only)" = 'hp-dex/registry.json'
           git commit -m 'dexH!P: atualizar automaticamente fichas publicadas'
-          git push
+          gh auth setup-git --hostname github.com
+          git pull --rebase origin main
+          git push origin HEAD:main
