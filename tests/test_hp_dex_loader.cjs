@@ -173,3 +173,37 @@ test('hero resolve sprite por edição nas fichas HOME e preserva formas e image
   const curado = 'https://example.org/bulbasaur.gif';
   assert.equal(ctx('sun',{sprite:curado})[0],curado);
 });
+
+test('ficha legada troca a folha em cache só depois de carregar o CSS publicado', async ()=>{
+  const start = ENGINE.indexOf('  async function carregarEstiloLegado(');
+  const end = ENGINE.indexOf('  const template = ',start);
+  const prefixo = 'https://cdn.jsdelivr.net/gh/heypikachu/data@';
+  const commit = 'a'.repeat(40);
+  let anexo;
+  let removeuAntigo = false;
+  let removeuNovo = false;
+  const antigo = {
+    href: prefixo+'main/hp-dex/hp-dex.css',
+    after: elemento => { anexo = elemento; },
+    remove: () => { removeuAntigo = true; }
+  };
+  const documento = {
+    querySelector: () => antigo,
+    createElement: () => ({ remove: () => { removeuNovo = true; } })
+  };
+  const buscar = async () => ({ok:true,json:async()=>({schema:1,commit})});
+  const executar = vm.runInNewContext(`(async (script,document,fetch)=>{
+    ${ENGINE.slice(start,end)}
+    await carregarEstiloLegado();
+  })`);
+  await executar({src:prefixo+commit+'/hp-dex/hp-dex.js'},documento,buscar);
+  assert.equal(anexo,undefined);
+  await executar({src:prefixo+'main/hp-dex/hp-dex.js'},documento,buscar);
+  assert.equal(anexo.href,prefixo+commit+'/hp-dex/hp-dex.css');
+  assert.equal(removeuAntigo,false);
+  anexo.onerror();
+  assert.equal(removeuNovo,true);
+  assert.equal(removeuAntigo,false);
+  anexo.onload();
+  assert.equal(removeuAntigo,true);
+});
