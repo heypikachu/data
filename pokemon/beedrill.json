@@ -55,11 +55,16 @@
   "concept_origin": {
     "title": "Conceito e origem",
     "designer": {
-      "label": "Ilustração clássica",
-      "name": "Ken Sugimori",
-      "description": "Arte clássica da primeira geração; autoria individual do design não confirmada."
+      "label": "Design original",
+      "name": "Atsuko Nishida",
+      "description": "Responsável pelo design original de Beedrill e de sua linha evolutiva."
     },
-    "form_designers": [],
+    "form_designers": [
+      {
+        "form": "Mega Beedrill",
+        "designer": "Hitoshi Ariga"
+      }
+    ],
     "curiosity": "Beedrill recebeu Mega Evolução em Pokémon Omega Ruby e Alpha Sapphire.",
     "origin": [
       "A anatomia lembra uma vespa; as extremidades em forma de lança reforçam a associação do nome a bee e drill. O nome japonês deriva de spear."
@@ -335,7 +340,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -396,7 +401,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -413,9 +418,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência da Geração I internacional: golpes de pré-evolução registrados em Outros, sem atribuir aprendizado direto à espécie. Potência, precisão e PP confrontados com a tabela histórica de Red/Blue/Yellow.",
       "last_review": "30/11/2026",
       "base_exp": "159"
     },
@@ -662,7 +698,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -723,7 +759,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM44"
           },
           {
@@ -740,9 +776,40 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Harden",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Poison Sting",
+            "method": "other",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "String Shot",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "note": "Aprendido por Weedle antes de evoluir."
+          }
+        ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência da Geração I internacional: golpes de pré-evolução registrados em Outros, sem atribuir aprendizado direto à espécie. Potência, precisão e PP confrontados com a tabela histórica de Red/Blue/Yellow.",
       "last_review": "30/11/2026",
       "base_exp": "159"
     },
@@ -19333,6 +19400,12 @@
         "description": "Obtido pela evolução de Kakuna."
       },
       {
+        "game": "Pokémon XD: Gale of Darkness",
+        "year": 2005,
+        "category": "RPG",
+        "description": "Pode ser capturado como Shadow Beedrill de nível 30, pertencente ao membro da Cipher Lok na Cipher Key Lair. Após a purificação, pode utilizar Baton Pass."
+      },
+      {
         "game": "Pokémon Ranger",
         "year": 2006,
         "category": "Aventura",
@@ -19719,9 +19792,9 @@
         "season_reference": 23,
         "season": "Jornadas Pokémon",
         "title_en": "Enter Pikachu!",
-        "title_pt": "O nascimento de Pikachu",
+        "title_pt": "A Chegada de Pikachu!",
         "title_ja": "ピカチュウ誕生！",
-        "title_pt_note": "Tradução editorial; título oficial brasileiro não confirmado.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Vários Beedrill são vistos em uma lembrança.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN001"
@@ -19732,12 +19805,12 @@
         "season_reference": 23,
         "season": "Jornadas Pokémon",
         "title_en": "Working My Way Back to Mew!",
-        "title_pt": "Não desistirei de Mew!",
+        "title_pt": "Não Desistirei de Mew!",
         "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
         "appearance": "Participação confirmada",
         "description": "Goh captura um Beedrill após encontrar o enxame.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN006",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora."
       },
       {
         "episode_code": "JN007",
@@ -19747,7 +19820,7 @@
         "title_en": "Serving Up the Flute Cup!",
         "title_pt": "A Copa da Flauta!",
         "title_ja": "激闘のホウエン地方！挑戦バトルフロンティア！！",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -19760,7 +19833,7 @@
         "title_en": "Best Friend... Worst Nightmare!",
         "title_pt": "Melhor Amigo… Pior Pesadelo!",
         "title_ja": "コハルとワンパチと、時々、ゲンガー",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -19773,7 +19846,7 @@
         "title_en": "Raid Battle in the Ruins!",
         "title_pt": "Batalha de Reide nas Ruínas!",
         "title_ja": "初イッシュ地方！遺跡でレイドバトル！！",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -19786,7 +19859,7 @@
         "title_en": "A Snow Day for Searching!",
         "title_pt": "Procurando em um Dia de Neve!",
         "title_ja": "雪の日、カラカラのホネはどこ？",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -19799,7 +19872,7 @@
         "title_en": "Panic in the Park!",
         "title_pt": "Pânico no Parque!",
         "title_ja": "大パニック！サクラギパーク！",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -19810,9 +19883,9 @@
         "season_reference": 23,
         "season": "Jornadas Pokémon",
         "title_en": "Gotta Catch a What?!",
-        "title_pt": "Temos que Pegar o Quê?",
+        "title_pt": "Temos que Pegar o quê?",
         "title_ja": "ピカチュウ、ゲットだぜ！！",
-        "title_pt_note": "Título em português a conferir com a localização oficial brasileira.",
+        "title_pt_note": "Título PT-BR confrontado com o guia brasileiro da temporada 23; fonte secundária, não verificação direta da distribuidora.",
         "appearance": "Participação confirmada",
         "description": "Beedrill de Goh aparece neste episódio.",
         "source": "https://www.serebii.net/anime/dex/015.shtml"
@@ -20087,13 +20160,65 @@
         "category": "Mangá",
         "description": "Participa do confronto na Ilex Forest.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PS179"
+      },
+      {
+        "code": "PS012",
+        "chapter": 12,
+        "title_en": "Wake Up—You're Snorlax!",
+        "title_ja": "VS カビゴン",
+        "title_pt": "Acorde, Snorlax!",
+        "title": "Acorde, Snorlax!",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "Um enxame ataca Red e seu Bulbasaur depois que este atinge o ninho dos Beedrill.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS012"
+      },
+      {
+        "code": "PS038",
+        "chapter": 38,
+        "title_en": "Long Live the Nidoqueen?!",
+        "title_ja": "VS ニドクイン",
+        "title_pt": "Vida longa a Nidoqueen?!",
+        "title": "Vida longa a Nidoqueen?!",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "O Beedrill de Giovanni é derrotado pelo Hyper Beam do Aerodactyl de Red no Ginásio de Viridian.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS038"
+      },
+      {
+        "code": "PS616",
+        "chapter": 616,
+        "title_en": "Omega Alpha Adventure 20",
+        "title_ja": "エルレイド、切り裂く",
+        "title_pt": "Aventura Omega Alpha 20",
+        "title": "Aventura Omega Alpha 20",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "description": "É revelado que o Beedrill de Giovanni pode Mega Evoluir, durante a mobilização para impedir a queda do meteoro.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS616"
+      },
+      {
+        "code": "JNM03",
+        "chapter": 3,
+        "title_en": "Battle Frontier Challenge: The Flute Cup!",
+        "title_ja": "激闘のホウエン地方! 挑戦バトルフロンティア!!",
+        "title_pt": "Desafio da Fronteira de Batalha: A Copa da Flauta!",
+        "title": "Desafio da Fronteira de Batalha: A Copa da Flauta!",
+        "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
+        "series": "Pokémon Journeys",
+        "category": "Mangá",
+        "description": "Goh revela que capturou Beedrill, entre outros Pokémon insetos, durante a visita à região de Hoenn.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JNM03"
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida e autoria de Mega Beedrill por Hitoshi Ariga, golpes herdados de Red/Blue/Yellow, correções de precisão de Mimic e PP de Rest, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo; Pokémon XD cadastrado como derivado. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão.",
     "sources": [
       "https://pokemondb.net/pokedex/beedrill",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)",
@@ -20105,12 +20230,20 @@
       "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/beedrill/footprint.png",
       "https://www.serebii.net/pokedex-sv/beedrill/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes",
-      "https://www.serebii.net/anime/dex/015.shtml"
+      "https://www.serebii.net/anime/dex/015.shtml",
+      "https://pokemondb.net/pokedex/beedrill/moves/1",
+      "https://www.pokemythology.net/guia-de-episodios/temporada23/",
+      "https://bulbapedia.bulbagarden.net/wiki/JNM03",
+      "https://bulbapedia.bulbagarden.net/wiki/PS012",
+      "https://bulbapedia.bulbagarden.net/wiki/PS038",
+      "https://bulbapedia.bulbagarden.net/wiki/PS616",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_XD/Shadow_Pok%C3%A9mon_list",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrillite"
     ],
     "pending_verification": [
-      "Revisar individualmente todos os golpes históricos, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
-      "Completar inventário de anime, filmes, animações e mangás (incluindo aparições recorrentes), títulos localizados oficiais PT-BR e jogos derivados que ainda não constem.",
-      "Preparar candidatos de capturas/ícones reais e aprovar no Assistente v1.9 depois de integração autorizada; conferir renderização e registry."
+      "Revisar golpes das gerações II–VIII e dados exclusivos de Red/Green/Blue japoneses; conferir sprites por versão, locais de encontro e entradas exclusivas. Geração I internacional revisada parcialmente (golpes herdados e propriedades históricas pontuais).",
+      "Completar inventário de anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR restantes e confrontar títulos da temporada 23 com fonte primária, quando disponível.",
+      "Preparar candidatos de capturas/ícones reais, aprovar no Assistente v1.9 pelo fluxo permitido e conferir renderização e registry."
     ],
     "form_review": {
       "status": "reviewed",
