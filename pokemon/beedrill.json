@@ -1000,12 +1000,13 @@
           {
             "name": "Curse",
             "method": "tm",
-            "type": "—",
+            "type": "???",
             "category": "Status",
             "power": "—",
             "accuracy": "—",
             "pp": 10,
-            "machine": "TM03"
+            "machine": "TM03",
+            "note": "Tipo ??? nas gerações II–IV; alterado para Fantasma na geração V."
           },
           {
             "name": "Toxic",
@@ -1022,10 +1023,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "31–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -1231,10 +1233,109 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 100,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Swords Dance",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -1631,12 +1732,13 @@
           {
             "name": "Curse",
             "method": "tm",
-            "type": "—",
+            "type": "???",
             "category": "Status",
             "power": "—",
             "accuracy": "—",
             "pp": 10,
-            "machine": "TM03"
+            "machine": "TM03",
+            "note": "Tipo ??? nas gerações II–IV; alterado para Fantasma na geração V."
           },
           {
             "name": "Toxic",
@@ -1653,10 +1755,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "31–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -1862,10 +1965,109 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 100,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Swords Dance",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -2070,12 +2272,13 @@
           {
             "name": "Curse",
             "method": "tm",
-            "type": "—",
+            "type": "???",
             "category": "Status",
             "power": "—",
             "accuracy": "—",
             "pp": 10,
-            "machine": "TM03"
+            "machine": "TM03",
+            "note": "Tipo ??? nas gerações II–IV; alterado para Fantasma na geração V."
           },
           {
             "name": "Toxic",
@@ -2092,10 +2295,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "31–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -2301,10 +2505,109 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 100,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Swords Dance",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/2. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -2535,10 +2838,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -2734,10 +3038,21 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Obtido após purificação de Shadow Beedrill em Pokémon XD: Gale of Darkness, seguido de troca com o jogo de GBA.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -2968,10 +3283,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -3167,10 +3483,21 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Obtido após purificação de Shadow Beedrill em Pokémon XD: Gale of Darkness, seguido de troca com o jogo de GBA.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -3401,10 +3728,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -3637,10 +3965,21 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Obtido após purificação de Shadow Beedrill em Pokémon XD: Gale of Darkness, seguido de troca com o jogo de GBA.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -3871,10 +4210,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -4107,10 +4447,21 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Obtido após purificação de Shadow Beedrill em Pokémon XD: Gale of Darkness, seguido de troca com o jogo de GBA.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -4341,10 +4692,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -4631,10 +4983,21 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Obtido após purificação de Shadow Beedrill em Pokémon XD: Gale of Darkness, seguido de troca com o jogo de GBA.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/3. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -4905,10 +5268,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -5264,10 +5628,43 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -5538,10 +5935,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -5897,10 +6295,43 @@
             "accuracy": "—",
             "pp": 30,
             "note": "Aprendido por Kakuna antes de evoluir."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -6171,10 +6602,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -6614,10 +7046,43 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -6891,10 +7356,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -7361,10 +7827,43 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -7680,10 +8179,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -8150,10 +8650,43 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/4. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset.",
       "last_review": "30/11/2026",
       "base_exp": "159",
       "base_friendship": "70"
@@ -8421,10 +8954,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -8770,10 +9304,131 @@
             "accuracy": 95,
             "pp": 20,
             "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -9034,10 +9689,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -9383,10 +10039,131 @@
             "accuracy": 95,
             "pp": 20,
             "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -9654,10 +10431,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -10104,10 +10882,131 @@
             "accuracy": 95,
             "pp": 20,
             "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -10368,10 +11267,11 @@
             "method": "tm",
             "type": "Normal",
             "category": "Especial",
-            "power": 1,
+            "power": "30–70",
             "accuracy": 100,
             "pp": 15,
-            "machine": "TM10"
+            "machine": "TM10",
+            "note": "Potência e tipo dependem dos valores individuais; nas gerações II e III, a categoria depende do tipo efetivo."
           },
           {
             "name": "Sunny Day",
@@ -10818,10 +11718,131 @@
             "accuracy": 95,
             "pp": 20,
             "note": "Distribuição histórica do Pokémon Dream World, área Dream Park."
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/5. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -11466,10 +12487,142 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -12114,10 +13267,142 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -12924,10 +14209,142 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -13734,10 +15151,142 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Defog",
+            "method": "other",
+            "type": "Voador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/6. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -14441,10 +15990,263 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Cut",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 50,
+            "accuracy": 95,
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I, II, III, IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Flash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rock Smash",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 130,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Struggle Bug",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 50,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Sweet Scent",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I ou II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -15148,10 +16950,263 @@
             "accuracy": 100,
             "pp": 20,
             "note": "Aprendido por Weedle antes de evoluir."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Cut",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 50,
+            "accuracy": 95,
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I, II, III, IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Flash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rock Smash",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 130,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Struggle Bug",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 50,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Sweet Scent",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I ou II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -15972,10 +18027,263 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Cut",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 50,
+            "accuracy": 95,
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I, II, III, IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Flash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rock Smash",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 130,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Struggle Bug",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 50,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Sweet Scent",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I ou II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -16796,10 +19104,263 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Aprendido com um tutor por Kakuna antes de evoluir; Beedrill não possui acesso direto ao tutor nesta edição."
+          },
+          {
+            "name": "Air Cutter",
+            "method": "other",
+            "type": "Voador",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 95,
+            "pp": 25,
+            "note": "Exclusivo de transferência a partir da geração IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Baton Pass",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Exclusivo de transferência a partir da geração III (XD); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Cut",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 50,
+            "accuracy": 95,
+            "pp": 30,
+            "note": "Exclusivo de transferência a partir da geração I, II, III, IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Flash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração IV, V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Fury Cutter",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 95,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console), III, IV ou V; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mega Drain",
+            "method": "other",
+            "type": "Grama",
+            "category": "Especial",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console) ou III; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rock Smash",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": 40,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração III, IV ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Silver Wind",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "note": "Exclusivo de transferência a partir da geração IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Skull Bash",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 130,
+            "accuracy": 100,
+            "pp": 10,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Struggle Bug",
+            "method": "other",
+            "type": "Inseto",
+            "category": "Especial",
+            "power": 50,
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração V ou VI; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Sweet Scent",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração II (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I ou II (Virtual Console), III ou IV; não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "note": "Exclusivo de transferência a partir da geração I (Virtual Console); não é aprendido diretamente nesta edição.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Conferência específica de golpes de pré-evolução: https://pokemondb.net/pokedex/beedrill/moves/7. Métodos de aprendizado direto e herdado são distintos; auditoria dos demais parâmetros e métodos ainda não concluída. Revisão de métodos especiais e dados históricos: https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VII_learnset.",
       "last_review": "30/11/2026",
       "base_friendship": "70",
       "base_exp": "178"
@@ -21491,7 +24052,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida e autoria de Mega Beedrill por Hitoshi Ariga, golpes herdados de Red/Blue/Yellow, correções de precisão de Mimic e PP de Rest, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo; Pokémon XD cadastrado como derivado. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão. Prioridade editorial absoluta: auditoria de golpes antes da liberação. Nesta revisão, os movimentos herdados foram conferidos nas tabelas por versão das gerações II–VII (exceto Let's Go); registrados em other. Não certifica todos os demais golpes, propriedades, transferências ou edições. Divergência de Harden em Yellow entre fontes: manter provisoriamente o registro até reconciliação do código e das tabelas. Auditoria prioritária de golpes: comparação automatizada dos 35 registros de edição com os grupos de versão da base PokeAPI (nível, evolução, máquinas, ovos e tutores), incluindo versões japonesas e Legends: Z-A; 1.447 registros diretos coincidentes antes das correções pontuais de códigos/atributos. Comparação de potência, PP e precisão numérica histórica via moves.csv e move_changelog.csv; códigos de máquinas comparados com machines.csv. Esta base não constitui fonte independente de geração dos dados; verificações adicionais com Bulbapedia, Pokémon Database e Serebii revelaram lacunas. Rest corrigido para 10 PP nas gerações I–VIII, Mimic para 100% na I, Confide TM100, Iron Defense herdado de Kakuna e movimentos históricos Dream World na V. Pré-evoluções nas edições japonesas e Let's Go complementadas. Legends: Z-A: tabela de poder/recarga/Plus confrontada com Serebii e golpe Alfa incluído. Não certifica transferências, eventos e todos os atributos históricos por uma segunda fonte. Não liberar editorialmente até conclusão.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição. Aparições recorrentes em Jornadas cruzadas com a Animédex de Serebii; metadados de episódio reaproveitados das fichas existentes, com títulos brasileiros sujeitos a confirmação. Revisão editorial adicional: autoria original de Atsuko Nishida e autoria de Mega Beedrill por Hitoshi Ariga, golpes herdados de Red/Blue/Yellow, correções de precisão de Mimic e PP de Rest, títulos brasileiros da temporada 23 confrontados com fonte secundária e ampliação de mangá por capítulo; Pokémon XD cadastrado como derivado. Demais gerações, edições japonesas, títulos restantes, sprites e mídia ainda em revisão. Prioridade editorial absoluta: auditoria de golpes antes da liberação. Nesta revisão, os movimentos herdados foram conferidos nas tabelas por versão das gerações II–VII (exceto Let's Go); registrados em other. Não certifica todos os demais golpes, propriedades, transferências ou edições. Divergência de Harden em Yellow entre fontes: manter provisoriamente o registro até reconciliação do código e das tabelas. Auditoria prioritária de golpes: comparação automatizada dos 35 registros de edição com os grupos de versão da base PokeAPI (nível, evolução, máquinas, ovos e tutores), incluindo versões japonesas e Legends: Z-A; 1.447 registros diretos coincidentes antes das correções pontuais de códigos/atributos. Comparação de potência, PP e precisão numérica histórica via moves.csv e move_changelog.csv; códigos de máquinas comparados com machines.csv. Esta base não constitui fonte independente de geração dos dados; verificações adicionais com Bulbapedia, Pokémon Database e Serebii revelaram lacunas. Rest corrigido para 10 PP nas gerações I–VIII, Mimic para 100% na I, Confide TM100, Iron Defense herdado de Kakuna e movimentos históricos Dream World na V. Pré-evoluções nas edições japonesas e Let's Go complementadas. Legends: Z-A: tabela de poder/recarga/Plus confrontada com Serebii e golpe Alfa incluído. Não certifica transferências, eventos e todos os atributos históricos por uma segunda fonte. Não liberar editorialmente até conclusão. Revisão de transferências: 231 registros exclusivos de transferência adicionados a jogos das gerações II–VII, incluindo Pokémon XD na III, transferência via Virtual Console na VII e exclusão de Let's Go. Hidden Power com potência variável corrigido, Curse tipo ??? preservado. Fontes Bulbapedia por geração e Serebii para Z-A; auditoria direta por versão já confrontada com PokeAPI. O status de mídia permanece independente.",
     "sources": [
       "https://pokemondb.net/pokedex/beedrill",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)",
@@ -21534,12 +24095,18 @@
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_I_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_IV_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_V_learnset",
-      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset"
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_VI_learnset",
+      "https://github.com/pret/pokeyellow/blob/master/data/pokemon/base_stats/kakuna.asm",
+      "https://bulbapedia.bulbagarden.net/wiki/Hidden_Power_(move)/Calculation",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_II_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)/Generation_III_learnset",
+      "https://pokemondb.net/pokedex/beedrill/moves/8",
+      "https://pokemondb.net/pokedex/beedrill/moves/9"
     ],
     "pending_verification": [
-      "BLOQUEIO EDITORIAL: comparação direta 35/35 edições concluída com fonte estruturada, mas falta validação independente integral de todos os atributos históricos e inventário de eventos/transferências legais (incluindo XD e Pokémon Bank); resolver divergência de Harden em Yellow entre fontes e confirmar exceções. Não marcar complete.",
       "Completar inventário de anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR restantes e confrontar títulos da temporada 23 com fonte primária, quando disponível.",
-      "Preparar candidatos de capturas/ícones reais, aprovar no Assistente v1.9 pelo fluxo permitido e conferir renderização e registry."
+      "Preparar candidatos de capturas/ícones reais, aprovar no Assistente v1.9 pelo fluxo permitido e conferir renderização e registry.",
+      "Conferência independente exaustiva de propriedades de todos os golpes e de distribuições raras não certificada; inventário direto comparado 35/35 e transferências listadas por geração revisadas nesta rodada."
     ],
     "form_review": {
       "status": "reviewed",
