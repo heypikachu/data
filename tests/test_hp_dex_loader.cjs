@@ -107,7 +107,7 @@ test('hero retro: escala inteira e limitada somente para pixel art de gerações
   const start = ENGINE.indexOf('  function escalaSpriteRetro(');
   const end = ENGINE.indexOf('  function atualizarImagem(',start);
   assert.ok(start >= 0 && end > start);
-  const ctx = vm.runInNewContext('(()=>{'+ENGINE.slice(start,end)+'return {escalaSpriteRetro,dimensionarSpriteRetro};})()');
+  const ctx = vm.runInNewContext('(()=>{'+ENGINE.slice(start,end)+'return {escalaSpriteRetro,dimensionarSpriteRetro,enquadrarSpriteRetro};})()');
   const retro = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/yellow/transparent/16.png';
   const emerald = retro.replace('generation-i/yellow/transparent','generation-iii/emerald');
   const gif = retro.replace('generation-i/yellow/transparent/16.png','generation-v/black-white/animated/16.gif');
@@ -120,6 +120,15 @@ test('hero retro: escala inteira e limitada somente para pixel art de gerações
   assert.equal(ctx.escalaSpriteRetro(home,64,64),0);
   assert.equal(ctx.escalaSpriteRetro(retro,256,256),0);
   assert.equal(ctx.escalaSpriteRetro(retro,0,0),0);
+  // Pidgey de Pearl: imagem 80×80, área visível de 34×35.
+  const pixels = new Uint8ClampedArray(80 * 80 * 4);
+  for (let y = 21; y <= 55; y++) {
+    for (let x = 24; x <= 57; x++) pixels[(y * 80 + x) * 4 + 3] = 255;
+  }
+  assert.equal(ctx.enquadrarSpriteRetro(pixels,80,80),
+    `scale(${1.125 / (35 / 80)}) translate(-1.25%, 1.875%)`);
+  assert.equal(ctx.enquadrarSpriteRetro(new Uint8ClampedArray(16),2,2),'');
+  assert.equal(ctx.enquadrarSpriteRetro(new Uint8ClampedArray(16).fill(255),2,2),'scale(1.125) translate(0%, 0%)');
   const classes = new Set(), styles = new Map();
   const img = {naturalWidth:56,naturalHeight:56,
     classList:{add:k=>classes.add(k),remove:k=>classes.delete(k)},
@@ -127,9 +136,11 @@ test('hero retro: escala inteira e limitada somente para pixel art de gerações
   ctx.dimensionarSpriteRetro(img,retro);
   assert.equal(classes.has('hp-hero-retro'),true);
   assert.equal(styles.get('--hp-retro-width'),'280px');
+  styles.set('--hp-retro-transform','scale(2)');
   ctx.dimensionarSpriteRetro(img,modern);
   assert.equal(classes.has('hp-hero-retro'),false);
   assert.equal(styles.has('--hp-retro-width'),false);
+  assert.equal(styles.has('--hp-retro-transform'),false);
   const css = fs.readFileSync(path.join(__dirname,'..','hp-dex','hp-dex.css'),'utf8');
   assert.match(css,/#hp-dex-app #charart\.hp-hero-retro\s*\{[^}]*image-rendering:\s*pixelated/);
   assert.match(ENGINE,/img\.onload = \(\) => \{\s*dimensionarSpriteRetro\(img, url\)/);

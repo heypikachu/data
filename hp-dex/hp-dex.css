@@ -134,6 +134,7 @@
   max-width: 76%;
   max-height: min(320px, 76%);
   object-fit: contain;
+  transform: var(--hp-retro-transform, none);
   image-rendering: crisp-edges;
   image-rendering: pixelated;
 }
