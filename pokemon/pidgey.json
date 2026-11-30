@@ -496,7 +496,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -892,7 +892,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -1538,9 +1538,109 @@
           }
         ],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "silver": {
@@ -2100,9 +2200,109 @@
           }
         ],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "crystal": {
@@ -2689,9 +2889,109 @@
           }
         ],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Razor Wind",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 80,
+            "accuracy": 75,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Substitute",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I, por Time Capsule.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ruby": {
@@ -3185,7 +3485,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "sapphire": {
@@ -3679,7 +3979,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "firered": {
@@ -4268,7 +4568,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "leafgreen": {
@@ -4857,7 +5157,7 @@
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "emerald": {
@@ -5342,7 +5642,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "diamond": {
@@ -5967,10 +6267,43 @@
             "accuracy": 100,
             "pp": 5,
             "note": "Obtido por troca com Pokémon Platinum; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "pearl": {
@@ -6595,10 +6928,43 @@
             "accuracy": 100,
             "pp": 5,
             "note": "Obtido por troca com Pokémon Platinum; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "platinum": {
@@ -7252,9 +7618,43 @@
             "pp": 5
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "heartgold": {
@@ -8229,10 +8629,43 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Obtido por troca com Pokémon Diamond; aprendido por máquina/evolução nessa edição."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "soulsilver": {
@@ -9177,10 +9610,43 @@
             "accuracy": "—",
             "pp": 15,
             "note": "Obtido por troca com Pokémon Diamond; aprendido por máquina/evolução nessa edição."
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "black": {
@@ -9737,10 +10203,131 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Black 2; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Steel Wing",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 90,
+            "pp": 25,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "white": {
@@ -10297,10 +10884,131 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Black 2; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Steel Wing",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 90,
+            "pp": 25,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "black2": {
@@ -10882,9 +11590,131 @@
             "pp": 30
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Steel Wing",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 90,
+            "pp": 25,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "white2": {
@@ -11466,9 +12296,131 @@
             "pp": 30
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Sky Attack",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          },
+          {
+            "name": "Steel Wing",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 90,
+            "pp": 25,
+            "detail": "Pokémon Dream World — Windswept Sky (distribuição histórica).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "x": {
@@ -12073,10 +13025,120 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Omega Ruby; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "detail": "Transferência histórica documentada: geração V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "y": {
@@ -12681,10 +13743,120 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Omega Ruby; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "detail": "Transferência histórica documentada: geração V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "omega-ruby": {
@@ -13286,9 +14458,120 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "detail": "Transferência histórica documentada: geração V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "alpha-sapphire": {
@@ -13890,9 +15173,120 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          },
+          {
+            "name": "Work Up",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "detail": "Transferência histórica documentada: geração V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "sun": {
@@ -14478,10 +15872,186 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Ultra Sun; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV/V/VI.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I/II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "moon": {
@@ -15067,10 +16637,186 @@
             "accuracy": 90,
             "pp": 10,
             "note": "Obtido por troca com Pokémon Ultra Sun; aprendido por tutor nessa edição."
+          },
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV/V/VI.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I/II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
           }
         ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ultra-sun": {
@@ -15681,9 +17427,186 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV/V/VI.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I/II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "ultra-moon": {
@@ -16294,9 +18217,186 @@
             "pp": 15
           }
         ],
-        "other": []
+        "other": [
+          {
+            "name": "Bide",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Captivate",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Curse",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Detect",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração II (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Double-Edge",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 120,
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Endure",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mimic",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração I/III (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Mud-Slap",
+            "method": "other",
+            "type": "Terrestre",
+            "category": "Especial",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 10,
+            "detail": "Transferência histórica documentada: geração II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Natural Gift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 15,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Ominous Wind",
+            "method": "other",
+            "type": "Fantasma",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "detail": "Transferência histórica documentada: geração IV.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Pluck",
+            "method": "other",
+            "type": "Voador",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração IV/V.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Rage",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Reflect",
+            "method": "other",
+            "type": "Psíquico",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Secret Power",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração III/IV/V/VI.",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Swift",
+            "method": "other",
+            "type": "Normal",
+            "category": "Especial",
+            "power": 60,
+            "accuracy": "—",
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I/II/III/IV (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          },
+          {
+            "name": "Take Down",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "detail": "Transferência histórica documentada: geração I (I/II via Virtual Console e Poké Transporter; III/IV via migração).",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
+          }
+        ]
       },
-      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente.",
+      "learnset_notes": "Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes. Outros inclui pré-evoluções e trocas dentro da geração. Transferências entre gerações e eventos ainda requerem conferência independente. Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração; Dream World/XD são métodos históricos, não eventos atuais.",
       "last_review": "30/11/2026"
     },
     "lets-go-pikachu": {
@@ -18672,7 +20772,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -19074,7 +21174,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -19476,7 +21576,7 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
+            "accuracy": 100,
             "pp": 10,
             "machine": "TM31"
           },
@@ -20129,7 +22229,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Ficha inédita. Aprendizado direto extraído de grupos de versão PokeAPI e propriedades retroativas do changelog; Z-A confrontado com Serebii e amostras históricas Pokémon Database. Não certifica inventário integral de transferências intergeracionais e eventos, nem revisão independente de todos os atributos. Não publicar até concluir revisão factual. As pegadas referenciam o arquivo original verificado no repositório pret; hospedagem H!P a concluir. 35 edições, 1347 registros diretos, 63 registros de métodos adicionais.",
+    "notes": "Ficha inédita. Aprendizado direto extraído de grupos de versão PokeAPI e propriedades retroativas do changelog; Z-A confrontado com Serebii e amostras históricas Pokémon Database. Não certifica inventário integral de transferências intergeracionais e eventos, nem revisão independente de todos os atributos. Não publicar até concluir revisão factual. As pegadas referenciam o arquivo original verificado no repositório pret; hospedagem H!P a concluir. 35 edições, 1347 registros diretos, 63 registros de métodos adicionais. Complemento: 190 registros por edição de transferências documentadas e métodos especiais (8 registros XD/Dream World); 5 correções de precisão de Mimic na geração I.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)",
       "https://www.serebii.net/pokedex-sv/pidgey/",
@@ -20137,10 +22237,16 @@
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon-species/16/index.json",
       "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv",
       "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/pidgey/footprint.png",
-      "https://pokemondb.net/pokedex/pidgey/moves/1"
+      "https://pokemondb.net/pokedex/pidgey/moves/1",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_II_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_III_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_IV_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_V_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VI_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)/Generation_VII_learnset"
     ],
     "pending_verification": [
-      "BLOQUEIO EDITORIAL: revisão independente de todos os golpes históricos, eventos raros e transferências intergeracionais; não declarar integralmente auditado.",
+      "BLOQUEIO EDITORIAL: revisão independente integral das propriedades históricas, distribuições/eventos raros e conferência de todas as tabelas diretas; as tabelas de transferências II/IV/V/VI/VII e métodos XD/Dream World foram complementadas.",
       "Conferir textos japoneses e localizações por edição, nomes de rotas e dados de experiência históricos.",
       "Completar inventário de anime, filmes, animações, mangás e derivados; aprovar cenas e ícones; hospedar pegada no H!P.",
       "Conferir sprites para Blue japonês e fallback shiny da geração I, que não possui shiny nativo.",
