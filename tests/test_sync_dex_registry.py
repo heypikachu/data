@@ -42,6 +42,25 @@ class RegistryTests(unittest.TestCase):
                 self.assertEqual(actual["pokemon"][num], current["pokemon"][num])
             self.assertEqual(actual["pokemon"]["7"]["url"], "https://dex.heypikachu.com/squirtle")
 
+    def test_mobile_permalink_when_desktop_is_unavailable(self):
+        post_url = "https://dexhp.blogspot.com/2026/11/kakuna.html"
+        canonical = "https://dex.heypikachu.com/2026/11/kakuna.html"
+        def response(url):
+            if url == canonical + "?m=1":
+                return '<div id="hp-dex-app" data-pokemon="kakuna"></div>'
+            raise RuntimeError("HTTP 404")
+        with patch.object(sync, "fetch", side_effect=response):
+            self.assertEqual(sync.verified_url("kakuna", post_url), canonical + "?m=1")
+
+    def test_wrong_species_never_activates_link(self):
+        with patch.object(sync, "fetch", return_value='<div id="hp-dex-app" data-pokemon="weedle"></div>'):
+            self.assertIsNone(sync.verified_url("kakuna", "https://dex.heypikachu.com/2026/11/kakuna.html"))
+
+    def test_normal_permalink_stays_preferred(self):
+        with patch.object(sync, "fetch", return_value='<div id="hp-dex-app" data-pokemon="beedrill"></div>') as fetch:
+            self.assertEqual(sync.verified_url("beedrill", "https://dex.heypikachu.com/2026/11/beedrill.html"), "https://dex.heypikachu.com/beedrill")
+            fetch.assert_called_once_with("https://dex.heypikachu.com/beedrill")
+
     def test_empty_feed_does_not_modify_file(self):
         with tempfile.TemporaryDirectory() as directory:
             reg = Path(directory) / "registry.json"
