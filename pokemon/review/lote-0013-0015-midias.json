@@ -1,0 +1,758 @@
+{
+  "schema": 1,
+  "lote": "0013-0015",
+  "status": "Aprovação de mídias pendente; nenhum arquivo de imagem hospedado.",
+  "shared_sources": [
+    {
+      "source": "https://archives.bulbagarden.net/media/upload/1/16/Goh_Kanto_Bug_Pok%C3%A9mon.png",
+      "episode": "JN006",
+      "species": [
+        "weedle",
+        "kakuna",
+        "beedrill"
+      ],
+      "verified": "Captura aberta e conferida visualmente."
+    },
+    {
+      "source": "https://archives.bulbagarden.net/media/upload/6/6b/Azalea_Gym_Caterpie_Weedle_Metapod_Kakuna_String_Shot.png",
+      "episode": "EP144",
+      "species": [
+        "caterpie",
+        "metapod",
+        "weedle",
+        "kakuna"
+      ],
+      "status": "Fonte documentada; arquivo direto não abriu na verificação, testar antes de aprovar."
+    }
+  ],
+  "batches": [
+    {
+      "pokemon": "weedle",
+      "scenes": [
+        {
+          "category": "anime",
+          "match": "EP004",
+          "source": "https://archives.bulbagarden.net/media/upload/2/2a/Viridian_Forest_Weedle.png",
+          "alt": "Weedle selvagem na Floresta de Viridian."
+        },
+        {
+          "category": "anime",
+          "match": "JN006",
+          "source": "https://archives.bulbagarden.net/media/upload/1/16/Goh_Kanto_Bug_Pok%C3%A9mon.png",
+          "alt": "Weedle e os demais Pokémon insetos capturados por Goh."
+        }
+      ]
+    },
+    {
+      "pokemon": "kakuna",
+      "scenes": [
+        {
+          "category": "anime",
+          "match": "EP004",
+          "source": "https://archives.bulbagarden.net/media/upload/2/20/Viridian_Forest_Kakuna.png",
+          "alt": "Kakuna agrupados nos troncos da Floresta de Viridian."
+        },
+        {
+          "category": "anime",
+          "match": "JN006",
+          "source": "https://archives.bulbagarden.net/media/upload/1/16/Goh_Kanto_Bug_Pok%C3%A9mon.png",
+          "alt": "Kakuna e os demais Pokémon insetos capturados por Goh."
+        },
+        {
+          "category": "anime",
+          "match": "JN137",
+          "source": "https://archives.bulbagarden.net/media/upload/1/15/Kakuna_anime.png",
+          "alt": "Ash segura Kakuna depois de impedir sua queda."
+        }
+      ]
+    },
+    {
+      "pokemon": "beedrill",
+      "scenes": [
+        {
+          "category": "anime",
+          "match": "EP004",
+          "source": "https://archives.bulbagarden.net/media/upload/e/ed/Viridian_Forest_Beedrill.png",
+          "alt": "Enxame de Beedrill na Floresta de Viridian."
+        },
+        {
+          "category": "anime",
+          "match": "JN006",
+          "source": "https://archives.bulbagarden.net/media/upload/1/16/Goh_Kanto_Bug_Pok%C3%A9mon.png",
+          "alt": "Beedrill junto aos Pokémon insetos de Goh."
+        },
+        {
+          "category": "films",
+          "match": "M19",
+          "source": "https://archives.bulbagarden.net/media/upload/9/92/M19_Mega_Beedrill.png",
+          "alt": "Mega Beedrill utiliza Fell Stinger em Volcanion e a Maravilha Mecânica."
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "pokemon": "weedle",
+      "ready": 2,
+      "pending": [
+        {
+          "category": "anime",
+          "match": "EP034",
+          "title": "The Kangaskhan Kid",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP056",
+          "title": "The Ultimate Test",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP088",
+          "title": "In the Pink",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP097",
+          "title": "Tracey Gets Bugged",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP121",
+          "title": "Illusion Confusion!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP132",
+          "title": "For Crying Out Loud",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP144",
+          "title": "Gettin' The Bugs Out",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP207",
+          "title": "Got Miltank?",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP227",
+          "title": "For Ho-Oh the Bells Toll!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP235",
+          "title": "Talkin' 'Bout an Evolution",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP250",
+          "title": "The Ice Cave!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG014",
+          "title": "All in a Day's Wurmple",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG015",
+          "title": "Gonna Rule The School!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG143",
+          "title": "The Saffron Con",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG144",
+          "title": "A Hurdle for Squirtle",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG155",
+          "title": "The Green Guardian",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG168",
+          "title": "Three Jynx and a Baby!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG169",
+          "title": "Talking a Good Game!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG191",
+          "title": "Once More With Reeling!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "DP001",
+          "title": "Following A Maiden's Voyage!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "DP038",
+          "title": "One Big Happiny Family!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY001",
+          "title": "Kalos, Where Dreams and Adventures Begin!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY002",
+          "title": "Lumiose City Pursuit!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY010",
+          "title": "Mega-Mega Meowth Madness!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY015",
+          "title": "An Appetite for Battle!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY040",
+          "title": "Day Three Blockbusters!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY068",
+          "title": "Garchomp's Mega Bond!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY108",
+          "title": "A Watershed Moment!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY121",
+          "title": "Seeing the Forest for the Trees!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "XY137",
+          "title": "Battling With a Clean Slate!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN001",
+          "title": "Enter Pikachu!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN021",
+          "title": "Caring for a Mystery!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN033",
+          "title": "Trade, Borrow, and Steal!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN047",
+          "title": "Crowning the Chow Crusher!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN136",
+          "title": "This Could be the Start of Something Big!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN147",
+          "title": "The Rainbow and the Pokémon Master!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "HZ004",
+          "title": "The Treasure After the Storm!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "HZ005",
+          "title": "Found You, Fuecoco!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "HZ057",
+          "title": "The Terapagos I Don't Know",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "HZ062",
+          "title": "A New Song for Fuecoco",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M01",
+          "title": "Mewtwo Strikes Back",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M04",
+          "title": "Celebi: Voice of the Forest",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M07",
+          "title": "Destiny Deoxys",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M20",
+          "title": "I Choose You!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M22",
+          "title": "Mewtwo Strikes Back—Evolution",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PK02",
+          "title": "Pikachu's Rescue Adventure",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PO01",
+          "title": "Pokémon Origins — File 1: Red",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PO03",
+          "title": "Pokémon Origins — File 3: Giovanni",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PT04",
+          "title": "POKÉTOON — Wait for Me, Magikarp!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "POKÉTOON — My Gogoat Journey",
+          "title": "POKÉTOON — My Gogoat Journey",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Adventures",
+          "title": "Pokémon Adventures",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Pocket Monsters",
+          "title": "Pokémon Pocket Monsters",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Pocket Monsters",
+          "title": "Pokémon Pocket Monsters",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Pocket Monsters",
+          "title": "Pokémon Pocket Monsters",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Pocket Monsters",
+          "title": "Pokémon Pocket Monsters",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Pocket Monsters DP",
+          "title": "Pokémon Pocket Monsters DP",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Magical Pokémon Journey",
+          "title": "Magical Pokémon Journey",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Yeah! I Got Pokémon!",
+          "title": "Pokémon Yeah! I Got Pokémon!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Yeah! I Got Pokémon!",
+          "title": "Pokémon Yeah! I Got Pokémon!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Yeah! I Got Pokémon!",
+          "title": "Pokémon Yeah! I Got Pokémon!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Yeah! I Got Pokémon!",
+          "title": "Pokémon Yeah! I Got Pokémon!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Yeah! I Got Pokémon!",
+          "title": "Pokémon Yeah! I Got Pokémon!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Gold & Silver: The Golden Boys",
+          "title": "Pokémon Gold & Silver: The Golden Boys",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "Pokémon Journeys",
+          "title": "Pokémon Journeys",
+          "status": "captura pendente"
+        }
+      ],
+      "additional_research": {},
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)"
+    },
+    {
+      "pokemon": "kakuna",
+      "ready": 3,
+      "pending": [
+        {
+          "category": "anime",
+          "match": "EP121",
+          "title": "Illusion Confusion!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP144",
+          "title": "Gettin' The Bugs Out",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG014",
+          "title": "All in a Day's Wurmple",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG155",
+          "title": "The Green Guardian",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN001",
+          "title": "Enter Pikachu!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M20",
+          "title": "I Choose You!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PK01",
+          "title": "Pikachu's Vacation",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PO01",
+          "title": "Pokémon Origins – File 1: Red",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PT03",
+          "title": "POKÉTOON — Blossom's Dream",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "MS01",
+          "title": "Mewtwo Returns",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "PS002",
+          "title": "Pokémon Adventures · Bulbasaur, Come Home!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "PS091",
+          "title": "Pokémon Adventures · Murkrow Row",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "PS102",
+          "title": "Pokémon Adventures · Ursaring Major",
+          "status": "captura pendente"
+        }
+      ],
+      "additional_research": {
+        "anime": [
+          "A Chansey Operation",
+          "Showdown at the Po-ké Corral",
+          "A Poached Ego!",
+          "Cutting the Ties that Bind!",
+          "The Grass-Type Is Always Greener!",
+          "All Dressed Up With Somewhere To Go!",
+          "Danger, Sweet as Honey!",
+          "Legend? Go! Friends? Go!",
+          "Take My Thief! Please!",
+          "HZ137"
+        ],
+        "manga": [
+          "Three Cheers for Chikorita",
+          "The Last Battle XIII",
+          "Softening Up Kakuna",
+          "Catch That Pokémon Thief!!",
+          "The Hardest Bug Pokémon Wins?!",
+          "I Won't Let You Lead!!",
+          "How Do You Do, Pikachu?",
+          "Catch the Poliwag!"
+        ]
+      },
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)"
+    },
+    {
+      "pokemon": "beedrill",
+      "ready": 3,
+      "pending": [
+        {
+          "category": "anime",
+          "match": "EP003",
+          "title": "Ash Catches a Pokémon",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "EP207",
+          "title": "Got Miltank?",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG014",
+          "title": "All in a Day's Wurmple",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG015",
+          "title": "Gonna Rule The School!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG155",
+          "title": "The Green Guardian",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG168",
+          "title": "Three Jynx and a Baby!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "AG169",
+          "title": "Talking a Good Game!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "anime",
+          "match": "JN137",
+          "title": "The Road Most Traveled!",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M04",
+          "title": "Celebi: Voice of the Forest",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M05",
+          "title": "Pokémon Heroes: Latios & Latias",
+          "status": "captura pendente"
+        },
+        {
+          "category": "films",
+          "match": "M07",
+          "title": "Destiny Deoxys",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PK01",
+          "title": "Pikachu's Vacation",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PO01",
+          "title": "Pokémon Origins – File 1: Red",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "PT03",
+          "title": "POKÉTOON — Blossom's Dream",
+          "status": "captura pendente"
+        },
+        {
+          "category": "animations",
+          "match": "ORAS-TRAILER",
+          "title": "Pokémon Omega Ruby and Alpha Sapphire Animated Trailer",
+          "status": "captura pendente"
+        },
+        {
+          "category": "manga",
+          "match": "PS037",
+          "title": "Pokémon Adventures · Golly, Golem!",
+          "status": "captura pendente"
+        }
+      ],
+      "additional_research": {
+        "anime": [
+          "The Bug Stops Here",
+          "The Fourth Round Rumble",
+          "Clefairy and the Moon Stone",
+          "The Lotad Lowdown",
+          "That's Just Swellow",
+          "A Scare to Remember!",
+          "A Real Cleffa-Hanger",
+          "Hooked on Onix",
+          "Weekend Warrior",
+          "Harley Rides Again",
+          "Cutting the Ties that Bind!",
+          "Second Time's the Charm!",
+          "Mega Evolution Special II"
+        ],
+        "films": [
+          "M02 — The Power of One",
+          "M01 — opening sequence (revisar versão)"
+        ],
+        "manga": [
+          "PS012",
+          "PS017 (menção, não cena)",
+          "The Last Battle XIII",
+          "Out-Odding Oddish",
+          "PNA5",
+          "Pokémon Journeys — Battle Frontier Challenge: The Flute Cup!"
+        ]
+      },
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)"
+    }
+  ]
+}
