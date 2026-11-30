@@ -232,7 +232,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 1); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52
     },
@@ -362,7 +362,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 1); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52
     },
@@ -505,7 +505,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 2); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -661,7 +661,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 2); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -811,7 +811,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 2); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -949,7 +949,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 3); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1087,7 +1087,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 3); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1237,7 +1237,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 3); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1387,7 +1387,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 3); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1525,7 +1525,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 3); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1663,7 +1663,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 4); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1801,7 +1801,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 4); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -1955,7 +1955,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 4); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -2128,7 +2128,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 4); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -2313,7 +2313,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 4); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52,
       "base_friendship": 70
@@ -2459,9 +2459,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por troca com Black 2 ou White 2, após aprendizado com tutor; não há tutor de Electroweb em Black/White.",
+            "source": "https://rotomlabs.net/dex/black-white/weedle"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 5); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -2607,9 +2619,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por troca com Black 2 ou White 2, após aprendizado com tutor; não há tutor de Electroweb em Black/White.",
+            "source": "https://rotomlabs.net/dex/black-white/weedle"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 5); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -2782,7 +2806,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 5); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -2949,7 +2973,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 5); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3106,9 +3130,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por transferência de Black 2/White 2 via Poké Transporter e Pokémon Bank, ou troca com Omega Ruby/Alpha Sapphire após aprendizado com tutor.",
+            "source": "https://rotomlabs.net/dex/x-y/weedle"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 6); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3259,9 +3295,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por transferência de Black 2/White 2 via Poké Transporter e Pokémon Bank, ou troca com Omega Ruby/Alpha Sapphire após aprendizado com tutor.",
+            "source": "https://rotomlabs.net/dex/x-y/weedle"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 6); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3433,7 +3481,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 6); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3605,7 +3653,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 6); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3756,9 +3804,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por transferência de gerações V/VI via Pokémon Bank, ou troca com Ultra Sun/Ultra Moon após aprendizado com tutor.",
+            "source": "https://pokemon-sunmoon.gamea.co/c/ihz804p0"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -3909,9 +3969,21 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Electroweb",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "method": "other",
+            "note": "Obtido por transferência de gerações V/VI via Pokémon Bank, ou troca com Ultra Sun/Ultra Moon após aprendizado com tutor.",
+            "source": "https://pokemon-sunmoon.gamea.co/c/ihz804p0"
+          }
+        ]
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Electroweb disponível por troca/transferência conforme método Outros.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -4083,7 +4155,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -4255,7 +4327,7 @@
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -4404,7 +4476,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -4553,7 +4625,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 7); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 70
@@ -4706,7 +4778,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 8); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Pokémon HOME não mantém Electroweb de jogos antigos quando incompatível com a edição de destino.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 50
@@ -4859,7 +4931,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 8); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição. Pokémon HOME não mantém Electroweb de jogos antigos quando incompatível com a edição de destino.",
       "last_review": "24/11/2026",
       "base_exp": 39,
       "base_friendship": 50
@@ -4996,7 +5068,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 1); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52
     },
@@ -5132,7 +5204,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 1); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52
     },
@@ -5268,7 +5340,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
+      "learnset_notes": "Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database (geração 1); Weedle não aprende golpes de ovo, TM/HM ou TR nesta edição.",
       "last_review": "24/11/2026",
       "base_exp": 52
     },
@@ -5475,7 +5547,7 @@
           }
         ]
       },
-      "learnset_notes": "Combate em tempo real: os golpes utilizam recarga e podem possuir nível Plus.",
+      "learnset_notes": "Combate em tempo real: Poison Sting e String Shot iniciais (Plus no nível 10), TM101 Electroweb, TM109 Facade e Electroweb garantido em exemplares Alfa. Potência, recarga e Plus conferidos com Serebii. Sem PP/precisão das batalhas por turnos.",
       "last_review": "24/11/2026",
       "base_exp": 39
     }
@@ -5656,14 +5728,33 @@
   ],
   "audit": {
     "status": "partial",
-    "review_date": "24/11/2026",
-    "notes": "Ficha inicial com dados históricos por edição, biologia, golpes, localizações, jogos derivados e aparições. Traduções editoriais identificadas quando o título localizado não foi confirmado. Sem URLs de cenas ou ícones não verificados.",
+    "review_date": "30/11/2026",
+    "notes": "Ficha inicial com dados históricos por edição, biologia, golpes, localizações, jogos derivados e aparições. Traduções editoriais identificadas quando o título localizado não foi confirmado. Sem URLs de cenas ou ícones não verificados. Auditoria dos golpes em 30/11/2026: 35/35 registros de edição (incluindo versões japonesas) confrontados com os grupos da PokeAPI, tabelas Pokémon Database e tutores WikiDex; 105 registros de aprendizado direto coincidentes; 6 registros Electroweb de troca/transferência acrescentados. Potência, precisão, PP e categorias conferidos nas tabelas consultadas; Z-A confirmado pelo Serebii (níveis Plus, recarga, TMs e golpe Alfa). Nenhuma distribuição especial registrada no Eventdex consultado. Pokémon HOME não autoriza manter Electroweb incompatível com BDSP. Esta revisão é restrita aos golpes; demais pendências permanecem.",
     "pending_verification": [
       "Taxas e níveis individuais de encontros e particularidades das edições japonesas.",
       "Conferência de cada título brasileiro com a dublagem oficial e de cada título japonês com o catálogo original.",
       "Identificação de aparições adicionais de Weedle de Goh e de participações breves em jogos e mídias.",
       "Imagens de cenas, ícones específicos dos spin-offs e eventual pegada; não foram vinculadas imagens fictícias.",
-      "Teste visual no Blogger e revisão cruzada integral das propriedades históricas dos golpes."
+      "Teste visual no Blogger após integração autorizada."
+    ],
+    "sources": [
+      "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/13/index.json",
+      "https://pokemondb.net/pokedex/weedle/moves/1",
+      "https://pokemondb.net/pokedex/weedle/moves/2",
+      "https://pokemondb.net/pokedex/weedle/moves/3",
+      "https://pokemondb.net/pokedex/weedle/moves/4",
+      "https://pokemondb.net/pokedex/weedle/moves/5",
+      "https://pokemondb.net/pokedex/weedle/moves/6",
+      "https://pokemondb.net/pokedex/weedle/moves/7",
+      "https://pokemondb.net/pokedex/weedle/moves/8",
+      "https://www.wikidex.net/wiki/Weedle",
+      "https://www.serebii.net/pokedex-sv/weedle/",
+      "https://www.serebii.net/events/dex/013.shtml",
+      "https://rotomlabs.net/dex/black-white/weedle",
+      "https://rotomlabs.net/dex/x-y/weedle",
+      "https://pokemon-sunmoon.gamea.co/c/ihz804p0",
+      "https://www.dittobase.com/sun-moon/moves/electroweb",
+      "https://support.pokemon.com/hc/en-us/articles/6372731346452-Why-did-my-Pok%C3%A9mon-s-moves-change"
     ]
   },
   "media_appearances": {
