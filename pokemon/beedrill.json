@@ -19878,6 +19878,19 @@
         "source": "https://www.serebii.net/anime/dex/015.shtml"
       },
       {
+        "episode_code": "JN030",
+        "jp_number": 30,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Betrayed, Bothered, and Beleaguered!",
+        "title_pt": "Abandonado e resgatado!",
+        "title_ja": "いやいやピカチュウ、やれやれバリヤード",
+        "title_pt_note": "Título brasileiro registrado na seção de títulos localizados da Bulbapedia; confirmação direta da distribuidora pendente.",
+        "appearance": "Participação confirmada",
+        "description": "O Beedrill de Goh participa de um treino e utiliza Aerial Ace contra Riolu.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN030"
+      },
+      {
         "episode_code": "JN035",
         "jp_number": 35,
         "season_reference": 23,
@@ -20210,7 +20223,7 @@
         "title_pt_note": "Tradução editorial; título brasileiro oficial não confirmado.",
         "series": "Pokémon Journeys",
         "category": "Mangá",
-        "description": "Goh revela que capturou Beedrill, entre outros Pokémon insetos, durante a visita à região de Hoenn.",
+        "description": "No capítulo dedicado à Copa da Flauta, é revelado que Goh já havia capturado Beedrill, entre outros Pokémon insetos.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JNM03"
       }
     ]
@@ -20238,7 +20251,9 @@
       "https://bulbapedia.bulbagarden.net/wiki/PS038",
       "https://bulbapedia.bulbagarden.net/wiki/PS616",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_XD/Shadow_Pok%C3%A9mon_list",
-      "https://bulbapedia.bulbagarden.net/wiki/Beedrillite"
+      "https://bulbapedia.bulbagarden.net/wiki/Beedrillite",
+      "https://bulbapedia.bulbagarden.net/wiki/JN030",
+      "https://archives.bulbagarden.net/wiki/File:Goh_Beedrill_Aerial_Ace.png"
     ],
     "pending_verification": [
       "Revisar golpes das gerações II–VIII e dados exclusivos de Red/Green/Blue japoneses; conferir sprites por versão, locais de encontro e entradas exclusivas. Geração I internacional revisada parcialmente (golpes herdados e propriedades históricas pontuais).",
