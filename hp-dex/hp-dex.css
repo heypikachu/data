@@ -160,3 +160,11 @@
 @keyframes hp-dex-hero-idle {
   50% { translate: 0 -5px; }
 }
+
+/* Respostas rápidas: agrupa os locais, sem alterar os outros cartões. */
+#hp-dex-app #directAnswers .hp-quick-obtain {display:block;min-width:0;overflow-wrap:anywhere;}
+#hp-dex-app #directAnswers .hp-quick-obtain-group {display:block;}
+#hp-dex-app #directAnswers .hp-quick-obtain-group + .hp-quick-obtain-group {margin-top:9px;padding-top:9px;border-top:1px solid var(--line,rgba(150,160,180,.25));}
+#hp-dex-app #directAnswers .hp-quick-obtain-places {display:block;font-weight:700;line-height:1.45;}
+#hp-dex-app #directAnswers .hp-quick-obtain-note {display:block;margin-top:3px;font-weight:400;line-height:1.45;}
+#hp-dex-app #directAnswers .hp-quick-obtain-prose {line-height:1.5;}
