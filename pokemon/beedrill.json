@@ -8174,7 +8174,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "white": {
@@ -8726,7 +8725,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "black2": {
@@ -9376,7 +9374,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "white2": {
@@ -10019,7 +10016,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "x": {
@@ -10626,7 +10622,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "y": {
@@ -11233,7 +11228,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "omega-ruby": {
@@ -11944,7 +11938,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "alpha-sapphire": {
@@ -12655,7 +12648,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "sun": {
@@ -13273,7 +13265,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "moon": {
@@ -13891,7 +13882,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "ultra-sun": {
@@ -14616,7 +14606,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "ultra-moon": {
@@ -15341,7 +15330,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "lets-go-pikachu": {
@@ -15759,7 +15747,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "lets-go-eevee": {
@@ -16184,7 +16171,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "178",
       "base_friendship": "70"
     },
     "brilliant-diamond": {
@@ -18392,10 +18378,10 @@
       "pokedex_entry": "Voa rapidamente e investe repetidas vezes com seus ferrões venenosos nos membros anteriores e no abdômen.",
       "ev_yield": [
         0,
-        2,
         0,
         0,
-        1,
+        0,
+        0,
         0
       ],
       "pokedex_number": "Lumiose #020",
@@ -18615,7 +18601,7 @@
             "power": 55,
             "accuracy": 95,
             "pp": 15,
-            "machine": "HM01"
+            "machine": "TM101"
           },
           {
             "name": "Facade",
@@ -18625,7 +18611,7 @@
             "power": 70,
             "accuracy": 100,
             "pp": 20,
-            "machine": "HM09"
+            "machine": "TM109"
           },
           {
             "name": "Silver Wind",
@@ -18635,7 +18621,7 @@
             "power": 60,
             "accuracy": 100,
             "pp": 5,
-            "machine": "HM17"
+            "machine": "TM117"
           },
           {
             "name": "False Swipe",
@@ -18645,7 +18631,7 @@
             "power": 40,
             "accuracy": 100,
             "pp": 40,
-            "machine": "HM22"
+            "machine": "TM122"
           },
           {
             "name": "Double Hit",
@@ -18655,7 +18641,7 @@
             "power": 35,
             "accuracy": 90,
             "pp": 10,
-            "machine": "HM32"
+            "machine": "TM132"
           },
           {
             "name": "Dual Wingbeat",
@@ -18665,7 +18651,7 @@
             "power": 40,
             "accuracy": 90,
             "pp": 10,
-            "machine": "HM34"
+            "machine": "TM134"
           },
           {
             "name": "Rock Smash",
@@ -18873,7 +18859,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes.",
       "last_review": "30/11/2026"
     }
   },
@@ -18955,16 +18941,106 @@
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP004"
       },
       {
+        "jp_number": 207,
+        "episode_code": "EP207",
+        "season_reference": 4,
+        "season": "Campeões da Liga Johto",
+        "title_en": "Got Miltank?",
+        "title_ja": "せいぼミルタンク！さばくのひみつ！",
+        "appearance": "Participação confirmada",
+        "description": "Três Beedrill vivem no oásis.",
+        "title_pt": "Tem Miltank?",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP207"
+      },
+      {
+        "jp_number": 14,
+        "episode_code": "AG014",
+        "season_reference": 6,
+        "season": "Avançado",
+        "title_en": "All in a Day's Wurmple",
+        "title_ja": "ダブルバトルとダブルでケムッソ！？",
+        "appearance": "Participação confirmada",
+        "description": "Um grupo de Beedrill aparece.",
+        "title_pt": "Um dia de Wurmple",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG014"
+      },
+      {
+        "jp_number": 15,
+        "episode_code": "AG015",
+        "season_reference": 6,
+        "season": "Avançado",
+        "title_en": "Gonna Rule The School!",
+        "title_ja": "勉強します！ポケモントレーナーズスクール！！",
+        "appearance": "Participação confirmada",
+        "description": "A escola disponibiliza Beedrill para suas aulas.",
+        "title_pt": "A escola de treinadores",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG015"
+      },
+      {
+        "jp_number": 155,
+        "episode_code": "AG155",
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "The Green Guardian",
+        "title_ja": "ポケモンレンジャー登場！セレビィ救出作戦！",
+        "appearance": "Participação confirmada",
+        "description": "Beedrill aparece no episódio.",
+        "title_pt": "O guardião verde",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG155"
+      },
+      {
+        "jp_number": 168,
+        "episode_code": "AG168",
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "Three Jynx and a Baby!",
+        "title_ja": "ムチュールとルージュラ三姉妹！！",
+        "appearance": "Participação confirmada",
+        "description": "Vários Beedrill aparecem.",
+        "title_pt": "Três Jynx e um bebê",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG168"
+      },
+      {
+        "jp_number": 169,
+        "episode_code": "AG169",
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "Talking a Good Game!",
+        "title_ja": "タワータイクーン、リラ登場！！",
+        "appearance": "Participação confirmada",
+        "description": "Dois Beedrill protegem sua prole.",
+        "title_pt": "Uma boa conversa de batalha",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG169"
+      },
+      {
         "episode_code": "JN006",
         "jp_number": 6,
         "season_reference": 23,
         "season": "Jornadas Pokémon",
         "title_en": "Working My Way Back to Mew!",
         "title_pt": "Não desistirei de Mew!",
-        "title_ja": "",
+        "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
         "appearance": "Participação confirmada",
         "description": "Goh captura um Beedrill após encontrar o enxame.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/JN006"
+      },
+      {
+        "episode_code": "JN137",
+        "jp_number": 137,
+        "season_reference": 25,
+        "season": "Jornadas Supremas Pokémon",
+        "title_pt": "Por lugares já conhecidos!",
+        "title_en": "The Road Most Traveled!",
+        "title_ja": "はじまりのかぜ！むげんのみち！！",
+        "appearance": "Participação confirmada",
+        "description": "Após evoluir de Kakuna, Beedrill voa para longe de Ash.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN137"
       }
     ],
     "films": [
@@ -19079,7 +19155,8 @@
     "pending_verification": [
       "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
       "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
-      "Conferir pegadas, ícones, capturas e integração visual no renderer. Não foram adicionadas URLs de cenas sem validação."
+      "Conferir pegadas, ícones, capturas e integração visual no renderer. Não foram adicionadas URLs de cenas sem validação.",
+      "Verificar numeração e títulos de todos os episódios previamente cadastrados; entradas provisórias não são uma filmografia exaustiva."
     ]
   }
 }
