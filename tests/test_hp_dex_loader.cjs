@@ -127,6 +127,9 @@ test('hero retro: escala inteira e limitada somente para pixel art de gerações
   }
   assert.equal(ctx.enquadrarSpriteRetro(pixels,80,80),
     `scale(${1.125 / (35 / 80)}) translate(-1.25%, 1.875%)`);
+  assert.equal(ctx.enquadrarSpriteRetro(pixels,80,80,0.93),
+    `scale(${0.93 / (35 / 80)}) translate(-1.25%, 1.875%)`);
+  assert.equal(ctx.enquadrarSpriteRetro(new Uint8ClampedArray(16).fill(255),2,2,0.93),'scale(1) translate(0%, 0%)');
   assert.equal(ctx.enquadrarSpriteRetro(new Uint8ClampedArray(16),2,2),'');
   assert.equal(ctx.enquadrarSpriteRetro(new Uint8ClampedArray(16).fill(255),2,2),'scale(1.125) translate(0%, 0%)');
   const classes = new Set(), styles = new Map();
