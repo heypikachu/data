@@ -24497,16 +24497,91 @@
   },
   "media_appearances": {
     "title": "Aparições em outras mídias",
-    "lead": "Inventário e capturas ainda não auditados.",
-    "anime": [],
-    "films": [],
-    "animations": [],
-    "manga": []
+    "lead": "Aparições iniciais confirmadas por fontes específicas; inventário integral e capturas ainda em revisão.",
+    "anime": [
+      {
+        "episode_code": "EP031",
+        "jp_number": 31,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Dig Those Diglett!",
+        "title_pt": "Em busca dos Digletts!",
+        "title_ja": "ディグダがいっぱい！",
+        "appearance": "Participação confirmada",
+        "description": "Ekans de Jessie evolui para Arbok, que estreia na série.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP031"
+      }
+    ],
+    "films": [
+      {
+        "code": "M02",
+        "title_en": "The Power of One",
+        "title_pt": "Pokémon 2: O Poder de Um",
+        "title": "Pokémon 2: O Poder de Um",
+        "title_ja": "劇場版ポケットモンスター 幻のポケモン ルギア爆誕",
+        "description": "Diversos Arbok percebem a perturbação ambiental causada por Lawrence III.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)",
+        "year": 1999,
+        "category": "Filme"
+      }
+    ],
+    "animations": [
+      {
+        "code": "PK01",
+        "title_en": "Pikachu's Vacation",
+        "title_pt": "As Férias de Pikachu",
+        "title": "As Férias de Pikachu",
+        "title_ja": "ピカチュウのなつやすみ",
+        "description": "Arbok aparece no parque de diversões dos Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)",
+        "year": 1998,
+        "category": "Curta-metragem"
+      },
+      {
+        "code": "PO01",
+        "title_en": "File 1: Red",
+        "title_pt": "Arquivo 1: Red",
+        "title": "Arquivo 1: Red",
+        "title_ja": "レポート1 レッド",
+        "description": "Arbok aparece na apresentação inicial de Professor Oak.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "title_pt_note": "Tradução editorial; conferir localização oficial."
+      },
+      {
+        "code": "PO04",
+        "title_en": "File 4: Charizard",
+        "title_pt": "Arquivo 4: Charizard",
+        "title": "Arquivo 4: Charizard",
+        "title_ja": "レポート4 リザードン",
+        "description": "Red captura Arbok.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "title_pt_note": "Tradução editorial; conferir localização oficial."
+      }
+    ],
+    "manga": [
+      {
+        "code": "PS014",
+        "title_en": "That Awful Arbok!",
+        "title_pt": "VS Arbok",
+        "title": "VS Arbok",
+        "title_ja": "VS アーボック",
+        "description": "Koga usa Arbok contra Red e Blue na Pokémon Tower.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS014",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 14,
+        "title_pt_note": "Tradução editorial; localização brasileira em revisão."
+      }
+    ]
   },
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Rascunho com 37 edições e 2033 registros de golpes; ZA consultado em fonte específica. Não liberar editorialmente.",
+    "notes": "Rascunho com 37 edições e 2033 registros de golpes; ZA consultado em fonte específica. Não liberar editorialmente. Pesquisa inicial das quatro categorias de mídia e das variações visuais realizada; sem certificação do inventário integral.",
     "sources": [
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/24/index.json",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon-species/24/index.json",
@@ -24515,12 +24590,20 @@
       "https://pokemondb.net/pokedex/arbok/moves/1",
       "https://pokemondb.net/pokedex/arbok/moves/9",
       "https://www.serebii.net/pokedex-sv/arbok/",
-      "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)"
+      "https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arbok_variants",
+      "https://bulbapedia.bulbagarden.net/wiki/EP031"
     ],
     "pending_verification": [
       "Revisão independente integral de todos os learnsets, parâmetros históricos, números de máquinas, distribuições, pré-evoluções e transferências.",
       "Conferir disponibilidade, encontros por edição, sprites, entradas japonesas e formas visuais de Arbok; completar mídias e hospedar pegadas próprias.",
       "Teste visual no Blogger e autorização editorial."
-    ]
+    ],
+    "form_review": {
+      "status": "reviewed",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Arbok_variants",
+      "forms": [],
+      "notes": "Padrões ventrais variam entre gerações e mídias; não correspondem a formas selecionáveis independentes nos jogos principais, nem possuem learnsets distintos. Preservar os sprites de cada edição."
+    }
   }
 }
