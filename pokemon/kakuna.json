@@ -1,0 +1,5824 @@
+{
+  "schema": 1,
+  "species": "kakuna",
+  "name": "Kakuna",
+  "number": "0014",
+  "evolution_line": [
+    {
+      "name": "Weedle",
+      "number": 13,
+      "method": null,
+      "level": null
+    },
+    {
+      "name": "Kakuna",
+      "number": 14,
+      "method": "Lv.7",
+      "level": 7
+    },
+    {
+      "name": "Beedrill",
+      "number": 15,
+      "method": "Lv.10",
+      "level": 10
+    }
+  ],
+  "japanese": {
+    "kanji": "コクーン",
+    "romaji": "Kokūn",
+    "spelling": "Cocoon"
+  },
+  "types": [
+    "Inseto",
+    "Venenoso"
+  ],
+  "species_name": "Pokémon Casulo",
+  "height": "0,6 m",
+  "weight": "10,0 kg",
+  "capture_rate": 120,
+  "egg_cycles": 15,
+  "egg_groups": [
+    "Inseto"
+  ],
+  "gender_ratio": {
+    "male": 50,
+    "female": 50
+  },
+  "growth_rate": "Médio-rápido",
+  "pokedex_color": "Amarelo",
+  "debut_generation": "I",
+  "experience_at_level_100": 1000000,
+  "pokedex_habitat": {
+    "name": "Floresta",
+    "description": "Habitat histórico registrado na Pokédex de FireRed e LeafGreen."
+  },
+  "concept_origin": {
+    "title": "Conceito e origem",
+    "designer": {
+      "label": "Ilustração clássica",
+      "name": "Ken Sugimori",
+      "description": "Arte clássica da primeira geração; autoria individual do design não confirmada."
+    },
+    "form_designers": [],
+    "curiosity": "A fase de Kakuna corresponde à metamorfose entre a larva e o adulto.",
+    "origin": [
+      "O desenho remete à fase de pupa de abelhas ou vespas. O nome inglês é uma adaptação de cocoon, casulo."
+    ]
+  },
+  "morphology": {
+    "body_shape": {
+      "label": "Formato corporal",
+      "slug": "body-shape",
+      "name": "Corpo serpentino",
+      "official_category": "Corpo serpentino",
+      "description": "Corpo em forma de pupa, revestido de uma carapaça amarela com olhos escuros.",
+      "icon": {
+        "name": "Body02.webp",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/body/Body02.webp",
+        "alt": "Ícone de formato corporal de Kakuna"
+      }
+    },
+    "footprint": {
+      "label": "Pegada da Pokédex",
+      "slug": "footprint",
+      "name": "Sem pegada própria",
+      "status": "absent",
+      "description": "O sprite de pegada de Kakuna em Pokémon Emerald é inteiramente vazio, coerente com seu corpo em forma de pupa.",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png"
+    }
+  },
+  "records": {
+    "rb": {
+      "game_name": "Pokémon Red / Blue",
+      "gen": "I",
+      "console": "Game Boy",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "A reprodução não existe nesta edição.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Kanto Route 24: Red: Nível 8; taxa do encontro: 20% | Kanto Route 25: Red: Nível 9; taxa do encontro: 20% | Kanto Route 25: Blue: Nível 7; taxa do encontro: 4% | Viridian Forest: Red: Nível 5; taxa do encontro: 20% | Viridian Forest: Red: Nível 4; taxa do encontro: 10% | Viridian Forest: Red: Nível 6; taxa do encontro: 10% | Viridian Forest: Blue: Nível 4; taxa do encontro: 5% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 8; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 9; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Blue: Nível 7; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 5; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 4; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 6; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Blue: Nível 4; taxa do encontro: 5%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "yellow": {
+      "game_name": "Pokémon Yellow",
+      "gen": "I",
+      "console": "Game Boy",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "A reprodução não existe nesta edição.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "gold": {
+      "game_name": "Pokémon Gold",
+      "gen": "II",
+      "console": "Game Boy Color",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Johto #028",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "silver": {
+      "game_name": "Pokémon Silver",
+      "gen": "II",
+      "console": "Game Boy Color",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Johto #028",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Johto Route 30: Nível 4; taxa do encontro: 10%; condições: Time Day | Johto Route 30: Nível 4; taxa do encontro: 10%; condições: Time Morning | Johto Route 30: Nível 5; taxa do encontro: 4%; condições: Time Day | Johto Route 30: Nível 5; taxa do encontro: 1%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 10%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 10%; condições: Time Morning | Johto Route 31: Nível 6; taxa do encontro: 4%; condições: Time Day | Johto Route 31: Nível 6; taxa do encontro: 1%; condições: Time Day | Ilex Forest: Nível 6; taxa do encontro: 30%; condições: Time Morning | Ilex Forest: Nível 5; taxa do encontro: 20%; condições: Time Day | Ilex Forest: Nível 6; taxa do encontro: 10%; condições: Time Day | Ilex Forest: Nível 10; taxa do encontro: 15% | Ilex Forest: Nível 10; taxa do encontro: 15% | Johto Route 34: Nível 10; taxa do encontro: 15% | Johto Route 34: Nível 10; taxa do encontro: 15% | Johto Route 35: Nível 10; taxa do encontro: 15% | Johto Route 35: Nível 10; taxa do encontro: 15% | National Park: Nível 10; taxa do encontro: 30%; condições: Time Day | National Park: Nível 10; taxa do encontro: 30%; condições: Time Morning | Johto Route 36: Nível 10; taxa do encontro: 15% | Johto Route 36: Nível 10; taxa do encontro: 15% | Johto Route 37: Nível 10; taxa do encontro: 15% | Johto Route 37: Nível 10; taxa do encontro: 15% | Johto Route 38: Nível 10; taxa do encontro: 15% | Johto Route 38: Nível 10; taxa do encontro: 15% | Johto Route 39: Nível 10; taxa do encontro: 15% | Johto Route 39: Nível 10; taxa do encontro: 15% | Lake Of Rage: Nível 10; taxa do encontro: 15% | Lake Of Rage: Nível 10; taxa do encontro: 15% | Kanto Route 26: Nível 10; taxa do encontro: 15% | Kanto Route 26: Nível 10; taxa do encontro: 15% | Kanto Route 27: Nível 10; taxa do encontro: 15% | Kanto Route 27: Nível 10; taxa do encontro: 15% | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 20%; condições: Time Day | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 20%; condições: Time Morning | Azalea Town: Nível 10; taxa do encontro: 15% | Azalea Town: Nível 10; taxa do encontro: 15% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "crystal": {
+      "game_name": "Pokémon Crystal",
+      "gen": "II",
+      "console": "Game Boy Color",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Johto #028",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Ilex Forest: Nível 7; taxa do encontro: 10%; condições: Time Day | Ilex Forest: Nível 7; taxa do encontro: 10%; condições: Time Morning | Ilex Forest: Nível 10; taxa do encontro: 5% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 10%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 10%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 5%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "ruby": {
+      "game_name": "Pokémon Ruby",
+      "gen": "III",
+      "console": "Game Boy Advance",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "sapphire": {
+      "game_name": "Pokémon Sapphire",
+      "gen": "III",
+      "console": "Game Boy Advance",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "firered": {
+      "game_name": "Pokémon FireRed",
+      "gen": "III",
+      "console": "Game Boy Advance",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Kanto Route 24: Nível 8; taxa do encontro: 4% | Kanto Route 25: Nível 9; taxa do encontro: 4% | Viridian Forest: Nível 5; taxa do encontro: 5% | Viridian Forest: Nível 4; taxa do encontro: 4% | Viridian Forest: Nível 6; taxa do encontro: 1% | Pattern Bush: Nível 9; taxa do encontro: 20% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 9; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Pattern Bush",
+          "method": "Encontro terrestre",
+          "details": "Nível 9; taxa do encontro: 20%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "leafgreen": {
+      "game_name": "Pokémon LeafGreen",
+      "gen": "III",
+      "console": "Game Boy Advance",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Kanto Route 24: Nível 8; taxa do encontro: 1% | Kanto Route 25: Nível 9; taxa do encontro: 1% | Viridian Forest: Nível 5; taxa do encontro: 5% | Pattern Bush: Nível 9; taxa do encontro: 20% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 9; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Pattern Bush",
+          "method": "Encontro terrestre",
+          "details": "Nível 9; taxa do encontro: 20%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "emerald": {
+      "game_name": "Pokémon Emerald",
+      "gen": "III",
+      "console": "Game Boy Advance",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "diamond": {
+      "game_name": "Pokémon Diamond",
+      "gen": "IV",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Eterna Forest: Nível 12; taxa do encontro: 4%; condições: Slot2 Leafgreen Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Eterna Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 4%; condições: Slot2 Leafgreen"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "pearl": {
+      "game_name": "Pokémon Pearl",
+      "gen": "IV",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Eterna Forest: Nível 12; taxa do encontro: 4%; condições: Slot2 Leafgreen Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Eterna Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 4%; condições: Slot2 Leafgreen"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "platinum": {
+      "game_name": "Pokémon Platinum",
+      "gen": "IV",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Eterna Forest: Nível 13; taxa do encontro: 4%; condições: Slot2 Leafgreen Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Eterna Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 13; taxa do encontro: 4%; condições: Slot2 Leafgreen"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "heartgold": {
+      "game_name": "Pokémon HeartGold",
+      "gen": "IV",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Johto #028",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "National Park: Nível 9–18; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress Before National Dex | National Park: Nível 26–36; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 9–18; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress Before National Dex"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 26–36; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "String Shot",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40
+          },
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "soulsilver": {
+      "game_name": "Pokémon SoulSilver",
+      "gen": "IV",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Johto #028",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Johto Route 30: Nível 4; taxa do encontro: 5%; condições: Time Morning | Johto Route 30: Nível 4; taxa do encontro: 5%; condições: Time Day | Johto Route 30: Nível 4; taxa do encontro: 4%; condições: Time Day | Johto Route 30: Nível 4; taxa do encontro: 1%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 5%; condições: Time Morning | Johto Route 31: Nível 5; taxa do encontro: 5%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 4%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 1%; condições: Time Day | Ilex Forest: Nível 6; taxa do encontro: 20%; condições: Time Morning | Ilex Forest: Nível 6; taxa do encontro: 10%; condições: Time Morning; Radio Off | Ilex Forest: Nível 6; taxa do encontro: 10%; condições: Time Day; Radio Off | Ilex Forest: Nível 5; taxa do encontro: 5%; condições: Time Day | Ilex Forest: Nível 3–5; taxa do encontro: 5%; condições: Headbutt Tree Common | National Park: Nível 10; taxa do encontro: 20%; condições: Time Morning; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 20%; condições: Time Day; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 10%; condições: Time Day; Radio Off; Bug Catching Contest No | National Park: Nível 9–18; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress Before National Dex | National Park: Nível 26–36; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday | Johto Route 47: Nível 25–28; taxa do encontro: 50%; condições: Headbutt Tree Secret | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 10%; condições: Time Night; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 7; taxa do encontro: 1%; condições: Time Night | Kanto Route 2 North Towards Pewter City: Nível 3; taxa do encontro: 10%; condições: Time Night; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 7; taxa do encontro: 1%; condições: Time Night | Viridian Forest: Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off | Viridian Forest: Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off | Viridian Forest: Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off | Viridian Forest: Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Ilex Forest",
+          "method": "Headbutt",
+          "details": "Nível 3–5; taxa do encontro: 5%; condições: Headbutt Tree Common"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 20%; condições: Time Morning; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 20%; condições: Time Day; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 10%; condições: Time Day; Radio Off; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 9–18; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress Before National Dex"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 26–36; taxa do encontro: 10%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Johto Route 47",
+          "method": "Headbutt",
+          "details": "Nível 25–28; taxa do encontro: 50%; condições: Headbutt Tree Secret"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Night; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 1%; condições: Time Night"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Night; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 1%; condições: Time Night"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "String Shot",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40
+          },
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "black": {
+      "game_name": "Pokémon Black",
+      "gen": "V",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Unova Route 12: Nível 48; taxa do encontro: 10% | Unova Route 12: Nível 59; taxa do encontro: 10% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Unova Route 12",
+          "method": "Encontro terrestre",
+          "details": "Nível 48; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Unova Route 12",
+          "method": "Dark Grass",
+          "details": "Nível 59; taxa do encontro: 10%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "white": {
+      "game_name": "Pokémon White",
+      "gen": "V",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "black2": {
+      "game_name": "Pokémon Black 2",
+      "gen": "V",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "white2": {
+      "game_name": "Pokémon White 2",
+      "gen": "V",
+      "console": "Nintendo DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "x": {
+      "game_name": "Pokémon X",
+      "gen": "VI",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kalos Central #027",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Santalune Forest: Nível 4; taxa do encontro: 4% | Friend Safari Poison: Nível 30; taxa do encontro: 33%; condições: Friend Safari Slot 1 Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Santalune Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Friend Safari Poison",
+          "method": "Encontro terrestre",
+          "details": "Nível 30; taxa do encontro: 33%; condições: Friend Safari Slot 1"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "y": {
+      "game_name": "Pokémon Y",
+      "gen": "VI",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kalos Central #027",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Friend Safari Poison: Nível 30; taxa do encontro: 33%; condições: Friend Safari Slot 1 Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Friend Safari Poison",
+          "method": "Encontro terrestre",
+          "details": "Nível 30; taxa do encontro: 33%; condições: Friend Safari Slot 1"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "omega-ruby": {
+      "game_name": "Pokémon Omega Ruby",
+      "gen": "VI",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "alpha-sapphire": {
+      "game_name": "Pokémon Alpha Sapphire",
+      "gen": "VI",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Permanece preso a uma árvore enquanto a metamorfose ocorre; o calor da carapaça revela essa atividade.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "sun": {
+      "game_name": "Pokémon Sun",
+      "gen": "VII",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "moon": {
+      "game_name": "Pokémon Moon",
+      "gen": "VII",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "ultra-sun": {
+      "game_name": "Pokémon Ultra Sun",
+      "gen": "VII",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "ultra-moon": {
+      "game_name": "Pokémon Ultra Moon",
+      "gen": "VII",
+      "console": "Nintendo 3DS",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [
+          {
+            "name": "Iron Defense",
+            "method": "tutor",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
+          },
+          {
+            "name": "Electroweb",
+            "method": "tutor",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15
+          }
+        ],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "lets-go-pikachu": {
+      "game_name": "Pokémon Let's Go, Pikachu!",
+      "gen": "VII",
+      "console": "Nintendo Switch",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Viridian Forest: Nível 3–6; taxa do encontro: 100% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Overworld",
+          "details": "Nível 3–6; taxa do encontro: 100%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "lets-go-eevee": {
+      "game_name": "Pokémon Let's Go, Eevee!",
+      "gen": "VII",
+      "console": "Nintendo Switch",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Move-se pouco durante a fase de casulo, mas pode empregar o ferrão venenoso para se defender.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Viridian Forest: Nível 3–6; taxa do encontro: 100% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Overworld",
+          "details": "Nível 3–6; taxa do encontro: 100%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_friendship": "70"
+    },
+    "brilliant-diamond": {
+      "game_name": "Pokémon Brilliant Diamond",
+      "gen": "VIII",
+      "console": "Nintendo Switch",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "72",
+      "base_friendship": "50"
+    },
+    "shining-pearl": {
+      "game_name": "Pokémon Shining Pearl",
+      "gen": "VIII",
+      "console": "Nintendo Switch",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Shed Skin (Principal).",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esconde-se entre folhas e galhos para escapar de predadores enquanto aguarda a evolução.",
+      "ev_yield": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Nacional #0014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [
+          {
+            "name": "Harden",
+            "method": "evolution",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30
+          }
+        ],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "72",
+      "base_friendship": "50"
+    },
+    "red-jp": {
+      "game_name": "Pokémon Red (JP)",
+      "gen": "I",
+      "console": "Game Boy",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "A reprodução não existe nesta edição.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Kanto Route 24: Nível 8; taxa do encontro: 20% | Kanto Route 25: Nível 9; taxa do encontro: 20% | Viridian Forest: Nível 5; taxa do encontro: 20% | Viridian Forest: Nível 4; taxa do encontro: 10% | Viridian Forest: Nível 6; taxa do encontro: 10% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 9; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "green-jp": {
+      "game_name": "Pokémon Green (JP)",
+      "gen": "I",
+      "console": "Game Boy",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "A reprodução não existe nesta edição.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "blue-jp": {
+      "game_name": "Pokémon Blue (JP)",
+      "gen": "I",
+      "console": "Game Boy",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "A reprodução não existe nesta edição.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Kanto #014",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Kanto Route 25: Nível 7; taxa do encontro: 4% | Viridian Forest: Nível 4; taxa do encontro: 5% Evolução de Weedle no nível 7.",
+      "encounters": [
+        {
+          "pokemon": "Kakuna",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Kakuna",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%"
+        }
+      ],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 1
+          }
+        ],
+        "evolution": [],
+        "tm": [],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
+    },
+    "za": {
+      "game_name": "Pokémon Legends: Z-A",
+      "gen": "IX",
+      "console": "Nintendo Switch / Switch 2",
+      "evolves_from": "Weedle no nível 7",
+      "evolves_to": "Beedrill no nível 10",
+      "review_status": "partial",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "stat_names": [
+        "HP",
+        "Ataque",
+        "Defesa",
+        "Ataque Especial",
+        "Defesa Especial",
+        "Velocidade"
+      ],
+      "types": [
+        "Inseto",
+        "Venenoso"
+      ],
+      "abilities": "Habilidades não são utilizadas nesta edição.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Quase imóvel durante a metamorfose, protege-se endurecendo a carapaça.",
+      "ev_yield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokedex_number": "Lumiose #019",
+      "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+      "sprite_shiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/shiny/14.png",
+      "forms": [
+        {
+          "name": "Kakuna",
+          "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/14.png",
+          "types": [
+            "Inseto",
+            "Venenoso"
+          ],
+          "detail": "Forma padrão, sem diferença visual entre os sexos."
+        }
+      ],
+      "defenses": [
+        {
+          "type": "Fogo",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Voador",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Psíquico",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Pedra",
+          "multiplier": "2×",
+          "note": "Fraqueza"
+        },
+        {
+          "type": "Venenoso",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Inseto",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Fada",
+          "multiplier": "½×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        }
+      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção. Evolução de Weedle no nível 7.",
+      "encounters": [],
+      "moves_by_method": {
+        "level": [
+          {
+            "name": "Poison Sting",
+            "method": "level",
+            "type": "Venenoso",
+            "category": "Físico",
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "level": 1
+          },
+          {
+            "name": "String Shot",
+            "method": "level",
+            "type": "Inseto",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 95,
+            "pp": 40,
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "method": "level",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 30,
+            "level": 7
+          }
+        ],
+        "evolution": [],
+        "tm": [
+          {
+            "name": "Electroweb",
+            "method": "tm",
+            "type": "Elétrico",
+            "category": "Especial",
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "machine": "TM101"
+          },
+          {
+            "name": "Facade",
+            "method": "tm",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "machine": "TM109"
+          },
+          {
+            "name": "Iron Defense",
+            "method": "tm",
+            "type": "Aço",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 15,
+            "machine": "TM80"
+          }
+        ],
+        "tr": [],
+        "egg": [],
+        "tutor": [],
+        "other": []
+      },
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes.",
+      "last_review": "30/11/2026"
+    }
+  },
+  "spin_off_games": {
+    "title": "Além dos jogos",
+    "lead": "Participações de Kakuna em jogos derivados.",
+    "entries": [
+      {
+        "game": "Pokémon Stadium",
+        "year": 1999,
+        "category": "Batalhas",
+        "description": "Participa das batalhas com Pokémon de Kanto."
+      },
+      {
+        "game": "Pokémon Stadium 2",
+        "year": 2000,
+        "category": "Batalhas",
+        "description": "Pode ser utilizado em batalhas."
+      },
+      {
+        "game": "Pokémon GO",
+        "year": 2016,
+        "category": "Captura e evolução",
+        "description": "Evolui de Weedle com 12 doces e evolui para Beedrill com 50 doces."
+      },
+      {
+        "game": "Pokémon Quest",
+        "year": 2018,
+        "category": "Exploração",
+        "description": "Evolui de Weedle e pode evoluir para Beedrill."
+      },
+      {
+        "game": "Pokémon Puzzle Challenge",
+        "year": 2000,
+        "category": "Quebra-cabeça",
+        "description": "A espécie integra a enciclopédia PKMN Data."
+      }
+    ]
+  },
+  "unavailable_games": [
+    "Pokémon Sword",
+    "Pokémon Shield",
+    "Pokémon Scarlet",
+    "Pokémon Violet",
+    "Pokémon Legends: Arceus"
+  ],
+  "media_appearances": {
+    "title": "Aparições em outras mídias",
+    "lead": "Participações de Kakuna no anime, filmes, animações derivadas e mangás.",
+    "anime": [
+      {
+        "episode_code": "EP004",
+        "jp_number": 4,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Challenge of the Samurai",
+        "title_pt": "O Desafio do Samurai",
+        "title_ja": "サムライしょうねんのちょうせん！",
+        "appearance": "Participação confirmada",
+        "description": "Ash encontra vários Kakuna no abrigo; eles evoluem para Beedrill.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP004",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "jp_number": 121,
+        "episode_code": "EP121",
+        "season_reference": 3,
+        "season": "A Jornada Johto",
+        "title_en": "Illusion Confusion!",
+        "title_ja": "ホーホーとあやしいもり！",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna aparece como uma ilusão criada por Pokémon fantasma.",
+        "title_pt": "Confusão de ilusões",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP121"
+      },
+      {
+        "jp_number": 144,
+        "episode_code": "EP144",
+        "season_reference": 3,
+        "season": "A Jornada Johto",
+        "title_en": "Gettin' The Bugs Out",
+        "title_ja": "ヒワダジム！もりのバトルフィールド！！",
+        "appearance": "Participação confirmada",
+        "description": "Os Kakuna de Bugsy ajudam a deter a Equipe Rocket.",
+        "title_pt": "Batalha de insetos",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP144"
+      },
+      {
+        "jp_number": 14,
+        "episode_code": "AG014",
+        "season_reference": 6,
+        "season": "Avançado",
+        "title_en": "All in a Day's Wurmple",
+        "title_ja": "ダブルバトルとダブルでケムッソ！？",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna tem uma participação breve.",
+        "title_pt": "Um dia de Wurmple",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG014"
+      },
+      {
+        "jp_number": 155,
+        "episode_code": "AG155",
+        "season_reference": 9,
+        "season": "Batalha da Fronteira",
+        "title_en": "The Green Guardian",
+        "title_ja": "ポケモンレンジャー登場！セレビィ救出作戦！",
+        "appearance": "Participação confirmada",
+        "description": "Kakuna aparece no episódio.",
+        "title_pt": "O guardião verde",
+        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/AG155"
+      },
+      {
+        "jp_number": 1,
+        "episode_code": "JN001",
+        "season_reference": 23,
+        "season": "Jornadas",
+        "title_en": "Enter Pikachu!",
+        "title_ja": "ピカチュウ誕生！",
+        "appearance": "Participação confirmada",
+        "description": "Dois Kakuna aparecem em uma lembrança.",
+        "title_pt": "A chegada de Pikachu!",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN001",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "episode_code": "JN006",
+        "jp_number": 6,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Working My Way Back to Mew!",
+        "title_pt": "Não desistirei de Mew!",
+        "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
+        "appearance": "Participação confirmada",
+        "description": "Goh captura um Kakuna.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN006",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "episode_code": "JN137",
+        "jp_number": 137,
+        "season_reference": 25,
+        "season": "Jornadas Supremas Pokémon",
+        "title_pt": "Por lugares já conhecidos!",
+        "title_en": "The Road Most Traveled!",
+        "title_ja": "はじまりのかぜ！むげんのみち！！",
+        "appearance": "Participação confirmada",
+        "description": "Ash salva Kakuna da queda; ele evolui para Beedrill.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN137",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      }
+    ],
+    "films": [
+      {
+        "code": "M20",
+        "title_en": "I Choose You!",
+        "title_pt": "Pokémon, o Filme: Eu Escolho Você!",
+        "title_ja": "劇場版ポケットモンスター キミにきめた！",
+        "title": "Pokémon, o Filme: Eu Escolho Você!",
+        "year": 2017,
+        "category": "Filme",
+        "description": "Kakuna aparecem durante a aventura de Ash.",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      }
+    ],
+    "animations": [
+      {
+        "code": "PK01",
+        "title_en": "Pikachu's Vacation",
+        "title_pt": "As Férias de Pikachu",
+        "title_ja": "ピカチュウのなつやすみ",
+        "title": "As Férias de Pikachu",
+        "year": 1998,
+        "category": "Animação derivada",
+        "description": "Kakuna aparece no parque Pokémon.",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "code": "PO01",
+        "title_en": "Pokémon Origins – File 1: Red",
+        "title_pt": "Pokémon Origins — Arquivo 1: Red (tradução editorial)",
+        "title_ja": "レポート1 レッド",
+        "title": "Pokémon Origins — Arquivo 1: Red (tradução editorial)",
+        "year": 2013,
+        "category": "Animação derivada",
+        "description": "A espécie aparece durante a introdução do Professor Oak.",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "code": "PT03",
+        "title_en": "POKÉTOON — Blossom's Dream",
+        "title_pt": "POKÉTOON — O Sonho de Nanda",
+        "title_ja": "ユメノツボミ",
+        "title": "POKÉTOON — O Sonho de Nanda",
+        "year": 2021,
+        "category": "Animação derivada",
+        "description": "Dois Kakuna aparecem no curta.",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      },
+      {
+        "code": "MS01",
+        "title_en": "Mewtwo Returns",
+        "title_pt": "Pokémon: O Retorno de Mewtwo",
+        "title_ja": "ポケットモンスター ミュウツー！",
+        "title": "Pokémon: O Retorno de Mewtwo",
+        "year": 2000,
+        "category": "Animação derivada",
+        "description": "Kakuna aparecem pendurados nas proximidades do Rio Purity.",
+        "title_pt_note": "Título em português a conferir com a localização oficial brasileira; tradução editorial quando aplicável."
+      }
+    ],
+    "manga": [
+      {
+        "code": "PS002",
+        "title_en": "Pokémon Adventures · Bulbasaur, Come Home!",
+        "title_pt": "Pokémon Adventures — Bulbasaur, volte para casa!",
+        "title": "Pokémon Adventures — Bulbasaur, volte para casa!",
+        "series": "Pokémon Adventures",
+        "title_pt_note": "Tradução editorial; edição brasileira oficial não confirmada.",
+        "description": "Kakuna está entre os Pokémon que escapam do laboratório de Oak.",
+        "category": "Mangá",
+        "chapter": 2,
+        "title_ja": "VS ゴーリキー",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS002"
+      },
+      {
+        "code": "PS091",
+        "title_en": "Pokémon Adventures · Murkrow Row",
+        "title_pt": "Pokémon Adventures — Murkrow",
+        "title": "Pokémon Adventures — Murkrow",
+        "series": "Pokémon Adventures",
+        "title_pt_note": "Tradução editorial; edição brasileira oficial não confirmada.",
+        "description": "Um Kakuna aparece na casa de Gold.",
+        "category": "Mangá",
+        "chapter": 91,
+        "title_ja": "VS ヤミカラス",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS091"
+      },
+      {
+        "code": "PS102",
+        "title_en": "Pokémon Adventures · Ursaring Major",
+        "title_pt": "Pokémon Adventures — Ursaring",
+        "title": "Pokémon Adventures — Ursaring",
+        "series": "Pokémon Adventures",
+        "title_pt_note": "Tradução editorial; edição brasileira oficial não confirmada.",
+        "description": "Bugsy utiliza Kakuna.",
+        "category": "Mangá",
+        "chapter": 102,
+        "title_ja": "VS リングマ",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS102"
+      }
+    ]
+  },
+  "audit": {
+    "status": "partial",
+    "review_date": "30/11/2026",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa.",
+    "sources": [
+      "https://pokemondb.net/pokedex/kakuna",
+      "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)",
+      "https://www.wikidex.net/wiki/Kakuna",
+      "https://www.serebii.net/pokemon/gen1pokemon.shtml",
+      "https://github.com/PokeAPI/api-data",
+      "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_footprint",
+      "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png"
+    ],
+    "pending_verification": [
+      "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
+      "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
+      "Conferir ícones de jogos derivados, capturas e integração visual no renderer. Pegada e formato corporal já cadastrados; nenhuma captura não aprovada foi vinculada.",
+      "Verificar numeração e títulos de todos os episódios previamente cadastrados; entradas provisórias não são uma filmografia exaustiva."
+    ],
+    "form_review": {
+      "status": "reviewed",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Kakuna",
+      "forms": []
+    }
+  }
+}
