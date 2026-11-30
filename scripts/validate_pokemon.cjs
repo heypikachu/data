@@ -119,7 +119,11 @@ function regressions(oldData,newData){
   walk(oldData,newData,"$");return [...new Set(found)];
 }
 
-function compareIssues(before,after){return {blocking:[...after.errors].filter(([k])=>!before?.errors.has(k)),legacy:[...after.errors].filter(([k])=>before?.errors.has(k)),warnings:[...after.warnings]};}
+function compareIssues(before,after){return {blocking:[...after.errors].filter(([k,msg])=>before?.errors.get(k)!==msg),legacy:[...after.errors].filter(([k,msg])=>before?.errors.get(k)===msg),warnings:[...after.warnings]};}
+function selectFiles(changed,all){
+  const valid=f=>/^pokemon\/[^/]+\.json$/.test(f);
+  return [...new Set(changed.some(f=>f.startsWith("pokemon/media/"))?[...changed.filter(valid),...all.filter(valid)]:changed.filter(valid))];
+}
 
 function selftest(schema,validate,regressions,compareIssues){
   let n=0;const eq=(ok,msg)=>{if(!ok)throw Error(msg);n++;};
@@ -142,6 +146,9 @@ function selftest(schema,validate,regressions,compareIssues){
   d=copy(data);d.media_appearances.manga=[];eq(run(d).errors.has("$.media_appearances.manga.empty"),"Categoria vazia aceita sem fonte");
   d=copy(data);d.media_appearances.manga=[];d.audit.empty_media_review={manga:"https://a.example/x"};eq(run(d).errors.size===0,"Categoria vazia com fonte rejeitada");
   d=copy(data);delete d.records.rb.moves_by_method.tm;eq(run(d).errors.has("$.records.rb.moves_by_method.tm"),"Método de golpe ausente aceito");
+  eq(compareIssues({errors:new Map([["image","Caminho antigo inválido"]])},{errors:new Map([["image","Novo caminho inválido"]]),warnings:new Map()}).blocking.length===1,"Novo caminho inválido confundido com dívida antiga");
+  eq(selectFiles(["pokemon/media/test.png"],["pokemon/a.json","pokemon/b.json","pokemon/media/test.png"]).length===2,"Mudança de mídia não acionou auditoria das referências");
+  eq(selectFiles(["pokemon/a.json","hp-dex/hp-dex.js"],["pokemon/a.json","pokemon/b.json"]).join(",")==="pokemon/a.json","Correção pontual não foi isolada");
   return n;
 }
 
@@ -155,7 +162,9 @@ function main(){
   if(args.includes('--self-test')){console.log('Testes aprovados:',selftest(schema,validate,regressions,compareIssues));return;}
   if(!base&&!args.includes('--all'))throw Error('Use --base SHA ou --all (auditoria estrita).');
   if(base&&!/^[a-f0-9]{7,40}$/i.test(base))throw Error('Base Git inválida');
-  const files=base?git(['diff','--name-only','--no-renames',base,'HEAD','--','pokemon/']).trim().split(/\r?\n/).filter(f=>/^pokemon\/[^/]+\.json$/.test(f)):fs.readdirSync(path.join(root,'pokemon')).filter(f=>f.endsWith('.json')).map(f=>'pokemon/'+f);
+  const all=fs.readdirSync(path.join(root,'pokemon')).filter(f=>f.endsWith('.json')).map(f=>'pokemon/'+f);
+  const changed=base?git(['diff','--name-only','--no-renames',base,'HEAD','--','pokemon/']).trim().split(/\r?\n/):all;
+  const files=base?selectFiles(changed,all):all;
   const basePaths=base?new Set(git(['ls-tree','-r','--name-only',base]).split(/\r?\n/)):new Set();
   const exists=p=>!p.includes('..')&&fs.existsSync(path.join(root,p))&&fs.statSync(path.join(root,p)).isFile();
   const reports=[];
