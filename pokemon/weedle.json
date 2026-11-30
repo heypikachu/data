@@ -3198,7 +3198,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "white": {
@@ -3339,7 +3338,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "black2": {
@@ -3499,7 +3497,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "white2": {
@@ -3659,7 +3656,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "x": {
@@ -3830,7 +3826,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "y": {
@@ -3983,7 +3978,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "omega-ruby": {
@@ -4148,7 +4142,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "alpha-sapphire": {
@@ -4313,7 +4306,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "sun": {
@@ -4459,7 +4451,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "moon": {
@@ -4605,7 +4596,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "ultra-sun": {
@@ -4770,7 +4760,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "ultra-moon": {
@@ -4935,7 +4924,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "lets-go-pikachu": {
@@ -5090,7 +5078,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "lets-go-eevee": {
@@ -5245,7 +5232,6 @@
       },
       "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
       "last_review": "30/11/2026",
-      "base_exp": "39",
       "base_friendship": "70"
     },
     "brilliant-diamond": {
@@ -6004,7 +5990,7 @@
         0,
         0,
         0,
-        1
+        0
       ],
       "pokedex_number": "Lumiose #018",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/13.png",
@@ -6102,7 +6088,7 @@
             "power": 55,
             "accuracy": 95,
             "pp": 15,
-            "machine": "HM01"
+            "machine": "TM101"
           },
           {
             "name": "Facade",
@@ -6112,7 +6098,7 @@
             "power": 70,
             "accuracy": 100,
             "pp": 20,
-            "machine": "HM09"
+            "machine": "TM109"
           }
         ],
         "tr": [],
@@ -6120,7 +6106,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes.",
       "last_review": "30/11/2026"
     }
   },
@@ -6311,8 +6297,7 @@
         "title_ja": "サムライしょうねんのちょうせん！",
         "appearance": "Pokémon selvagem",
         "description": "Ash tenta capturar Weedle usando Pidgeotto, mas é interrompido pelo Samurai e Weedle escapa.",
-        "title_pt": "O Desafio do Samurai",
-        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido."
+        "title_pt": "O Desafio do Samurai"
       },
       {
         "jp_number": 34,
@@ -6695,8 +6680,7 @@
         "title_ja": "ポケモン大量ゲットだぜ！ミュウへの道！！",
         "appearance": "Pokémon de Goh",
         "description": "Goh captura Weedle durante sua busca por registrar diferentes espécies.",
-        "title_pt": "O caminho de volta até Mew",
-        "title_pt_note": "Tradução editorial; título localizado oficial ainda não conferido."
+        "title_pt": "Não desistirei de Mew!"
       },
       {
         "jp_number": 21,
@@ -6861,27 +6845,49 @@
       {
         "title_en": "Pikachu's Rescue Adventure",
         "appearance": "Curta-metragem (1999)",
-        "description": "Weedle selvagem aparece na aventura dos Pokémon de Ash."
+        "description": "Weedle selvagem aparece na aventura dos Pokémon de Ash.",
+        "title_pt": "A Aventura de Resgate de Pikachu",
+        "title": "A Aventura de Resgate de Pikachu",
+        "code": "PK02",
+        "title_ja": "ピカチュウたんけんたい",
+        "year": 1999
       },
       {
-        "title_en": "Pokémon Origins",
+        "title_en": "Pokémon Origins — File 1: Red",
         "appearance": "File 1: Red",
-        "description": "Weedle aparece durante a apresentação do Professor Oak."
+        "description": "Weedle aparece durante a apresentação do Professor Oak.",
+        "title_pt": "Pokémon Origins — Arquivo 1: Red (tradução editorial)",
+        "title": "Pokémon Origins — Arquivo 1: Red (tradução editorial)",
+        "code": "PO01",
+        "title_ja": "ポケットモンスター THE ORIGIN",
+        "year": 2013
       },
       {
-        "title_en": "Pokémon Origins",
+        "title_en": "Pokémon Origins — File 3: Giovanni",
         "appearance": "File 3: Giovanni",
-        "description": "Weedle aparece durante os acontecimentos na Silph Co."
+        "description": "Weedle aparece durante os acontecimentos na Silph Co.",
+        "title_pt": "Pokémon Origins — Arquivo 3: Giovanni (tradução editorial)",
+        "title": "Pokémon Origins — Arquivo 3: Giovanni (tradução editorial)",
+        "code": "PO03",
+        "title_ja": "ポケットモンスター THE ORIGIN",
+        "year": 2013
       },
       {
-        "title_en": "POKÉTOON",
+        "title_en": "POKÉTOON — Wait for Me, Magikarp!",
         "appearance": "Wait for Me, Magikarp!",
-        "description": "Weedle aparece no curta centrado em Magikarp."
+        "description": "Weedle aparece no curta centrado em Magikarp.",
+        "title_pt": "POKÉTOON — Espere por Mim, Magikarp! (tradução editorial)",
+        "title": "POKÉTOON — Espere por Mim, Magikarp! (tradução editorial)",
+        "code": "PT04",
+        "title_ja": "まっててね！コイキング",
+        "year": 2021
       },
       {
-        "title_en": "POKÉTOON",
+        "title_en": "POKÉTOON — My Gogoat Journey",
         "appearance": "My Gogoat Journey",
-        "description": "Weedle aparece durante a jornada de Gogoat."
+        "description": "Weedle aparece durante a jornada de Gogoat.",
+        "title_pt": "POKÉTOON — Minha Jornada com Gogoat (tradução editorial)",
+        "title": "POKÉTOON — Minha Jornada com Gogoat (tradução editorial)"
       }
     ],
     "manga": [
@@ -7016,7 +7022,8 @@
     "pending_verification": [
       "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
       "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
-      "Conferir pegadas, ícones, capturas e integração visual no renderer. Não foram adicionadas URLs de cenas sem validação."
+      "Conferir pegadas, ícones, capturas e integração visual no renderer. Não foram adicionadas URLs de cenas sem validação.",
+      "Verificar numeração e títulos de todos os episódios previamente cadastrados; entradas provisórias não são uma filmografia exaustiva."
     ]
   }
 }
