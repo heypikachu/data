@@ -257,6 +257,51 @@ async function hpDexRender() {
   function limparEscalaSpriteRetro(img) {
     img.classList.remove('hp-hero-retro');
     img.style.removeProperty('--hp-retro-width');
+    img.style.removeProperty('--hp-retro-transform');
+  }
+
+  function enquadrarSpriteRetro(pixels, largura, altura) {
+    let esquerda = largura, topo = altura, direita = -1, base = -1;
+    for (let y = 0; y < altura; y++) {
+      for (let x = 0; x < largura; x++) {
+        if (!pixels[(y * largura + x) * 4 + 3]) continue;
+        esquerda = Math.min(esquerda, x);
+        direita = Math.max(direita, x);
+        topo = Math.min(topo, y);
+        base = Math.max(base, y);
+      }
+    }
+    if (direita < 0) return '';
+    const ocupacao = Math.max((direita - esquerda + 1) / largura, (base - topo + 1) / altura);
+    // A caixa retrô tem 76% do painel. 1,125 mantém a arte visível abaixo de 86%.
+    const escala = Math.min(3, 1.125 / ocupacao);
+    const x = (largura - esquerda - direita - 1) * 50 / largura;
+    const y = (altura - topo - base - 1) * 50 / altura;
+    return `scale(${escala}) translate(${x}%, ${y}%)`;
+  }
+
+  async function ampliarAreaVisivelRetro(img, url) {
+    // Analisa apenas PNG estático. O GIF continua no elemento original, com todos os quadros.
+    if (!/\.png(?:[?#]|$)/i.test(url)) return;
+    const carregamento = img.onload;
+    try {
+      const amostra = new Image();
+      amostra.crossOrigin = 'anonymous';
+      amostra.src = url;
+      await amostra.decode();
+      if (img.onload !== carregamento || img.currentSrc !== amostra.src) return;
+      const { naturalWidth: largura, naturalHeight: altura } = amostra;
+      if (largura !== img.naturalWidth || altura !== img.naturalHeight) return;
+      const canvas = document.createElement('canvas');
+      canvas.width = largura;
+      canvas.height = altura;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(amostra, 0, 0);
+      const transform = enquadrarSpriteRetro(ctx.getImageData(0, 0, largura, altura).data, largura, altura);
+      if (transform) img.style.setProperty('--hp-retro-transform', transform);
+    } catch {
+      // A ampliação inicial continua disponível quando o servidor não libera a leitura dos pixels.
+    }
   }
 
   function dimensionarSpriteRetro(img, url) {
@@ -265,6 +310,7 @@ async function hpDexRender() {
     if (largura) {
       img.style.setProperty('--hp-retro-width', largura + 'px');
       img.classList.add('hp-hero-retro');
+      ampliarAreaVisivelRetro(img, url);
     }
   }
 
