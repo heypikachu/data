@@ -71,29 +71,37 @@ async function hpDexRender() {
   let DEX_NAMES = {3:'Venusaur',4:'Charmander',5:'Charmeleon',6:'Charizard',7:'Squirtle'};
   let ultimaConsultaRegistro = 0;
   let consultaRegistroEmCurso = null;
-  function carregarRegistroDex() {
+  function carregarRegistroDex(numeroAtual = 0) {
     if (consultaRegistroEmCurso) return consultaRegistroEmCurso;
     ultimaConsultaRegistro = Date.now();
     const chave = '?v=' + ultimaConsultaRegistro;
     const fontes = [
       'https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/registry.json',
       'https://raw.githubusercontent.com/heypikachu/data/refs/heads/main/hp-dex/registry.json',
+      'https://api.github.com/repos/heypikachu/data/contents/hp-dex/registry.json?ref=main',
       'https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/registry.json'
     ];
     consultaRegistroEmCurso = (async () => {
+      let mudou = false;
       for (const fonte of fontes) {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 5000);
         try {
-          const response = await fetch(fonte + chave, {
-            mode:'cors', cache:'no-store', credentials:'omit', signal:controller.signal
+          const api = fonte.includes('api.github.com/');
+          const response = await fetch(fonte + (api ? '&v=' + ultimaConsultaRegistro : chave), {
+            mode:'cors', cache:'no-store', credentials:'omit', signal:controller.signal,
+            ...(api ? {headers:{Accept:'application/vnd.github.raw+json'}} : {})
           });
           if (!response.ok) throw new Error('HTTP ' + response.status);
-          const registry = await response.json();
+          let registry = await response.json();
+          // A API também pode responder com o envelope JSON de Contents.
+          if (api && registry.encoding === 'base64' && typeof registry.content === 'string') {
+            const bytes = Uint8Array.from(atob(registry.content.replace(/\s/g,'')), c => c.charCodeAt(0));
+            registry = JSON.parse(new TextDecoder().decode(bytes));
+          }
           if (!registry || registry.schema !== 1 || !registry.pokemon ||
               typeof registry.pokemon !== 'object' || Array.isArray(registry.pokemon) ||
               !Object.keys(registry.pokemon).length) throw new Error('Registro inválido');
-          let mudou = false;
           for (const [num,item] of Object.entries(registry.pokemon)) {
             const id = Number(num);
             if (!Number.isInteger(id) || id < 1 || !item) continue;
@@ -106,12 +114,15 @@ async function hpDexRender() {
               DEX_PUBLISHED[id] = item.url; mudou = true;
             }
           }
-          return mudou;
+          // Uma resposta válida pode estar desatualizada. Se faltar algum
+          // vizinho, consultar as fontes restantes em vez de aceitar o cache.
+          if (!numeroAtual || (DEX_PUBLISHED[numeroAtual + 1] &&
+              (numeroAtual === 1 || DEX_PUBLISHED[numeroAtual - 1]))) return mudou;
         } catch (error) {
           console.warn('H!P DEX: falha na consulta do registro.', error);
         } finally { clearTimeout(timer); }
       }
-      return false;
+      return mudou;
     })().finally(() => { consultaRegistroEmCurso = null; });
     return consultaRegistroEmCurso;
   }
@@ -142,11 +153,16 @@ async function hpDexRender() {
     // Voltar a uma ficha já aberta (inclusive cache de navegação) atualiza só seus links.
     const revalidarLinksDex = async (forcar = false) => {
       if (!forcar && Date.now() - ultimaConsultaRegistro < 30000) return;
-      if (await carregarRegistroDex()) {
+      if (await carregarRegistroDex(Number(POKEDEX_DATA.number))) {
         renderizarNavegacaoDex();
         renderizarLinhaEvolutiva(POKEDEX_DATA.records[CURRENT_GAME]);
       }
     };
+    // A ficha renderiza normalmente; resolver vizinhos ausentes sem bloquear o conteúdo.
+    if (!DEX_PUBLISHED[Number(POKEDEX_DATA.number) + 1] ||
+        (Number(POKEDEX_DATA.number) > 1 && !DEX_PUBLISHED[Number(POKEDEX_DATA.number) - 1])) {
+      revalidarLinksDex(true);
+    }
     window.addEventListener('pageshow', event => { if (event.persisted) revalidarLinksDex(true); });
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') revalidarLinksDex();
