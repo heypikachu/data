@@ -34,12 +34,14 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.maintenance-token.outputs.token }}
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git diff --quiet -- hp-dex/delivery-audit.json; then
+          git add -- hp-dex/delivery-audit.json
+          if git diff --cached --quiet -- hp-dex/delivery-audit.json; then
+            echo "Relatorio ja esta atualizado."
             exit 0
           fi
-          git add -- hp-dex/delivery-audit.json
           test "$(git diff --cached --name-only)" = 'hp-dex/delivery-audit.json'
           git commit -m 'dexH!P: relatorio tecnico de entrega CDN'
           gh auth setup-git --hostname github.com
