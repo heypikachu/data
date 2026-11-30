@@ -237,3 +237,22 @@ test('Onde obter agrupa locais de Legends Z-A e preserva observações distintas
   assert.ok(agrupado.includes('Distinto.'));
   assert.ok(agrupado.includes('Observação extra.'));
 });
+
+test('notas públicas de movimentos preservam informação editorial e não exibem metadados incidentais',()=>{
+  const inicio = ENGINE.indexOf('  function notaPublicaMovimentos(');
+  const fim = ENGINE.indexOf('  function organizarObtencaoRapida(',inicio);
+  assert.ok(inicio >= 0 && fim > inicio);
+  const formatar = vm.runInNewContext('(()=>{'+ENGINE.slice(inicio,fim)+'return notaPublicaMovimentos;})()');
+  const pidgey = JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon','pidgey.json'),'utf8')).records;
+  assert.match(formatar(pidgey.za),/níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa/);
+  assert.match(formatar(pidgey.rb),/Transferências entre gerações e eventos ainda requerem conferência independente/);
+  assert.match(pidgey.za.learnset_notes,/PokeAPI/);
+  for (const nome of ['bulbasaur','ivysaur','venusaur','charmander','charmeleon','charizard','squirtle','wartortle','blastoise','caterpie','metapod','butterfree','weedle','kakuna','beedrill','pidgey','pidgeotto','pidgeot']) {
+    const dados = JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon',nome+'.json'),'utf8'));
+    for (const [jogo,rec] of Object.entries(dados.records)) {
+      assert.doesNotMatch(formatar(rec), /PokeAPI|Serebii|Bulbapedia|pokemondb\.net|Pokémon Database|machines\.csv|move_changelog\.csv/i, nome+' '+jogo);
+    }
+  }
+  assert.equal(formatar({learnset_notes:'Crédito obrigatório: autor da imagem.'}),'Crédito obrigatório: autor da imagem.');
+  assert.match(formatar({}),/auditoria factual em andamento/);
+});
