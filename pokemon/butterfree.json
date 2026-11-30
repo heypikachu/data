@@ -97,7 +97,12 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Butterfree",
-      "description": "A pegada histórica de Butterfree é documentada nas Pokédex que incluem esse recurso; o arquivo visual ainda precisa ser conferido antes da publicação."
+      "description": "Símbolo da pegada utilizado nas Pokédex das gerações III, IV e V.",
+      "icon": {
+        "name": "F0012.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0012.png",
+        "alt": "Registro da pegada de Butterfree na Pokédex"
+      }
     }
   },
   "records": {
