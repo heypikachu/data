@@ -145,3 +145,31 @@ test('hero retro: escala inteira e limitada somente para pixel art de gerações
   assert.match(css,/#hp-dex-app #charart\.hp-hero-retro\s*\{[^}]*image-rendering:\s*pixelated/);
   assert.match(ENGINE,/img\.onload = \(\) => \{\s*dimensionarSpriteRetro\(img, url\)/);
 });
+
+test('hero resolve sprite por edição nas fichas HOME e preserva formas e imagens cadastradas',()=>{
+  const map = ENGINE.slice(ENGINE.indexOf('  const SPRITE_POR_EDICAO ='), ENGINE.indexOf('  // Seleção persistente'));
+  const resolver = ENGINE.slice(ENGINE.indexOf('  function candidatosSpriteDaEdicao('), ENGINE.indexOf('  //  ATUALIZA O SPRITE DO HERÓI'));
+  const ctx = vm.runInNewContext(`(()=>{
+    const POKEDEX_DATA = {number:'0001'}, SPRITE_BASE_URL = null;
+    let CURRENT_GAME, pokemonId = 'bulbasaur';
+    ${map}
+    ${resolver}
+    return (jogo, rec, opcoes) => {
+      CURRENT_GAME = jogo;
+      return gerarCandidatosSprite(rec, opcoes);
+    };
+  })()`);
+  const home = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/1.png';
+  const rec = {sprite:home,sprite_shiny:home.replace('/1.png','/shiny/1.png')};
+  const escolher = (jogo, opcoes) => Array.from(ctx(jogo,rec,opcoes));
+  assert.match(escolher('yellow')[0],/generation-i\/yellow\/transparent\/1\.png$/);
+  assert.match(escolher('pearl',{shiny:true})[0],/generation-iv\/diamond-pearl\/shiny\/1\.png$/);
+  assert.match(escolher('x')[0],/generation-vi\/x-y\/1\.png$/);
+  assert.match(escolher('sun')[0],/generation-vii\/ultra-sun-ultra-moon\/1\.gif$/);
+  assert.match(escolher('scarlet')[0],/generation-ix\/scarlet-violet\/1\.webp$/);
+  assert.equal(escolher('unknown')[0],home);
+  const forma = home.replace('/1.png','/10001.png');
+  assert.deepEqual(escolher('x',{formSprite:forma}),[forma]);
+  const curado = 'https://example.org/bulbasaur.gif';
+  assert.equal(ctx('sun',{sprite:curado})[0],curado);
+});

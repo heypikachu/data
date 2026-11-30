@@ -138,3 +138,21 @@
   image-rendering: crisp-edges;
   image-rendering: pixelated;
 }
+
+/* Os arquivos de batalha do 3DS podem ter apenas algumas dezenas de pixels. */
+#hp-dex-app #charart.hp-hero-3ds {
+  width: min(76%, 340px);
+  height: auto;
+  max-height: min(340px, 76%);
+  object-fit: contain;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #hp-dex-app #charart.hp-hero-modern-motion {
+    animation: hp-dex-hero-idle 2.8s ease-in-out infinite;
+  }
+}
+
+@keyframes hp-dex-hero-idle {
+  50% { translate: 0 -5px; }
+}
