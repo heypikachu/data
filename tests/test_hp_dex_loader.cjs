@@ -246,7 +246,10 @@ test('notas públicas de movimentos preservam informação editorial e não exib
   const pidgey = JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon','pidgey.json'),'utf8')).records;
   assert.match(formatar(pidgey.za),/níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa/);
   assert.match(formatar(pidgey.rb),/Transferências entre gerações e eventos ainda requerem conferência independente/);
-  assert.match(pidgey.za.learnset_notes,/PokeAPI/);
+  assert.doesNotMatch(pidgey.za.learnset_notes,/PokeAPI|Serebii/);
+  const arquivoPidgey = JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon','pidgey.json'),'utf8'));
+  assert.match(arquivoPidgey.audit.editorial_note_archive.za,/PokeAPI/);
+  assert.match(formatar({learnset_notes:arquivoPidgey.audit.editorial_note_archive.za}),/níveis Plus/);
   for (const nome of ['bulbasaur','ivysaur','venusaur','charmander','charmeleon','charizard','squirtle','wartortle','blastoise','caterpie','metapod','butterfree','weedle','kakuna','beedrill','pidgey','pidgeotto','pidgeot']) {
     const dados = JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon',nome+'.json'),'utf8'));
     for (const [jogo,rec] of Object.entries(dados.records)) {
