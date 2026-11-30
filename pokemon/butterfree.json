@@ -24169,88 +24169,135 @@
         "title_en": "Pikachu’s Vacation",
         "year": 1998,
         "appearance": "Curta-metragem",
-        "description": "Butterfree aparece entre os Pokémon do parque de férias."
+        "description": "Butterfree aparece entre os Pokémon do parque de férias.",
+        "title_pt": "As Férias de Pikachu",
+        "title": "As Férias de Pikachu",
+        "title_ja": "ピカチュウのなつやすみ",
+        "code": "PK01"
       },
       {
         "title_en": "Pikachu’s Rescue Adventure",
         "year": 1999,
         "appearance": "Curta-metragem",
-        "description": "Butterfree aparece durante a aventura na floresta."
+        "description": "Butterfree aparece durante a aventura na floresta.",
+        "title_pt": "Pikachu ao Resgate",
+        "title": "Pikachu ao Resgate",
+        "title_ja": "ピカチュウたんけんたい",
+        "code": "PK04"
       },
       {
         "title_en": "Slowking’s Day",
         "year": 2000,
         "appearance": "Curta-metragem",
-        "description": "Aparece no ambiente das Ilhas Laranja."
+        "description": "Aparece no ambiente das Ilhas Laranja.",
+        "title_pt": "O Dia de Slowking (tradução livre)",
+        "title": "O Dia de Slowking (tradução livre)",
+        "title_ja": "ヤドキングのいちにち"
       },
       {
         "title_en": "Mewtwo Returns",
         "year": 2000,
         "appearance": "Especial de televisão",
-        "description": "Aparece entre os Pokémon da região do Mt. Quena."
+        "description": "Aparece entre os Pokémon da região do Mt. Quena.",
+        "title_pt": "Pokémon: O Retorno de Mewtwo",
+        "title": "Pokémon: O Retorno de Mewtwo",
+        "title_ja": "ポケットモンスター ミュウツー！"
       },
       {
         "title_en": "Camp Pikachu",
         "year": 2002,
         "appearance": "Curta-metragem",
-        "description": "Butterfree aparece durante a aventura dos Pokémon."
+        "description": "Butterfree aparece durante a aventura dos Pokémon.",
+        "title_pt": "Acampamento Pikachu",
+        "title": "Acampamento Pikachu",
+        "title_ja": "ピカピカ星空キャンプ",
+        "code": "PK11"
       },
       {
         "title_en": "Pokémon Origins",
         "year": 2013,
         "appearance": "File 1 / File 4",
-        "description": "Aparece na adaptação dos jogos originais de Kanto."
+        "description": "Aparece na adaptação dos jogos originais de Kanto.",
+        "title_pt": "Pokémon: Origens (tradução livre)",
+        "title": "Pokémon: Origens (tradução livre)",
+        "title_ja": "ポケットモンスター THE ORIGIN"
       },
       {
         "title_en": "Pokémon Masters Animated Trailer",
         "year": 2019,
         "appearance": "Trailer animado",
-        "description": "Butterfree aparece na animação promocional do jogo."
+        "description": "Butterfree aparece na animação promocional do jogo.",
+        "title_pt": "Pokémon Masters — Trailer animado (tradução livre)",
+        "title": "Pokémon Masters — Trailer animado (tradução livre)",
+        "title_ja": "『ポケモンマスターズ』トレーナー大集結スペシャルアニメーション"
       },
       {
         "title_en": "Pokémon: Twilight Wings",
         "year": 2020,
         "appearance": "Animação derivada",
-        "description": "Aparece na série ambientada na região de Galar."
+        "description": "Aparece na série ambientada na região de Galar.",
+        "title_pt": "Pokémon: Asas do Crepúsculo (tradução livre)",
+        "title": "Pokémon: Asas do Crepúsculo (tradução livre)",
+        "title_ja": "薄明の翼"
       },
       {
         "title_en": "GOTCHA!",
         "year": 2020,
         "appearance": "Videoclipe animado",
-        "description": "Butterfree aparece na homenagem animada à franquia."
+        "description": "Butterfree aparece na homenagem animada à franquia.",
+        "title_pt": "GOTCHA!",
+        "title": "GOTCHA!",
+        "title_ja": "GOTCHA!"
       },
       {
-        "title_en": "POKÉTOON",
+        "title_en": "POKÉTOON — Blossom’s Dream",
         "year": 2021,
         "appearance": "Blossom’s Dream",
-        "description": "Butterfree aparece no curta."
+        "description": "Butterfree aparece no curta.",
+        "title_pt": "POKÉTOON — O Sonho de Nanda",
+        "title": "POKÉTOON — O Sonho de Nanda",
+        "title_ja": "ユメノツボミ",
+        "code": "PT03"
       },
       {
-        "title_en": "POKÉTOON",
+        "title_en": "POKÉTOON — Wait for Me, Magikarp!",
         "year": 2021,
         "appearance": "Wait for Me, Magikarp!",
-        "description": "Butterfree aparece no curta protagonizado por Magikarp."
+        "description": "Butterfree aparece no curta protagonizado por Magikarp.",
+        "title_pt": "POKÉTOON — Espere por Mim, Magikarp!",
+        "title": "POKÉTOON — Espere por Mim, Magikarp!",
+        "title_ja": "まっててね！コイキング",
+        "code": "PT04"
       },
       {
-        "title_en": "Summer Days with Wartortle",
-        "title_pt": "Dias de Verão com Wartortle",
-        "year": 2024,
+        "title_en": "POKÉTOON — Summer Days with Wartortle",
+        "title_pt": "POKÉTOON — Dias de Verão com Wartortle",
+        "year": 2026,
         "appearance": "POKÉTOON",
-        "description": "Um Butterfree aparece no curta protagonizado por Wartortle."
+        "description": "Um Butterfree aparece no curta protagonizado por Wartortle.",
+        "title": "POKÉTOON — Dias de Verão com Wartortle",
+        "title_ja": "カメールと、夏のつづき",
+        "code": "PT21"
       },
       {
         "title_en": "Pokémon Evolutions – The Show",
-        "title_pt": "Pokémon Evolutions – O Espetáculo",
+        "title_pt": "Pokémon Evoluções — O Espetáculo",
         "year": 2021,
         "appearance": "Série animada",
-        "description": "Butterfree contribui com efeitos especiais durante a apresentação das Kimono Girls."
+        "description": "Butterfree contribui com efeitos especiais durante a apresentação das Kimono Girls.",
+        "title": "Pokémon Evoluções — O Espetáculo",
+        "title_ja": "Pokémon Evolutions — ザ・ショウ",
+        "code": "PE07"
       },
       {
         "title_en": "Pokémon Evolutions – The Discovery",
-        "title_pt": "Pokémon Evolutions – A Descoberta",
+        "title_pt": "Pokémon Evoluções — A Descoberta",
         "year": 2021,
         "appearance": "Série animada",
-        "description": "Butterfree é visto numa imagem imaginada de uma floresta de Kanto."
+        "description": "Butterfree é visto numa imagem imaginada de uma floresta de Kanto.",
+        "title": "Pokémon Evoluções — A Descoberta",
+        "title_ja": "Pokémon Evolutions — ザ・ディスカバリー",
+        "code": "PE08"
       }
     ],
     "manga": [
