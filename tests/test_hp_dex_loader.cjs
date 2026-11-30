@@ -210,3 +210,30 @@ test('ficha legada troca a folha em cache só depois de carregar o CSS publicado
   anexo.onload();
   assert.equal(removeuAntigo,true);
 });
+
+test('Onde obter agrupa locais de Legends Z-A e preserva observações distintas',()=>{
+  const inicio = ENGINE.indexOf('  function organizarObtencaoRapida(');
+  const fim = ENGINE.indexOf('  function preencherRespostasRapidas(',inicio);
+  assert.ok(inicio >= 0 && fim > inicio);
+  const organizar = vm.runInNewContext('(()=>{const escapeHtml=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");'+ENGINE.slice(inicio,fim)+'return organizarObtencaoRapida;})()');
+  const ler = nome => JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon',nome+'.json'),'utf8')).records;
+  const pidgey = ler('pidgey');
+  const za = organizar(pidgey.za);
+  for (const local of ['Wild Zone 1','Wild Zone 5','Bleu District','Jaune District','Magenta District','Rouge District','Vert District','Hyperspace Lumiose']) assert.ok(za.includes(local),local);
+  assert.equal(za.split('Localização geral confirmada; setores e níveis a conferir.').length-1,1);
+  assert.ok(za.includes('Distorções Normal 1–3 estrelas e Flying 1 ou 3 estrelas.'));
+  assert.equal(za.split('class="hp-quick-obtain-group"').length-1,2);
+  const beedrill = ler('beedrill');
+  const silver = organizar(beedrill.silver);
+  assert.ok(silver.includes('Evolução de Kakuna no nível 10.'));
+  assert.ok(silver.includes('Ilex Forest'));
+  const charizard = ler('charizard');
+  assert.ok(organizar(charizard.za).includes(charizard.za.obtaining));
+  assert.ok(organizar({}).includes('Obtenção não registrada nesta edição.'));
+  assert.ok(organizar({obtaining:'<script>'}).includes('&lt;script>'));
+  const dados = {obtaining:'A: Igual. B: Igual. C: Distinto. Observação extra.',encounters:[{location:'A',details:'Igual.'},{location:'B',details:'Igual.'},{location:'C',details:'Distinto.'}]};
+  const agrupado = organizar(dados);
+  assert.ok(agrupado.includes('A · B'));
+  assert.ok(agrupado.includes('Distinto.'));
+  assert.ok(agrupado.includes('Observação extra.'));
+});
