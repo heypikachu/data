@@ -22063,16 +22063,126 @@
   },
   "media_appearances": {
     "title": "Aparições em outras mídias",
-    "lead": "Inventário e capturas ainda não auditados.",
-    "anime": [],
-    "films": [],
-    "animations": [],
-    "manga": []
+    "lead": "Aparições iniciais confirmadas por fontes específicas; inventário integral e capturas ainda em revisão.",
+    "anime": [
+      {
+        "episode_code": "EP002",
+        "jp_number": 2,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Pokémon Emergency!",
+        "title_pt": "Emergência Pokémon!",
+        "title_ja": "たいけつ！ポケモンセンター！",
+        "appearance": "Participação confirmada",
+        "description": "Jessie utiliza Ekans durante o ataque da Equipe Rocket ao Centro Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP002"
+      },
+      {
+        "episode_code": "EP031",
+        "jp_number": 31,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Dig Those Diglett!",
+        "title_pt": "Em busca dos Digletts!",
+        "title_ja": "ディグダがいっぱい！",
+        "appearance": "Participação confirmada",
+        "description": "O Ekans de Jessie evolui para Arbok.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP031"
+      }
+    ],
+    "films": [
+      {
+        "code": "M01",
+        "title_en": "Mewtwo Strikes Back",
+        "title_pt": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title_ja": "劇場版ポケットモンスター ミュウツーの逆襲",
+        "description": "Um Ekans pertencente a um treinador aparece no filme.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 1998,
+        "category": "Filme",
+        "title_pt_note": "Conferir grafia da edição brasileira."
+      },
+      {
+        "code": "M02",
+        "title_en": "The Power of One",
+        "title_pt": "Pokémon 2: O Poder de Um",
+        "title": "Pokémon 2: O Poder de Um",
+        "title_ja": "劇場版ポケットモンスター 幻のポケモン ルギア爆誕",
+        "description": "Diversos Ekans percebem a perturbação ambiental causada por Lawrence III.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 1999,
+        "category": "Filme"
+      },
+      {
+        "code": "M21",
+        "title_en": "The Power of Us",
+        "title_pt": "Pokémon, o Filme: O Poder de Todos",
+        "title": "Pokémon, o Filme: O Poder de Todos",
+        "title_ja": "劇場版ポケットモンスター みんなの物語",
+        "description": "Ash captura um Ekans durante a competição de captura de Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 2018,
+        "category": "Filme"
+      }
+    ],
+    "animations": [
+      {
+        "code": "PK01",
+        "title_en": "Pikachu's Vacation",
+        "title_pt": "As Férias de Pikachu",
+        "title": "As Férias de Pikachu",
+        "title_ja": "ピカチュウのなつやすみ",
+        "description": "Ekans aparece no parque de diversões dos Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 1998,
+        "category": "Curta-metragem"
+      },
+      {
+        "code": "PO01",
+        "title_en": "File 1: Red",
+        "title_pt": "Arquivo 1: Red",
+        "title": "Arquivo 1: Red",
+        "title_ja": "レポート1 レッド",
+        "description": "Ekans aparece na apresentação inicial de Professor Oak.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "title_pt_note": "Tradução editorial; conferir localização oficial."
+      },
+      {
+        "code": "PO03",
+        "title_en": "File 3: Giovanni",
+        "title_pt": "Arquivo 3: Giovanni",
+        "title": "Arquivo 3: Giovanni",
+        "title_ja": "レポート3 サカキ",
+        "description": "Um Ekans aparece neste episódio.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "title_pt_note": "Tradução editorial; conferir localização oficial."
+      }
+    ],
+    "manga": [
+      {
+        "code": "PS029",
+        "title_en": "Go for the Golbat",
+        "title_pt": "VS Golbat",
+        "title": "VS Golbat",
+        "title_ja": "VS ゴルバット",
+        "description": "Ekans de Koga aparece sobre o braço do treinador.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS029",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 29,
+        "title_pt_note": "Tradução editorial; localização brasileira em revisão."
+      }
+    ]
   },
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Rascunho com 37 edições e 1803 registros de golpes; ZA consultado em fonte específica. Não liberar editorialmente.",
+    "notes": "Rascunho com 37 edições e 1803 registros de golpes; ZA consultado em fonte específica. Não liberar editorialmente. Pesquisa inicial das quatro categorias de mídia e das variações visuais realizada; sem certificação do inventário integral.",
     "sources": [
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/23/index.json",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon-species/23/index.json",
@@ -22081,12 +22191,19 @@
       "https://pokemondb.net/pokedex/ekans/moves/1",
       "https://pokemondb.net/pokedex/ekans/moves/9",
       "https://www.serebii.net/pokedex-sv/ekans/",
-      "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)"
+      "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arbok_variants",
+      "https://bulbapedia.bulbagarden.net/wiki/EP031"
     ],
     "pending_verification": [
       "Revisão independente integral de todos os learnsets, parâmetros históricos, números de máquinas, distribuições, pré-evoluções e transferências.",
       "Conferir disponibilidade, encontros por edição, sprites, entradas japonesas e formas visuais de Arbok; completar mídias e hospedar pegadas próprias.",
       "Teste visual no Blogger e autorização editorial."
-    ]
+    ],
+    "form_review": {
+      "status": "reviewed",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+      "forms": []
+    }
   }
 }
