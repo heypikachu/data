@@ -80,6 +80,17 @@
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/body/Body14.webp",
         "alt": "Ícone de corpo segmentado"
       }
+    },
+    "footprint": {
+      "label": "Pegada da Pokédex",
+      "slug": "footprint",
+      "name": "Pegada de Weedle",
+      "description": "Símbolo da pegada utilizado nas Pokédex das gerações III, IV e V. Weedle compartilha o mesmo desenho de pegada com Caterpie.",
+      "icon": {
+        "name": "F0013.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0013.png",
+        "alt": "Registro da pegada de Weedle na Pokédex"
+      }
     }
   },
   "records": {
