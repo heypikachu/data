@@ -245,10 +245,34 @@ async function hpDexRender() {
   // ============================================================
   //  ATUALIZA O SPRITE DO HERÓI
   // ============================================================
+  // Apenas pixel art histórica comprovada, nunca modelos HOME/3D.
+  function escalaSpriteRetro(url, largura, altura) {
+    if (!/\/versions\/generation-(?:i|ii|iii|iv|v)\//i.test(url || '')) return 0;
+    const maior = Math.max(largura, altura);
+    if (!(largura > 0 && altura > 0) || maior > 128) return 0;
+    const escala = Math.min(8, Math.floor(320 / maior));
+    return escala > 1 ? largura * escala : 0;
+  }
+
+  function limparEscalaSpriteRetro(img) {
+    img.classList.remove('hp-hero-retro');
+    img.style.removeProperty('--hp-retro-width');
+  }
+
+  function dimensionarSpriteRetro(img, url) {
+    limparEscalaSpriteRetro(img);
+    const largura = escalaSpriteRetro(url, img.naturalWidth, img.naturalHeight);
+    if (largura) {
+      img.style.setProperty('--hp-retro-width', largura + 'px');
+      img.classList.add('hp-hero-retro');
+    }
+  }
+
   function atualizarImagem(rec) {
     const img = document.getElementById('charart');
     const pending = document.getElementById('formArtworkPending');
     if (!img || !pending) return;
+    limparEscalaSpriteRetro(img);
 
     const candidatos = gerarCandidatosSprite(rec, {
       shiny: IS_SHINY,
@@ -270,6 +294,7 @@ async function hpDexRender() {
       }
       const [url, ...resto] = lista;
       img.onload = () => {
+        dimensionarSpriteRetro(img, url);
         img.style.display = 'block';
         pending.style.display = 'none';
       };
