@@ -11316,7 +11316,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -12027,7 +12075,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -12738,7 +12834,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -13356,7 +13500,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -13974,7 +14166,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -14699,7 +14939,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Adaptability",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Adaptability",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -15417,7 +15705,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Habilidades não são utilizadas nesta edição.",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Habilidades não são utilizadas nesta edição.",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -15828,7 +16164,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Habilidades não são utilizadas nesta edição.",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Habilidades não são utilizadas nesta edição.",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -18408,7 +18792,55 @@
           "height": "1,4 m",
           "weight": "40,5 kg",
           "abilities": "Habilidades não são utilizadas nesta edição.",
-          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição."
+          "detail": "Mega Evolução com Beedrillite, conforme a mecânica da edição.",
+          "ability": "Habilidades não são utilizadas nesta edição.",
+          "defenses": [
+            {
+              "type": "Fogo",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Voador",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Psíquico",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Pedra",
+              "multiplier": "2×",
+              "note": "Fraqueza"
+            },
+            {
+              "type": "Venenoso",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Inseto",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Fada",
+              "multiplier": "½×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Grama",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            },
+            {
+              "type": "Lutador",
+              "multiplier": "¼×",
+              "note": "Resistência"
+            }
+          ]
         }
       ],
       "defenses": [
@@ -18492,10 +18924,10 @@
             "method": "level",
             "type": "Venenoso",
             "category": "Físico",
-            "power": 15,
-            "accuracy": 100,
-            "pp": 35,
-            "level": 1
+            "power": 30,
+            "level": 1,
+            "cooldown": 6,
+            "plus_level": 10
           },
           {
             "name": "String Shot",
@@ -18503,9 +18935,9 @@
             "type": "Inseto",
             "category": "Status",
             "power": "—",
-            "accuracy": 95,
-            "pp": 40,
-            "level": 1
+            "level": 1,
+            "cooldown": 9,
+            "plus_level": 10
           },
           {
             "name": "Harden",
@@ -18513,9 +18945,9 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 30,
-            "level": 7
+            "level": 7,
+            "cooldown": 6,
+            "plus_level": 10
           },
           {
             "name": "Focus Energy",
@@ -18523,9 +18955,9 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 30,
-            "level": 15
+            "level": 15,
+            "cooldown": 10,
+            "plus_level": 18
           },
           {
             "name": "Brutal Swing",
@@ -18533,9 +18965,9 @@
             "type": "Sombrio",
             "category": "Físico",
             "power": 60,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 20
+            "level": 20,
+            "cooldown": 6,
+            "plus_level": 23
           },
           {
             "name": "X-Scissor",
@@ -18543,9 +18975,9 @@
             "type": "Inseto",
             "category": "Físico",
             "power": 80,
-            "accuracy": 100,
-            "pp": 15,
-            "level": 25
+            "level": 25,
+            "cooldown": 8,
+            "plus_level": 28
           },
           {
             "name": "Bug Buzz",
@@ -18553,9 +18985,9 @@
             "type": "Inseto",
             "category": "Especial",
             "power": 90,
-            "accuracy": 100,
-            "pp": 10,
-            "level": 27
+            "level": 27,
+            "cooldown": 8,
+            "plus_level": 30
           },
           {
             "name": "Toxic Spikes",
@@ -18563,9 +18995,9 @@
             "type": "Venenoso",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 20,
-            "level": 29
+            "level": 29,
+            "cooldown": 7,
+            "plus_level": 32
           },
           {
             "name": "Lunge",
@@ -18573,9 +19005,9 @@
             "type": "Inseto",
             "category": "Físico",
             "power": 80,
-            "accuracy": 100,
-            "pp": 15,
-            "level": 33
+            "level": 33,
+            "cooldown": 9,
+            "plus_level": 36
           },
           {
             "name": "Poison Jab",
@@ -18583,9 +19015,9 @@
             "type": "Venenoso",
             "category": "Físico",
             "power": 80,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 35
+            "level": 35,
+            "cooldown": 8,
+            "plus_level": 38
           },
           {
             "name": "Drill Run",
@@ -18593,9 +19025,9 @@
             "type": "Terrestre",
             "category": "Físico",
             "power": 80,
-            "accuracy": 95,
-            "pp": 10,
-            "level": 40
+            "level": 40,
+            "cooldown": 8,
+            "plus_level": 43
           }
         ],
         "evolution": [
@@ -18604,9 +19036,9 @@
             "method": "evolution",
             "type": "Inseto",
             "category": "Físico",
-            "power": 25,
-            "accuracy": 95,
-            "pp": 20
+            "power": 15,
+            "cooldown": 6,
+            "plus_level": 13
           }
         ],
         "tm": [
@@ -18616,9 +19048,8 @@
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
-            "accuracy": 95,
-            "pp": 15,
-            "machine": "TM101"
+            "machine": "TM101",
+            "cooldown": 7
           },
           {
             "name": "Facade",
@@ -18626,9 +19057,8 @@
             "type": "Normal",
             "category": "Físico",
             "power": 70,
-            "accuracy": 100,
-            "pp": 20,
-            "machine": "TM109"
+            "machine": "TM109",
+            "cooldown": 7
           },
           {
             "name": "Silver Wind",
@@ -18636,9 +19066,8 @@
             "type": "Inseto",
             "category": "Especial",
             "power": 60,
-            "accuracy": 100,
-            "pp": 5,
-            "machine": "TM117"
+            "machine": "TM117",
+            "cooldown": 6
           },
           {
             "name": "False Swipe",
@@ -18646,29 +19075,26 @@
             "type": "Normal",
             "category": "Físico",
             "power": 40,
-            "accuracy": 100,
-            "pp": 40,
-            "machine": "TM122"
+            "machine": "TM122",
+            "cooldown": 6
           },
           {
             "name": "Double Hit",
             "method": "tm",
             "type": "Normal",
             "category": "Físico",
-            "power": 35,
-            "accuracy": 90,
-            "pp": 10,
-            "machine": "TM132"
+            "power": 50,
+            "machine": "TM132",
+            "cooldown": 6
           },
           {
             "name": "Dual Wingbeat",
             "method": "tm",
             "type": "Voador",
             "category": "Físico",
-            "power": 40,
-            "accuracy": 90,
-            "pp": 10,
-            "machine": "TM134"
+            "power": 45,
+            "machine": "TM134",
+            "cooldown": 6
           },
           {
             "name": "Rock Smash",
@@ -18676,9 +19102,8 @@
             "type": "Lutador",
             "category": "Físico",
             "power": 40,
-            "accuracy": 100,
-            "pp": 15,
-            "machine": "TM04"
+            "machine": "TM004",
+            "cooldown": 6
           },
           {
             "name": "Toxic",
@@ -18686,9 +19111,8 @@
             "type": "Venenoso",
             "category": "Status",
             "power": "—",
-            "accuracy": 90,
-            "pp": 10,
-            "machine": "TM07"
+            "machine": "TM007",
+            "cooldown": 10
           },
           {
             "name": "Brick Break",
@@ -18696,9 +19120,8 @@
             "type": "Lutador",
             "category": "Físico",
             "power": 75,
-            "accuracy": 100,
-            "pp": 15,
-            "machine": "TM10"
+            "machine": "TM010",
+            "cooldown": 7
           },
           {
             "name": "Protect",
@@ -18706,9 +19129,8 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 10,
-            "machine": "TM17"
+            "machine": "TM017",
+            "cooldown": 15
           },
           {
             "name": "Aerial Ace",
@@ -18716,9 +19138,8 @@
             "type": "Voador",
             "category": "Físico",
             "power": 60,
-            "accuracy": "—",
-            "pp": 20,
-            "machine": "TM22"
+            "machine": "TM022",
+            "cooldown": 9
           },
           {
             "name": "Swords Dance",
@@ -18726,9 +19147,8 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 20,
-            "machine": "TM30"
+            "machine": "TM030",
+            "cooldown": 15
           },
           {
             "name": "Endure",
@@ -18736,9 +19156,8 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 10,
-            "machine": "TM35"
+            "machine": "TM035",
+            "cooldown": 12
           },
           {
             "name": "Giga Drain",
@@ -18746,9 +19165,8 @@
             "type": "Grama",
             "category": "Especial",
             "power": 75,
-            "accuracy": 100,
-            "pp": 10,
-            "machine": "TM42"
+            "machine": "TM042",
+            "cooldown": 9
           },
           {
             "name": "Hyper Beam",
@@ -18756,9 +19174,8 @@
             "type": "Normal",
             "category": "Especial",
             "power": 150,
-            "accuracy": 90,
-            "pp": 5,
-            "machine": "TM44"
+            "machine": "TM044",
+            "cooldown": 20
           },
           {
             "name": "Agility",
@@ -18766,9 +19183,8 @@
             "type": "Psíquico",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 30,
-            "machine": "TM47"
+            "machine": "TM047",
+            "cooldown": 12
           },
           {
             "name": "Sludge Bomb",
@@ -18776,9 +19192,8 @@
             "type": "Venenoso",
             "category": "Especial",
             "power": 90,
-            "accuracy": 100,
-            "pp": 10,
-            "machine": "TM53"
+            "machine": "TM053",
+            "cooldown": 7
           },
           {
             "name": "Giga Impact",
@@ -18786,9 +19201,8 @@
             "type": "Normal",
             "category": "Físico",
             "power": 150,
-            "accuracy": 90,
-            "pp": 5,
-            "machine": "TM55"
+            "machine": "TM055",
+            "cooldown": 20
           },
           {
             "name": "Solar Beam",
@@ -18796,9 +19210,8 @@
             "type": "Grama",
             "category": "Especial",
             "power": 120,
-            "accuracy": 100,
-            "pp": 10,
-            "machine": "TM64"
+            "machine": "TM064",
+            "cooldown": 12
           },
           {
             "name": "Poison Jab",
@@ -18806,9 +19219,8 @@
             "type": "Venenoso",
             "category": "Físico",
             "power": 80,
-            "accuracy": 100,
-            "pp": 20,
-            "machine": "TM77"
+            "machine": "TM077",
+            "cooldown": 8
           },
           {
             "name": "Iron Defense",
@@ -18816,9 +19228,8 @@
             "type": "Aço",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 15,
-            "machine": "TM80"
+            "machine": "TM080",
+            "cooldown": 9
           },
           {
             "name": "X-Scissor",
@@ -18826,9 +19237,8 @@
             "type": "Inseto",
             "category": "Físico",
             "power": 80,
-            "accuracy": 100,
-            "pp": 15,
-            "machine": "TM81"
+            "machine": "TM081",
+            "cooldown": 8
           },
           {
             "name": "U-turn",
@@ -18836,9 +19246,8 @@
             "type": "Inseto",
             "category": "Físico",
             "power": 70,
-            "accuracy": 100,
-            "pp": 20,
-            "machine": "TM82"
+            "machine": "TM082",
+            "cooldown": 12
           },
           {
             "name": "Substitute",
@@ -18846,9 +19255,8 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 10,
-            "machine": "TM85"
+            "machine": "TM085",
+            "cooldown": 10
           },
           {
             "name": "Toxic Spikes",
@@ -18856,9 +19264,8 @@
             "type": "Venenoso",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 20,
-            "machine": "TM89"
+            "machine": "TM089",
+            "cooldown": 7
           },
           {
             "name": "Outrage",
@@ -18866,9 +19273,8 @@
             "type": "Dragão",
             "category": "Físico",
             "power": 120,
-            "accuracy": 100,
-            "pp": 10,
-            "machine": "TM93"
+            "machine": "TM093",
+            "cooldown": 15
           }
         ],
         "tr": [],
@@ -18876,7 +19282,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes. Locais de encontro confirmados; propriedades de combate em tempo real ainda precisam de conferência específica.",
+      "learnset_notes": "Golpes de Legends: Z-A com potência e recarga em segundos próprias da edição; níveis de golpes Plus informados para aprendizado por nível e evolução. Localizações registradas sem estimativa de nível ou frequência.",
       "last_review": "30/11/2026"
     }
   },
@@ -19466,7 +19872,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição.",
     "sources": [
       "https://pokemondb.net/pokedex/beedrill",
       "https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)",
@@ -19480,7 +19886,7 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes"
     ],
     "pending_verification": [
-      "Revisar individualmente todos os golpes históricos, propriedades específicas de Z-A, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
+      "Revisar individualmente todos os golpes históricos, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
       "Completar inventário de anime, filmes, animações e mangás (incluindo aparições recorrentes), títulos localizados oficiais PT-BR e jogos derivados que ainda não constem.",
       "Preparar candidatos de capturas/ícones reais e aprovar no Assistente v1.9 depois de integração autorizada; conferir renderização e registry."
     ],

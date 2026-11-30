@@ -5492,10 +5492,10 @@
             "method": "level",
             "type": "Venenoso",
             "category": "Físico",
-            "power": 15,
-            "accuracy": 100,
-            "pp": 35,
-            "level": 1
+            "power": 30,
+            "level": 1,
+            "cooldown": 6,
+            "plus_level": 10
           },
           {
             "name": "String Shot",
@@ -5503,9 +5503,9 @@
             "type": "Inseto",
             "category": "Status",
             "power": "—",
-            "accuracy": 95,
-            "pp": 40,
-            "level": 1
+            "level": 1,
+            "cooldown": 9,
+            "plus_level": 10
           },
           {
             "name": "Harden",
@@ -5513,9 +5513,9 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 30,
-            "level": 7
+            "level": 7,
+            "cooldown": 6,
+            "plus_level": 10
           }
         ],
         "evolution": [],
@@ -5526,9 +5526,8 @@
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
-            "accuracy": 95,
-            "pp": 15,
-            "machine": "TM101"
+            "machine": "TM101",
+            "cooldown": 7
           },
           {
             "name": "Facade",
@@ -5536,9 +5535,8 @@
             "type": "Normal",
             "category": "Físico",
             "power": 70,
-            "accuracy": 100,
-            "pp": 20,
-            "machine": "TM109"
+            "machine": "TM109",
+            "cooldown": 7
           },
           {
             "name": "Iron Defense",
@@ -5546,9 +5544,8 @@
             "type": "Aço",
             "category": "Status",
             "power": "—",
-            "accuracy": "—",
-            "pp": 15,
-            "machine": "TM80"
+            "machine": "TM080",
+            "cooldown": 9
           }
         ],
         "tr": [],
@@ -5556,7 +5553,7 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições. Legends: Z-A utiliza suas próprias mecânicas e propriedades de golpes; dados de potência e recarga específicos pendentes. Locais de encontro confirmados; propriedades de combate em tempo real ainda precisam de conferência específica.",
+      "learnset_notes": "Golpes de Legends: Z-A com potência e recarga em segundos próprias da edição; níveis de golpes Plus informados para aprendizado por nível e evolução. Localizações registradas sem estimativa de nível ou frequência.",
       "last_review": "30/11/2026"
     }
   },
@@ -6080,7 +6077,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente.",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão. Morfologia e pegadas verificadas nos sprites originais de Emerald; classificação corporal PokeAPI; títulos de mangá revistos nos capítulos PS002, PS091, PS102 e PS037. Quality Gate estrutural não equivale a revisão factual completa. Revisão adicional: descrição por edição, experiência base, amizade, EVs, locais de Legends: Z-A, ampliação de aparições e jogos derivados. Sprite da pegada conferido pixel a pixel na fonte Emerald: Kakuna 0 pixels de desenho; Beedrill 16 pixels de desenho, convertido com fundo transparente. Golpes de Legends: Z-A revisados com recarga, potência e níveis Plus; PP e precisão das batalhas tradicionais removidos exclusivamente nessa edição.",
     "sources": [
       "https://pokemondb.net/pokedex/kakuna",
       "https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)",
@@ -6094,7 +6091,7 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_animated_series_episodes"
     ],
     "pending_verification": [
-      "Revisar individualmente todos os golpes históricos, propriedades específicas de Z-A, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
+      "Revisar individualmente todos os golpes históricos, sprites por versão, locais de encontro e entradas exclusivas de versões japonesas; dados anteriores parcialmente preservados.",
       "Completar inventário de anime, filmes, animações e mangás (incluindo aparições recorrentes), títulos localizados oficiais PT-BR e jogos derivados que ainda não constem.",
       "Preparar candidatos de capturas/ícones reais e aprovar no Assistente v1.9 depois de integração autorizada; conferir renderização e registry."
     ],
