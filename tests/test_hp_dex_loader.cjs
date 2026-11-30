@@ -70,7 +70,7 @@ test('registro de navegação consulta sem cache, recupera falhas e preserva lin
   assert.equal(state.links[13],'https://dex.heypikachu.com/weedle');
   assert.equal(calls.length,2);
   assert.equal(calls[0].options.cache,'no-store');
-  assert.match(calls[0].url,/\\?v=\\d+$/);
+  assert.match(calls[0].url,/\?v=\d+$/);
   queue = [{ok:true,json:async()=>({schema:1,pokemon:{12:{name:'Butterfree',published:true,url:'https://dex.heypikachu.com/butterfree'}}})}];
   await state.refresh();
   assert.equal(state.links[13],'https://dex.heypikachu.com/weedle');
