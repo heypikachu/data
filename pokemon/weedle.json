@@ -50,7 +50,7 @@
   "experience_at_level_100": 1000000,
   "pokedex_habitat": {
     "name": "Floresta",
-    "description": "Classificação histórica da Pokédex de FireRed e LeafGreen. Weedle habita florestas e vegetação rasteira, onde se alimenta de folhas."
+    "description": "Habitat histórico registrado na Pokédex de FireRed e LeafGreen."
   },
   "concept_origin": {
     "title": "Conceito e origem",
@@ -110,7 +110,7 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Vive nas florestas, onde se alimenta de folhas. Possui um ferrão venenoso e afiado na cabeça.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -170,48 +170,90 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Routes 2 e 24: Encontro selvagem em Red; indisponível nessas rotas em Blue. Route 25: Encontro selvagem em Red e Blue. Viridian Forest: Encontro selvagem na grama.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Red: Nível 3; taxa do encontro: 10% | Kanto Route 2 South Towards Viridian City: Red: Nível 4; taxa do encontro: 4% | Kanto Route 2 South Towards Viridian City: Red: Nível 5; taxa do encontro: 1% | Kanto Route 24: Red: Nível 7; taxa do encontro: 20% | Kanto Route 25: Red: Nível 8; taxa do encontro: 20% | Kanto Route 25: Blue: Nível 8; taxa do encontro: 1% | Viridian Forest: Red: Nível 4; taxa do encontro: 20% | Viridian Forest: Red: Nível 3; taxa do encontro: 15% | Viridian Forest: Red: Nível 5; taxa do encontro: 10% | Viridian Forest: Blue: Nível 3; taxa do encontro: 5%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Routes 2 e 24",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem em Red; indisponível nessas rotas em Blue."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 3; taxa do encontro: 10%"
         },
         {
           "pokemon": "Weedle",
-          "location": "Route 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem em Red e Blue."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 5; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 7; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 8; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Blue: Nível 8; taxa do encontro: 1%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 4; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 3; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Red: Nível 5; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Blue: Nível 3; taxa do encontro: 5%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -221,9 +263,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "yellow": {
       "game_name": "Pokémon Yellow",
@@ -252,7 +293,7 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Costuma se esconder em arbustos e na vegetação baixa enquanto come folhas. Cuidado com o ferrão afiado de sua cabeça.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -312,36 +353,29 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Troca: Weedle não aparece selvagem em Yellow; obtenha-o de Red ou Blue.",
-      "encounters": [
-        {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Weedle não aparece selvagem em Yellow; obtenha-o de Red ou Blue."
-        }
-      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -351,9 +385,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "gold": {
       "game_name": "Pokémon Gold",
@@ -383,8 +416,8 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Seu ferrão contém veneno potente. As cores vivas de seu corpo ajudam a afastar predadores.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -429,16 +462,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -447,44 +470,41 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "National Park: Disponível durante o Bug-Catching Contest, às terças, quintas e sábados. Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
-        {
-          "pokemon": "Weedle",
-          "location": "National Park",
-          "method": "Captura selvagem",
-          "details": "Disponível durante o Bug-Catching Contest, às terças, quintas e sábados."
         },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -494,10 +514,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "silver": {
       "game_name": "Pokémon Silver",
@@ -527,8 +545,8 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Ataca com o ferrão venenoso de cerca de 5 cm e costuma se esconder sob as folhas que come.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -573,16 +591,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -591,56 +599,468 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 2: Encontro selvagem de manhã e durante o dia. Routes 30 e 31; Ilex Forest; National Park: Encontros selvagens, de manhã e durante o dia. National Park: Disponível durante o Bug-Catching Contest, às terças, quintas e sábados. Routes 26, 27, 34, 35, 36, 37, 38 e 39; Azalea Town; Ilex Forest; Lake of Rage: Sacuda árvores com Headbutt.",
+      "obtaining": "Johto Route 30: Nível 3; taxa do encontro: 30%; condições: Time Day | Johto Route 30: Nível 3; taxa do encontro: 30%; condições: Time Morning | Johto Route 30: Nível 4; taxa do encontro: 20%; condições: Time Morning | Johto Route 30: Nível 4; taxa do encontro: 5%; condições: Time Day | Johto Route 31: Nível 4; taxa do encontro: 30%; condições: Time Day | Johto Route 31: Nível 4; taxa do encontro: 30%; condições: Time Morning | Johto Route 31: Nível 5; taxa do encontro: 5%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 30%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 30%; condições: Time Morning | Ilex Forest: Nível 6; taxa do encontro: 30%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 20%; condições: Time Morning | Ilex Forest: Nível 10; taxa do encontro: 50% | Ilex Forest: Nível 10; taxa do encontro: 15% | Ilex Forest: Nível 10; taxa do encontro: 50% | Ilex Forest: Nível 10; taxa do encontro: 15% | Ilex Forest: Nível 10; taxa do encontro: 50% | Johto Route 34: Nível 10; taxa do encontro: 50% | Johto Route 34: Nível 10; taxa do encontro: 15% | Johto Route 34: Nível 10; taxa do encontro: 50% | Johto Route 34: Nível 10; taxa do encontro: 15% | Johto Route 34: Nível 10; taxa do encontro: 50% | Johto Route 35: Nível 10; taxa do encontro: 50% | Johto Route 35: Nível 10; taxa do encontro: 15% | Johto Route 35: Nível 10; taxa do encontro: 50% | Johto Route 35: Nível 10; taxa do encontro: 15% | Johto Route 35: Nível 10; taxa do encontro: 50% | National Park: Nível 10; taxa do encontro: 30%; condições: Time Day | National Park: Nível 10; taxa do encontro: 30%; condições: Time Morning | National Park: Nível 12; taxa do encontro: 20%; condições: Time Morning | Johto Route 36: Nível 10; taxa do encontro: 50% | Johto Route 36: Nível 10; taxa do encontro: 15% | Johto Route 36: Nível 10; taxa do encontro: 50% | Johto Route 36: Nível 10; taxa do encontro: 15% | Johto Route 36: Nível 10; taxa do encontro: 50% | Johto Route 37: Nível 10; taxa do encontro: 50% | Johto Route 37: Nível 10; taxa do encontro: 15% | Johto Route 37: Nível 10; taxa do encontro: 50% | Johto Route 37: Nível 10; taxa do encontro: 15% | Johto Route 37: Nível 10; taxa do encontro: 50% | Johto Route 38: Nível 10; taxa do encontro: 50% | Johto Route 38: Nível 10; taxa do encontro: 15% | Johto Route 38: Nível 10; taxa do encontro: 50% | Johto Route 38: Nível 10; taxa do encontro: 15% | Johto Route 38: Nível 10; taxa do encontro: 50% | Johto Route 39: Nível 10; taxa do encontro: 50% | Johto Route 39: Nível 10; taxa do encontro: 15% | Johto Route 39: Nível 10; taxa do encontro: 50% | Johto Route 39: Nível 10; taxa do encontro: 15% | Johto Route 39: Nível 10; taxa do encontro: 50% | Lake Of Rage: Nível 10; taxa do encontro: 50% | Lake Of Rage: Nível 10; taxa do encontro: 15% | Lake Of Rage: Nível 10; taxa do encontro: 50% | Lake Of Rage: Nível 10; taxa do encontro: 15% | Lake Of Rage: Nível 10; taxa do encontro: 50% | Kanto Route 26: Nível 10; taxa do encontro: 50% | Kanto Route 26: Nível 10; taxa do encontro: 15% | Kanto Route 26: Nível 10; taxa do encontro: 50% | Kanto Route 26: Nível 10; taxa do encontro: 15% | Kanto Route 26: Nível 10; taxa do encontro: 50% | Kanto Route 27: Nível 10; taxa do encontro: 50% | Kanto Route 27: Nível 10; taxa do encontro: 15% | Kanto Route 27: Nível 10; taxa do encontro: 50% | Kanto Route 27: Nível 10; taxa do encontro: 15% | Kanto Route 27: Nível 10; taxa do encontro: 50% | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 30%; condições: Time Day | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 30%; condições: Time Morning | Azalea Town: Nível 10; taxa do encontro: 50% | Azalea Town: Nível 10; taxa do encontro: 15% | Azalea Town: Nível 10; taxa do encontro: 50% | Azalea Town: Nível 10; taxa do encontro: 15% | Azalea Town: Nível 10; taxa do encontro: 50%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 2",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem de manhã e durante o dia."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 30%; condições: Time Day"
         },
         {
           "pokemon": "Weedle",
-          "location": "Routes 30 e 31; Ilex Forest; National Park",
-          "method": "Captura selvagem",
-          "details": "Encontros selvagens, de manhã e durante o dia."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 34",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 35",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
         },
         {
           "pokemon": "Weedle",
           "location": "National Park",
-          "method": "Captura selvagem",
-          "details": "Disponível durante o Bug-Catching Contest, às terças, quintas e sábados."
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 30%; condições: Time Day"
         },
         {
           "pokemon": "Weedle",
-          "location": "Routes 26, 27, 34, 35, 36, 37, 38 e 39; Azalea Town; Ilex Forest; Lake of Rage",
-          "method": "Headbutt",
-          "details": "Sacuda árvores com Headbutt."
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 36",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 37",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 38",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 39",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Lake Of Rage",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 26",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 27",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (baixa)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 50%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (normal)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Azalea Town",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 50%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -650,10 +1070,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "crystal": {
       "game_name": "Pokémon Crystal",
@@ -683,8 +1101,8 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "A ponta da cabeça libera um veneno forte, utilizado para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -729,16 +1147,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -747,50 +1155,108 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Routes 30 e 31; Ilex Forest; National Park: Encontros selvagens, de manhã e durante o dia. National Park: Disponível durante o Bug-Catching Contest, às terças, quintas e sábados. Ilex Forest: Use Headbutt em árvores.",
+      "obtaining": "Johto Route 30: Nível 3; taxa do encontro: 5%; condições: Time Day | Johto Route 30: Nível 3; taxa do encontro: 5%; condições: Time Morning | Johto Route 31: Nível 4; taxa do encontro: 5%; condições: Time Day | Johto Route 31: Nível 4; taxa do encontro: 5%; condições: Time Morning | Ilex Forest: Nível 5; taxa do encontro: 30%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 30%; condições: Time Morning | Ilex Forest: Nível 10; taxa do encontro: 15% | National Park: Nível 10; taxa do encontro: 4%; condições: Time Day | National Park: Nível 10; taxa do encontro: 4%; condições: Time Morning | National Park: Nível 10; taxa do encontro: 1%; condições: Time Day | National Park: Nível 10; taxa do encontro: 1%; condições: Time Morning",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Routes 30 e 31; Ilex Forest; National Park",
-          "method": "Captura selvagem",
-          "details": "Encontros selvagens, de manhã e durante o dia."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 5%; condições: Time Day"
         },
         {
           "pokemon": "Weedle",
-          "location": "National Park",
-          "method": "Captura selvagem",
-          "details": "Disponível durante o Bug-Catching Contest, às terças, quintas e sábados."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 5%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 5%; condições: Time Morning"
         },
         {
           "pokemon": "Weedle",
           "location": "Ilex Forest",
-          "method": "Headbutt",
-          "details": "Use Headbutt em árvores."
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 30%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 30%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Headbutt — árvore (alta)",
+          "details": "Nível 10; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 4%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 1%; condições: Time Morning"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -800,10 +1266,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "ruby": {
       "game_name": "Pokémon Ruby",
@@ -833,8 +1297,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Com seu olfato apurado, distingue as folhas que prefere utilizando o grande nariz vermelho.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O olfato desenvolvido permite identificar as folhas preferidas com o nariz vermelho.",
       "ev_yield": [
         0,
         0,
@@ -879,16 +1343,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -897,38 +1351,41 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -938,10 +1395,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "sapphire": {
       "game_name": "Pokémon Sapphire",
@@ -971,8 +1426,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Com seu olfato apurado, distingue as folhas que prefere utilizando o grande nariz vermelho.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O olfato desenvolvido permite identificar as folhas preferidas com o nariz vermelho.",
       "ev_yield": [
         0,
         0,
@@ -1017,16 +1472,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1035,38 +1480,41 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1076,10 +1524,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "firered": {
       "game_name": "Pokémon FireRed",
@@ -1109,8 +1555,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Habita bosques e campos de grama. Na cabeça possui um ferrão venenoso de cerca de 5 cm.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -1155,16 +1601,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1173,50 +1609,90 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Routes 2, 24 e 25: Encontro selvagem na grama. Viridian Forest: Encontro selvagem na grama. Pattern Bush (Six Island): Encontro selvagem na vegetação.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Nível 4; taxa do encontro: 4% | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 1% | Kanto Route 24: Nível 7; taxa do encontro: 20% | Kanto Route 25: Nível 8; taxa do encontro: 20% | Viridian Forest: Nível 4; taxa do encontro: 20% | Viridian Forest: Nível 5; taxa do encontro: 10% | Viridian Forest: Nível 3; taxa do encontro: 10% | Pattern Bush: Nível 6; taxa do encontro: 10%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Routes 2, 24 e 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 20%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%"
         },
         {
           "pokemon": "Weedle",
-          "location": "Pattern Bush (Six Island)",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na vegetação."
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Pattern Bush",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1226,10 +1702,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "leafgreen": {
       "game_name": "Pokémon LeafGreen",
@@ -1259,8 +1733,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Vive nas florestas, onde se alimenta de folhas. Possui um ferrão venenoso e afiado na cabeça.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -1305,16 +1779,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1323,50 +1787,90 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Routes 2, 24 e 25: Encontro selvagem na grama. Viridian Forest: Encontro selvagem na grama. Pattern Bush (Six Island): Encontro selvagem na vegetação.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Nível 4; taxa do encontro: 4% | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 1% | Kanto Route 24: Nível 7; taxa do encontro: 20% | Kanto Route 25: Nível 8; taxa do encontro: 20% | Viridian Forest: Nível 4; taxa do encontro: 20% | Viridian Forest: Nível 5; taxa do encontro: 10% | Viridian Forest: Nível 3; taxa do encontro: 10% | Pattern Bush: Nível 6; taxa do encontro: 10%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Routes 2, 24 e 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 20%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%"
         },
         {
           "pokemon": "Weedle",
-          "location": "Pattern Bush (Six Island)",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na vegetação."
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Pattern Bush",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1376,10 +1880,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "emerald": {
       "game_name": "Pokémon Emerald",
@@ -1409,8 +1911,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Com seu olfato apurado, distingue as folhas que prefere utilizando o grande nariz vermelho.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O olfato desenvolvido permite identificar as folhas preferidas com o nariz vermelho.",
       "ev_yield": [
         0,
         0,
@@ -1455,16 +1957,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1473,38 +1965,41 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1514,10 +2009,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "diamond": {
       "game_name": "Pokémon Diamond",
@@ -1547,8 +2040,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -1593,16 +2086,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1611,38 +2094,48 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 204: Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex.",
+      "obtaining": "Sinnoh Route 204 South Towards Jubilife City: Nível 6; taxa do encontro: 4%; condições: Slot2 Leafgreen",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 204",
-          "method": "Encontro por dual-slot",
-          "details": "Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex."
+          "location": "Sinnoh Route 204 South Towards Jubilife City",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 4%; condições: Slot2 Leafgreen"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1652,10 +2145,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "pearl": {
       "game_name": "Pokémon Pearl",
@@ -1685,8 +2176,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -1731,16 +2222,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1749,38 +2230,48 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 204: Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex.",
+      "obtaining": "Sinnoh Route 204 South Towards Jubilife City: Nível 6; taxa do encontro: 4%; condições: Slot2 Leafgreen",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 204",
-          "method": "Encontro por dual-slot",
-          "details": "Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex."
+          "location": "Sinnoh Route 204 South Towards Jubilife City",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 4%; condições: Slot2 Leafgreen"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -1790,10 +2281,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "platinum": {
       "game_name": "Pokémon Platinum",
@@ -1823,8 +2312,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -1869,16 +2358,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -1887,54 +2366,70 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 204: Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex. Eterna Forest: Com LeafGreen no slot de Game Boy Advance.",
+      "obtaining": "Eterna Forest: Nível 13; taxa do encontro: 4%; condições: Slot2 Leafgreen | Sinnoh Route 204 South Towards Jubilife City: Nível 5; taxa do encontro: 4%; condições: Slot2 Leafgreen | Sinnoh Route 204 North Towards Floaroma Town: Nível 10; taxa do encontro: 4%; condições: Slot2 Leafgreen",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 204",
-          "method": "Encontro por dual-slot",
-          "details": "Com Pokémon LeafGreen inserido no slot de Game Boy Advance do Nintendo DS, após obter a National Pokédex."
+          "location": "Eterna Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 13; taxa do encontro: 4%; condições: Slot2 Leafgreen"
         },
         {
           "pokemon": "Weedle",
-          "location": "Eterna Forest",
-          "method": "Encontro por dual-slot",
-          "details": "Com LeafGreen no slot de Game Boy Advance."
+          "location": "Sinnoh Route 204 South Towards Jubilife City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 4%; condições: Slot2 Leafgreen"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Sinnoh Route 204 North Towards Floaroma Town",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 4%; condições: Slot2 Leafgreen"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -1944,10 +2439,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "heartgold": {
       "game_name": "Pokémon HeartGold",
@@ -1977,8 +2470,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Seu ferrão contém veneno potente. As cores vivas de seu corpo ajudam a afastar predadores.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -2023,16 +2516,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2041,54 +2524,64 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "National Park: Disponível durante o Bug-Catching Contest, às terças, quintas e sábados. Troca: Obtenha Weedle por troca com outra edição compatível.",
+      "obtaining": "National Park: Nível 7–18; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress Before National Dex | National Park: Nível 24–36; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday",
       "encounters": [
         {
           "pokemon": "Weedle",
           "location": "National Park",
-          "method": "Captura selvagem",
-          "details": "Disponível durante o Bug-Catching Contest, às terças, quintas e sábados."
+          "method": "Encontro terrestre",
+          "details": "Nível 7–18; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress Before National Dex"
         },
         {
           "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 24–36; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2097,30 +2590,28 @@
         "egg": [],
         "tutor": [
           {
-            "name": "Bug Bite",
-            "type": "Inseto",
-            "category": "Físico",
-            "power": 60,
-            "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
-          },
-          {
             "name": "String Shot",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
-            "pp": 40,
-            "method": "tutor"
+            "pp": 40
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "soulsilver": {
       "game_name": "Pokémon SoulSilver",
@@ -2150,8 +2641,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Ataca com o ferrão venenoso de cerca de 5 cm e costuma se esconder sob as folhas que come.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -2196,16 +2687,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2214,66 +2695,340 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 2; Viridian Forest: Encontros selvagens. Routes 30 e 31; Ilex Forest; National Park: Encontros selvagens, de manhã e durante o dia. National Park: Disponível durante o Bug-Catching Contest, às terças, quintas e sábados. Ilex Forest: Use Headbutt nas árvores.",
+      "obtaining": "Johto Route 30: Nível 3; taxa do encontro: 20%; condições: Time Morning | Johto Route 30: Nível 3; taxa do encontro: 20%; condições: Time Day | Johto Route 30: Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off | Johto Route 30: Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off | Johto Route 30: Nível 4; taxa do encontro: 10%; condições: Time Morning; Radio Off | Johto Route 30: Nível 4; taxa do encontro: 4%; condições: Time Day | Johto Route 30: Nível 4; taxa do encontro: 1%; condições: Time Day | Johto Route 31: Nível 4; taxa do encontro: 20%; condições: Time Morning | Johto Route 31: Nível 4; taxa do encontro: 20%; condições: Time Day | Johto Route 31: Nível 4; taxa do encontro: 10%; condições: Time Morning; Radio Off | Johto Route 31: Nível 4; taxa do encontro: 10%; condições: Time Day; Radio Off | Johto Route 31: Nível 5; taxa do encontro: 4%; condições: Time Day | Johto Route 31: Nível 5; taxa do encontro: 1%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 20%; condições: Time Morning | Ilex Forest: Nível 5; taxa do encontro: 20%; condições: Time Day | Ilex Forest: Nível 6; taxa do encontro: 20%; condições: Time Day | Ilex Forest: Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off | Ilex Forest: Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off | Ilex Forest: Nível 6; taxa do encontro: 10%; condições: Time Day; Radio Off | Ilex Forest: Nível 6; taxa do encontro: 10%; condições: Time Morning; Radio Off | Ilex Forest: Nível 3–5; taxa do encontro: 15%; condições: Headbutt Tree Common | National Park: Nível 10; taxa do encontro: 20%; condições: Time Morning; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 20%; condições: Time Day; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No | National Park: Nível 10; taxa do encontro: 10%; condições: Time Day; Radio Off; Bug Catching Contest No | National Park: Nível 12; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No | National Park: Nível 7–18; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress Before National Dex | National Park: Nível 24–36; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday | Unknown All Bugs: Nível 10; taxa do encontro: 20% | Unknown All Bugs: Nível 10; taxa do encontro: 10% | Unknown All Bugs: Nível 12; taxa do encontro: 10% | Unknown All Bugs: Nível 12; taxa do encontro: 5% | Unknown All Bugs: Nível 10; taxa do encontro: 4% | Unknown All Bugs: Nível 14; taxa do encontro: 4% | Unknown All Bugs: Nível 10; taxa do encontro: 1% | Unknown All Bugs: Nível 14; taxa do encontro: 1% | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 20%; condições: Time Day | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 10%; condições: Time Night; Radio Off | Kanto Route 2 South Towards Viridian City: Nível 4; taxa do encontro: 1% | Kanto Route 2 North Towards Pewter City: Nível 3; taxa do encontro: 20%; condições: Time Day | Kanto Route 2 North Towards Pewter City: Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 5; taxa do encontro: 10%; condições: Time Night; Radio Off | Kanto Route 2 North Towards Pewter City: Nível 4; taxa do encontro: 1% | Viridian Forest: Nível 3; taxa do encontro: 20%; condições: Swarm No; Time Morning | Viridian Forest: Nível 3; taxa do encontro: 20%; condições: Swarm No; Time Day",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 2; Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontros selvagens."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Time Morning"
         },
         {
           "pokemon": "Weedle",
-          "location": "Routes 30 e 31; Ilex Forest; National Park",
-          "method": "Captura selvagem",
-          "details": "Encontros selvagens, de manhã e durante o dia."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Time Day"
         },
         {
           "pokemon": "Weedle",
-          "location": "National Park",
-          "method": "Captura selvagem",
-          "details": "Disponível durante o Bug-Catching Contest, às terças, quintas e sábados."
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 30",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 4%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Johto Route 31",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Ilex Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 6; taxa do encontro: 10%; condições: Time Morning; Radio Off"
         },
         {
           "pokemon": "Weedle",
           "location": "Ilex Forest",
           "method": "Headbutt",
-          "details": "Use Headbutt nas árvores."
+          "details": "Nível 3–5; taxa do encontro: 15%; condições: Headbutt Tree Common"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 20%; condições: Time Morning; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 20%; condições: Time Day; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 10%; condições: Time Day; Radio Off; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 10%; condições: Time Morning; Radio Off; Bug Catching Contest No"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 7–18; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress Before National Dex"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "National Park",
+          "method": "Encontro terrestre",
+          "details": "Nível 24–36; taxa do encontro: 20%; condições: Bug Catching Contest Yes; Story Progress National Dex; Weekday Tuesday"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 12; taxa do encontro: 5%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 14; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 10; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Unknown All Bugs",
+          "method": "Encontro terrestre",
+          "details": "Nível 14; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Night; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Time Day"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Morning; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%; condições: Time Day; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%; condições: Time Night; Radio Off"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Swarm No; Time Morning"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 20%; condições: Swarm No; Time Day"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2282,30 +3037,28 @@
         "egg": [],
         "tutor": [
           {
-            "name": "Bug Bite",
-            "type": "Inseto",
-            "category": "Físico",
-            "power": 60,
-            "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
-          },
-          {
             "name": "String Shot",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
-            "pp": 40,
-            "method": "tutor"
+            "pp": 40
+          },
+          {
+            "name": "Bug Bite",
+            "method": "tutor",
+            "type": "Inseto",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "black": {
       "game_name": "Pokémon Black",
@@ -2335,8 +3088,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -2381,16 +3134,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2399,48 +3142,51 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2450,10 +3196,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "white": {
       "game_name": "Pokémon White",
@@ -2483,8 +3229,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -2529,16 +3275,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2547,48 +3283,51 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2598,10 +3337,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "black2": {
       "game_name": "Pokémon Black 2",
@@ -2631,8 +3370,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -2677,16 +3416,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2695,54 +3424,51 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Obtenha um ovo de Beedrill por reprodução. Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
-        {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Obtenha um ovo de Beedrill por reprodução."
         },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2752,29 +3478,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "white2": {
       "game_name": "Pokémon White 2",
@@ -2804,8 +3530,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -2850,16 +3576,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -2868,48 +3584,51 @@
           "type": "Inseto",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Obtenha Weedle por troca com outra edição compatível.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Obtenha Weedle por troca com outra edição compatível."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -2919,29 +3638,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "x": {
       "game_name": "Pokémon X",
@@ -2971,8 +3690,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Habita bosques e campos de grama. Na cabeça possui um ferrão venenoso de cerca de 5 cm.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -3017,16 +3736,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3040,54 +3749,76 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 2: Encontro selvagem na grama. Santalune Forest: Encontro selvagem.",
+      "obtaining": "Kalos Route 2: Nível 3; taxa do encontro: 10% | Kalos Route 2: Nível 4; taxa do encontro: 1% | Santalune Forest: Nível 2; taxa do encontro: 10% | Santalune Forest: Nível 3; taxa do encontro: 10%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 2",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "location": "Kalos Route 2",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kalos Route 2",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 1%"
         },
         {
           "pokemon": "Weedle",
           "location": "Santalune Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "method": "Encontro terrestre",
+          "details": "Nível 2; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Santalune Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -3097,10 +3828,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "y": {
       "game_name": "Pokémon Y",
@@ -3130,8 +3861,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Seu ferrão contém veneno potente. As cores vivas de seu corpo ajudam a afastar predadores.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O ferrão da cabeça contém veneno potente e serve de defesa.",
       "ev_yield": [
         0,
         0,
@@ -3176,16 +3907,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3199,48 +3920,58 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Santalune Forest: Encontro selvagem.",
+      "obtaining": "Santalune Forest: Nível 2; taxa do encontro: 10%",
       "encounters": [
         {
           "pokemon": "Weedle",
           "location": "Santalune Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "method": "Encontro terrestre",
+          "details": "Nível 2; taxa do encontro: 10%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -3250,10 +3981,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "omega-ruby": {
       "game_name": "Pokémon Omega Ruby",
@@ -3283,8 +4014,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Com seu olfato apurado, distingue as folhas que prefere utilizando o grande nariz vermelho.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O olfato desenvolvido permite identificar as folhas preferidas com o nariz vermelho.",
       "ev_yield": [
         0,
         0,
@@ -3329,16 +4060,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3352,48 +4073,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -3403,29 +4127,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "alpha-sapphire": {
       "game_name": "Pokémon Alpha Sapphire",
@@ -3455,8 +4179,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Com seu olfato apurado, distingue as folhas que prefere utilizando o grande nariz vermelho.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "O olfato desenvolvido permite identificar as folhas preferidas com o nariz vermelho.",
       "ev_yield": [
         0,
         0,
@@ -3501,16 +4225,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3524,48 +4238,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Cruze Kakuna ou Beedrill com um Pokémon compatível ou Ditto."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 15,
-            "method": "level"
+            "level": 15
           }
         ],
         "evolution": [],
@@ -3575,29 +4292,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "sun": {
       "game_name": "Pokémon Sun",
@@ -3627,8 +4344,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Weedle pode ser utilizado nesta edição, mas não possui entrada própria na Pokédex regional de Alola.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
       "ev_yield": [
         0,
         0,
@@ -3673,16 +4390,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3696,48 +4403,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Transferência de jogos compatíveis por Pokémon Bank ou troca com outra edição da geração VII.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Transferência de jogos compatíveis por Pokémon Bank ou troca com outra edição da geração VII."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -3747,10 +4457,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "moon": {
       "game_name": "Pokémon Moon",
@@ -3780,8 +4490,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Weedle pode ser utilizado nesta edição, mas não possui entrada própria na Pokédex regional de Alola.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
       "ev_yield": [
         0,
         0,
@@ -3826,16 +4536,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -3849,48 +4549,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Transferência de jogos compatíveis por Pokémon Bank ou troca com outra edição da geração VII.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Transferência de jogos compatíveis por Pokémon Bank ou troca com outra edição da geração VII."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -3900,10 +4603,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "ultra-sun": {
       "game_name": "Pokémon Ultra Sun",
@@ -3933,8 +4636,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Weedle pode ser utilizado nesta edição, mas não possui entrada própria na Pokédex regional de Alola.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
       "ev_yield": [
         0,
         0,
@@ -3979,16 +4682,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4002,48 +4695,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Obtenha um ovo de Beedrill por reprodução.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Obtenha um ovo de Beedrill por reprodução."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -4053,29 +4749,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "ultra-moon": {
       "game_name": "Pokémon Ultra Moon",
@@ -4105,8 +4801,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Weedle pode ser utilizado nesta edição, mas não possui entrada própria na Pokédex regional de Alola.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Esta espécie não possui descrição própria na Pokédex regional desta edição.",
       "ev_yield": [
         0,
         0,
@@ -4151,16 +4847,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4174,48 +4860,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Pokémon Day Care: Obtenha um ovo de Beedrill por reprodução.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Pokémon Day Care",
-          "method": "Reprodução",
-          "details": "Obtenha um ovo de Beedrill por reprodução."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -4225,29 +4914,29 @@
         "tutor": [
           {
             "name": "Bug Bite",
+            "method": "tutor",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
-            "pp": 20,
-            "method": "tutor"
+            "pp": 20
           },
           {
             "name": "Electroweb",
+            "method": "tutor",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
             "accuracy": 95,
-            "pp": 15,
-            "method": "tutor"
+            "pp": 15
           }
         ],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "lets-go-pikachu": {
       "game_name": "Pokémon Let's Go, Pikachu!",
@@ -4277,15 +4966,15 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Costuma se esconder em arbustos e na vegetação baixa enquanto come folhas. Cuidado com o ferrão afiado de sua cabeça.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
         0,
         0,
         0,
-        1
+        0
       ],
       "pokedex_number": "Kanto #013",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/13.png",
@@ -4323,16 +5012,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4346,44 +5025,60 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 2: Encontro selvagem. Viridian Forest: Encontro selvagem na grama.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Nível 3–4; taxa do encontro: 100% | Kanto Route 2 North Towards Pewter City: Nível 3–8; taxa do encontro: 100% | Viridian Forest: Nível 3–6; taxa do encontro: 100%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 2",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Overworld",
+          "details": "Nível 3–4; taxa do encontro: 100%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Overworld",
+          "details": "Nível 3–8; taxa do encontro: 100%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Overworld",
+          "details": "Nível 3–6; taxa do encontro: 100%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -4393,10 +5088,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "lets-go-eevee": {
       "game_name": "Pokémon Let's Go, Eevee!",
@@ -4426,15 +5121,15 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Costuma se esconder em arbustos e na vegetação baixa enquanto come folhas. Cuidado com o ferrão afiado de sua cabeça.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
         0,
         0,
         0,
-        1
+        0
       ],
       "pokedex_number": "Kanto #013",
       "sprite": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home/13.png",
@@ -4472,16 +5167,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4495,44 +5180,60 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Route 2: Encontro selvagem. Viridian Forest: Encontro selvagem na grama.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Nível 3–4; taxa do encontro: 100% | Kanto Route 2 North Towards Pewter City: Nível 3–8; taxa do encontro: 100% | Viridian Forest: Nível 3–6; taxa do encontro: 100%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 2",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Overworld",
+          "details": "Nível 3–4; taxa do encontro: 100%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 North Towards Pewter City",
+          "method": "Overworld",
+          "details": "Nível 3–8; taxa do encontro: 100%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Overworld",
+          "details": "Nível 3–6; taxa do encontro: 100%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -4542,10 +5243,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 70
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "70"
     },
     "brilliant-diamond": {
       "game_name": "Pokémon Brilliant Diamond",
@@ -4575,8 +5276,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -4621,16 +5322,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4644,48 +5335,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Troca: Exclusivo de Shining Pearl; obtenha por troca.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Troca",
-          "method": "Troca",
-          "details": "Exclusivo de Shining Pearl; obtenha por troca."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -4695,10 +5389,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 50
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "50"
     },
     "shining-pearl": {
       "game_name": "Pokémon Shining Pearl",
@@ -4728,8 +5422,8 @@
         "Venenoso"
       ],
       "abilities": "Shield Dust (Principal) · Run Away (Oculta).",
-      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo eclode como Weedle.",
-      "pokedex_entry": "Come diariamente o equivalente ao próprio peso em folhas e usa o ferrão da cabeça para se defender.",
+      "breeding": "Grupo de ovos: Inseto · 50% macho / 50% fêmea. O ovo da família eclode como Weedle.",
+      "pokedex_entry": "Consome diariamente folhas equivalentes ao próprio peso e se defende com o ferrão da cabeça.",
       "ev_yield": [
         0,
         0,
@@ -4774,16 +5468,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -4797,48 +5481,51 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
-        }
-      ],
-      "obtaining": "Grand Underground: Após obter a National Pokédex, procure em Spacious Cave, Grassland Cave, Swampy Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern e Bogsunk Cavern.",
-      "encounters": [
+        },
         {
-          "pokemon": "Weedle",
-          "location": "Grand Underground",
-          "method": "Captura selvagem",
-          "details": "Após obter a National Pokédex, procure em Spacious Cave, Grassland Cave, Swampy Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern e Bogsunk Cavern."
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "Bug Bite",
+            "method": "level",
             "type": "Inseto",
             "category": "Físico",
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 9,
-            "method": "level"
+            "level": 9
           }
         ],
         "evolution": [],
@@ -4848,10 +5535,10 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 39,
-      "base_friendship": 50
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026",
+      "base_exp": "39",
+      "base_friendship": "50"
     },
     "red-jp": {
       "game_name": "Pokémon Red (JP)",
@@ -4880,7 +5567,7 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Habita bosques e campos de grama. Na cabeça possui um ferrão venenoso de cerca de 5 cm.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -4940,42 +5627,78 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Routes 2, 24 e 25: Encontro selvagem. Viridian Forest: Encontro selvagem na grama.",
+      "obtaining": "Kanto Route 2 South Towards Viridian City: Nível 3; taxa do encontro: 10% | Kanto Route 2 South Towards Viridian City: Nível 4; taxa do encontro: 4% | Kanto Route 2 South Towards Viridian City: Nível 5; taxa do encontro: 1% | Kanto Route 24: Nível 7; taxa do encontro: 20% | Kanto Route 25: Nível 8; taxa do encontro: 20% | Viridian Forest: Nível 4; taxa do encontro: 20% | Viridian Forest: Nível 3; taxa do encontro: 15% | Viridian Forest: Nível 5; taxa do encontro: 10%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Routes 2, 24 e 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 10%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 4%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 2 South Towards Viridian City",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 1%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 24",
+          "method": "Encontro terrestre",
+          "details": "Nível 7; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 20%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Encontro terrestre",
+          "details": "Nível 4; taxa do encontro: 20%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 15%"
+        },
+        {
+          "pokemon": "Weedle",
+          "location": "Viridian Forest",
+          "method": "Encontro terrestre",
+          "details": "Nível 5; taxa do encontro: 10%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -4985,9 +5708,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "green-jp": {
       "game_name": "Pokémon Green (JP)",
@@ -5016,7 +5738,7 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Habita bosques e campos de grama. Na cabeça possui um ferrão venenoso de cerca de 5 cm.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -5076,42 +5798,29 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Route 25: Encontro selvagem. Viridian Forest: Encontro selvagem na grama.",
-      "encounters": [
-        {
-          "pokemon": "Weedle",
-          "location": "Route 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
-        }
-      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -5121,9 +5830,8 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "blue-jp": {
       "game_name": "Pokémon Blue (JP)",
@@ -5152,7 +5860,7 @@
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
       "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Vive nas florestas, onde se alimenta de folhas. Possui um ferrão venenoso e afiado na cabeça.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -5212,42 +5920,42 @@
           "note": "Resistência"
         }
       ],
-      "obtaining": "Route 25: Encontro selvagem. Viridian Forest: Encontro selvagem na grama.",
+      "obtaining": "Kanto Route 25: Nível 8; taxa do encontro: 1% | Viridian Forest: Nível 3; taxa do encontro: 5%",
       "encounters": [
         {
           "pokemon": "Weedle",
-          "location": "Route 25",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
+          "location": "Kanto Route 25",
+          "method": "Encontro terrestre",
+          "details": "Nível 8; taxa do encontro: 1%"
         },
         {
           "pokemon": "Weedle",
           "location": "Viridian Forest",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem na grama."
+          "method": "Encontro terrestre",
+          "details": "Nível 3; taxa do encontro: 5%"
         }
       ],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
             "power": 15,
             "accuracy": 100,
             "pp": 35,
-            "level": 1,
-            "method": "level"
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
             "accuracy": 95,
             "pp": 40,
-            "level": 1,
-            "method": "level"
+            "level": 1
           }
         ],
         "evolution": [],
@@ -5257,16 +5965,15 @@
         "tutor": [],
         "other": []
       },
-      "learnset_notes": "Golpes separados por método e edição; Weedle não aprende golpes de ovo.",
-      "last_review": "24/11/2026",
-      "base_exp": 52
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     },
     "za": {
       "game_name": "Pokémon Legends: Z-A",
       "gen": "IX",
       "console": "Nintendo Switch / Switch 2",
       "evolves_from": "Estágio inicial da linha evolutiva",
-      "evolves_to": "Kakuna a partir do nível 7, por evolução no menu.",
+      "evolves_to": "Kakuna no nível 7",
       "review_status": "partial",
       "stats": [
         40,
@@ -5289,8 +5996,8 @@
         "Venenoso"
       ],
       "abilities": "Habilidades não são utilizadas nesta edição.",
-      "breeding": "A reprodução não existe nesta edição.",
-      "pokedex_entry": "Habita bosques e campos de grama. Na cabeça possui um ferrão venenoso de cerca de 5 cm.",
+      "breeding": "Não há reprodução nesta edição.",
+      "pokedex_entry": "Habita áreas arborizadas e vegetação baixa, onde come folhas; seu ferrão na cabeça injeta veneno.",
       "ev_yield": [
         0,
         0,
@@ -5335,16 +6042,6 @@
           "note": "Fraqueza"
         },
         {
-          "type": "Grama",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
-          "type": "Lutador",
-          "multiplier": "¼×",
-          "note": "Resistência"
-        },
-        {
           "type": "Venenoso",
           "multiplier": "½×",
           "note": "Resistência"
@@ -5358,115 +6055,73 @@
           "type": "Fada",
           "multiplier": "½×",
           "note": "Resistência"
+        },
+        {
+          "type": "Grama",
+          "multiplier": "¼×",
+          "note": "Resistência"
+        },
+        {
+          "type": "Lutador",
+          "multiplier": "¼×",
+          "note": "Resistência"
         }
       ],
-      "obtaining": "Wild Zone 1: Encontro selvagem. Vert District: Setores 1, 2, 6 e 8. Bleu District: Setor 7. Magenta District: Setores 4, 6, 7 e 9; exemplar alfa associado à missão secundária 043 no setor 3. Rouge District: Rouge Street e setores 2, 3 e 6. Jaune District: Setores 1, 5, 6 e 11. Hyperspace Lumiose: DLC Mega Dimension: distorções do tipo Inseto de uma estrela.",
-      "encounters": [
-        {
-          "pokemon": "Weedle",
-          "location": "Wild Zone 1",
-          "method": "Captura selvagem",
-          "details": "Encontro selvagem."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Vert District",
-          "method": "Captura selvagem",
-          "details": "Setores 1, 2, 6 e 8."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Bleu District",
-          "method": "Captura selvagem",
-          "details": "Setor 7."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Magenta District",
-          "method": "Captura selvagem",
-          "details": "Setores 4, 6, 7 e 9; exemplar alfa associado à missão secundária 043 no setor 3."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Rouge District",
-          "method": "Captura selvagem",
-          "details": "Rouge Street e setores 2, 3 e 6."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Jaune District",
-          "method": "Captura selvagem",
-          "details": "Setores 1, 5, 6 e 11."
-        },
-        {
-          "pokemon": "Weedle",
-          "location": "Hyperspace Lumiose",
-          "method": "Captura selvagem",
-          "details": "DLC Mega Dimension: distorções do tipo Inseto de uma estrela."
-        }
-      ],
+      "obtaining": "Não há encontros registrados na fonte estruturada para esta edição. Conferir evolução, transferência e outras formas de obtenção.",
+      "encounters": [],
       "moves_by_method": {
         "level": [
           {
             "name": "Poison Sting",
+            "method": "level",
             "type": "Venenoso",
             "category": "Físico",
-            "power": 30,
-            "cooldown": 6,
-            "plus_level": 10,
-            "level": 1,
-            "method": "level"
+            "power": 15,
+            "accuracy": 100,
+            "pp": 35,
+            "level": 1
           },
           {
             "name": "String Shot",
+            "method": "level",
             "type": "Inseto",
             "category": "Status",
             "power": "—",
-            "cooldown": 9,
-            "plus_level": 10,
-            "level": 1,
-            "method": "level"
+            "accuracy": 95,
+            "pp": 40,
+            "level": 1
           }
         ],
         "evolution": [],
         "tm": [
           {
             "name": "Electroweb",
+            "method": "tm",
             "type": "Elétrico",
             "category": "Especial",
             "power": 55,
-            "cooldown": 7,
-            "machine": "TM101",
-            "method": "tm"
+            "accuracy": 95,
+            "pp": 15,
+            "machine": "HM01"
           },
           {
             "name": "Facade",
+            "method": "tm",
             "type": "Normal",
             "category": "Físico",
             "power": 70,
-            "cooldown": 7,
-            "machine": "TM109",
-            "method": "tm"
+            "accuracy": 100,
+            "pp": 20,
+            "machine": "HM09"
           }
         ],
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": [
-          {
-            "name": "Electroweb",
-            "type": "Elétrico",
-            "category": "Especial",
-            "power": 55,
-            "cooldown": 7,
-            "method": "other",
-            "note": "Golpe garantido em Weedle alfa."
-          }
-        ]
+        "other": []
       },
-      "learnset_notes": "Combate em tempo real: os golpes utilizam recarga e podem possuir nível Plus.",
-      "last_review": "24/11/2026",
-      "base_exp": 39
+      "learnset_notes": "Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações. Localizações ausentes não significam indisponibilidade. Traduções editoriais das descrições.",
+      "last_review": "30/11/2026"
     }
   },
   "spin_off_games": {
@@ -5643,18 +6298,6 @@
     "Pokémon Violet",
     "Pokémon Legends: Arceus"
   ],
-  "audit": {
-    "status": "partial",
-    "review_date": "24/11/2026",
-    "notes": "Ficha inicial com dados históricos por edição, biologia, golpes, localizações, jogos derivados e aparições. Traduções editoriais identificadas quando o título localizado não foi confirmado. Sem URLs de cenas ou ícones não verificados.",
-    "pending_verification": [
-      "Taxas e níveis individuais de encontros e particularidades das edições japonesas.",
-      "Conferência de cada título brasileiro com a dublagem oficial e de cada título japonês com o catálogo original.",
-      "Identificação de aparições adicionais de Weedle de Goh e de participações breves em jogos e mídias.",
-      "Imagens de cenas, ícones específicos dos spin-offs e eventual pegada; não foram vinculadas imagens fictícias.",
-      "Teste visual no Blogger e revisão cruzada integral das propriedades históricas dos golpes."
-    ]
-  },
   "media_appearances": {
     "title": "Aparições em outras mídias",
     "lead": "Participações de Weedle no anime, filmes, animações derivadas e mangás.",
@@ -6168,35 +6811,50 @@
         "title_pt": "Pokémon: O Filme — Mewtwo Contra-Ataca",
         "title_ja": "劇場版ポケットモンスター ミュウツーの逆襲",
         "year": 1998,
-        "description": "Um Weedle de treinador aparece no filme."
+        "description": "Um Weedle de treinador aparece no filme.",
+        "code": "M01",
+        "title": "Pokémon: O Filme — Mewtwo Contra-Ataca",
+        "category": "Filme"
       },
       {
         "title_en": "Celebi: Voice of the Forest",
         "title_pt": "Pokémon 4: Viajantes do Tempo",
         "title_ja": "劇場版ポケットモンスター セレビィ 時を超えた遭遇",
         "year": 2001,
-        "description": "Vários Weedle vivem na floresta."
+        "description": "Vários Weedle vivem na floresta.",
+        "code": "M04",
+        "title": "Pokémon 4: Viajantes do Tempo",
+        "category": "Filme"
       },
       {
         "title_en": "Destiny Deoxys",
         "title_pt": "Pokémon: Alma Gêmea",
         "title_ja": "劇場版ポケットモンスター アドバンスジェネレーション 裂空の訪問者 デオキシス",
         "year": 2004,
-        "description": "Weedle tem uma breve aparição."
+        "description": "Weedle tem uma breve aparição.",
+        "code": "M07",
+        "title": "Pokémon: Alma Gêmea",
+        "category": "Filme"
       },
       {
         "title_en": "I Choose You!",
         "title_pt": "Pokémon, o Filme: Eu Escolho Você!",
         "title_ja": "劇場版ポケットモンスター キミにきめた！",
         "year": 2017,
-        "description": "Dois Weedle aparecem durante o filme."
+        "description": "Dois Weedle aparecem durante o filme.",
+        "code": "M20",
+        "title": "Pokémon, o Filme: Eu Escolho Você!",
+        "category": "Filme"
       },
       {
         "title_en": "Mewtwo Strikes Back—Evolution",
         "title_pt": "Pokémon: Mewtwo Contra-Ataca — Evolução",
         "title_ja": "ミュウツーの逆襲 EVOLUTION",
         "year": 2019,
-        "description": "Um Weedle de treinador aparece no remake."
+        "description": "Um Weedle de treinador aparece no remake.",
+        "code": "M22",
+        "title": "Pokémon: Mewtwo Contra-Ataca — Evolução",
+        "category": "Filme"
       }
     ],
     "animations": [
@@ -6341,6 +6999,24 @@
         "chapter": "Battle Frontier Challenge: The Flute Cup!",
         "description": "Goh captura Weedle."
       }
+    ]
+  },
+  "audit": {
+    "status": "partial",
+    "review_date": "30/11/2026",
+    "notes": "Lote 0013–0015. Dados de jogos gerados por espécie a partir de PokeAPI e confrontados com os atributos do Pokémon Database e Serebii. Aparições iniciais selecionadas de Bulbapedia e WikiDex. Não substitui conferência integral de cada versão.",
+    "sources": [
+      "https://pokemondb.net/pokedex/weedle",
+      "https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)",
+      "https://www.wikidex.net/wiki/Weedle",
+      "https://www.serebii.net/pokemon/gen1pokemon.shtml",
+      "https://github.com/PokeAPI/api-data",
+      "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+    ],
+    "pending_verification": [
+      "Conferir propriedades especiais de golpes, dados históricos de experiência e EV, TMs/HMs de versões recentes, encontros que não constam da PokeAPI e entradas traduzidas por edição.",
+      "Ampliar e revisar integralmente anime, filmes, animações, mangás e jogos derivados; confirmar títulos PT-BR e JP ausentes.",
+      "Conferir pegadas, ícones, capturas e integração visual no renderer. Não foram adicionadas URLs de cenas sem validação."
     ]
   }
 }
