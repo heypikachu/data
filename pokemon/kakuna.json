@@ -77,14 +77,6 @@
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/body/Body02.webp",
         "alt": "Ícone de formato corporal de Kakuna"
       }
-    },
-    "footprint": {
-      "label": "Pegada da Pokédex",
-      "slug": "footprint",
-      "name": "Sem pegada própria",
-      "status": "absent",
-      "description": "O sprite de pegada de Kakuna em Pokémon Emerald é inteiramente vazio, coerente com seu corpo em forma de pupa.",
-      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/kakuna/footprint.png"
     }
   },
   "records": {
