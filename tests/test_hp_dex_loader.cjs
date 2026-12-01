@@ -278,7 +278,7 @@ test('hero: apenas GIF moderno de Pokémon alado e largo recebe ampliação',()=
   assert.equal(aplicar(gif.replace('.gif','.png'),115,86,asas),false);
   assert.equal(aplicar(gif.replace('.gif','.webp'),115,86,asas),false);
   assert.equal(aplicar('https://example.com/other/home/17.gif',115,86,asas),false);
-  assert.match(ENGINE,/classList\.remove\('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif'\)/);
+  assert.match(ENGINE,/classList\.remove\('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif', 'hp-hero-wide-motion'\)/);
   assert.match(ENGINE,/classList\.toggle\('hp-hero-winged-gif', gifModernoAladoLargo/);
 });
 test('Pidgey e Pidgeotto usam pegadas H!P com transparência RGBA',()=>{
@@ -307,4 +307,67 @@ test('Pidgey e Pidgeotto usam pegadas H!P com transparência RGBA',()=>{
     }
     assert.equal(count,expectedPixels);
   }
+});
+
+
+test('hero: compensação adicional distingue WebP animado de tela quadrada, Pidgey e sprites estáticos',()=>{
+  const inicio=ENGINE.indexOf('  function gifModernoAladoLargo(');
+  const fim=ENGINE.indexOf('  function atualizarImagem(',inicio);
+  assert.ok(inicio>=0&&fim>inicio);
+  const helpers=vm.runInNewContext('(()=>{'+ENGINE.slice(inicio,fim)+'return {spriteModernoCandidato,spriteModernoLargoConhecido,proporcaoSilhuetaSprite,analisarSpriteModernoLargo};})()');
+  const base='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/';
+  const asas={body_shape:{official_category:'Asas',name:'Corpo alado'}};
+  const charizard={body_shape:{name:'Bípede ereto, com asas'}};
+  const za=base+'generation-ix/legends-za/';
+  for(const id of [17,18]) {
+    assert.equal(helpers.spriteModernoLargoConhecido(za+id+'.webp',512,512,asas),true);
+    assert.equal(helpers.spriteModernoLargoConhecido(za+'shiny/female/'+id+'.webp',512,512,asas),true);
+  }
+  assert.equal(helpers.spriteModernoLargoConhecido(za+'6.webp',512,512,charizard),true);
+  assert.equal(helpers.spriteModernoCandidato(za+'16.webp',asas),false);
+  assert.equal(helpers.spriteModernoCandidato(za+'shiny/16.webp',asas),false);
+  assert.equal(helpers.spriteModernoLargoConhecido(za+'16.webp',512,512,asas),false);
+  assert.equal(helpers.spriteModernoLargoConhecido(za+'17.png',512,512,asas),false);
+  assert.equal(helpers.spriteModernoLargoConhecido(base+'generation-v/black-white/animated/17.gif',115,86,asas),false);
+  assert.equal(helpers.spriteModernoLargoConhecido(base+'generation-vii/ultra-sun-ultra-moon/17.gif',115,86,asas),true);
+  assert.equal(helpers.spriteModernoLargoConhecido(base+'generation-vii/ultra-sun-ultra-moon/16.gif',115,86,asas),false);
+  assert.equal(helpers.spriteModernoLargoConhecido(base+'generation-viii/brilliant-diamond-shining-pearl/17.webp',512,512,asas),false);
+  const pixels=new Uint8ClampedArray(128*128*4);
+  for(let y=44;y<84;y++)for(let x=14;x<114;x++)pixels[(y*128+x)*4+3]=255;
+  assert.equal(helpers.proporcaoSilhuetaSprite(pixels,128,128),2.5);
+  assert.equal(helpers.proporcaoSilhuetaSprite(new Uint8ClampedArray(16),2,2),0);
+  assert.match(ENGINE,/img\.onload === carregamento && img\.currentSrc === url/);
+  const css=fs.readFileSync(path.join(__dirname,'..','hp-dex','hp-dex.css'),'utf8');
+  assert.match(css,/#hp-dex-app #charart\.hp-hero-wide-motion\s*\{\s*scale:\s*1\.10/);
+  assert.match(css,/@media \(max-width: 600px\)\s*\{\s*#hp-dex-app #charart\.hp-hero-wide-motion\s*\{\s*scale:\s*1\.06/);
+});
+
+test('hero: decodificação de WebP exige animação e duas silhuetas horizontais, com fallback seguro',async()=>{
+  const inicio=ENGINE.indexOf('  function gifModernoAladoLargo(');
+  const fim=ENGINE.indexOf('  function atualizarImagem(',inicio);
+  const url='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ix/legends-za/22.webp';
+  const asas={body_shape:{official_category:'Asas'}};
+  const analisar=async(total,largos)=>{
+    let indice=0,fechados=0,decoderFechado=false;
+    const pixels=new Uint8ClampedArray(128*128*4);
+    const ctx={drawImage(){pixels.fill(0);const largo=largos.includes(indice);for(let y=0;y<(largo?40:100);y++)for(let x=0;x<(largo?100:40);x++)pixels[(y*128+x)*4+3]=255;},getImageData(){return {data:pixels};}};
+    class Decoder{
+      static async isTypeSupported(){return true;}
+      constructor(){this.tracks={ready:Promise.resolve(),selectedTrack:{frameCount:total}};}
+      async decode({frameIndex}){indice=frameIndex;return {image:{displayWidth:128,displayHeight:128,close(){fechados++;}}};}
+      close(){decoderFechado=true;}
+    }
+    const executar=vm.runInNewContext('(()=>{'+ENGINE.slice(inicio,fim)+'return analisarSpriteModernoLargo;})()',{
+      ImageDecoder:Decoder,fetch:async()=>({ok:true,arrayBuffer:async()=>new ArrayBuffer(8)}),document:{createElement:()=>({getContext:()=>ctx})}
+    });
+    const result=await executar(url,asas);
+    assert.equal(decoderFechado,true);
+    if(total>1)assert.ok(fechados>=2);
+    return result;
+  };
+  assert.equal(await analisar(1,[0]),false);
+  assert.equal(await analisar(5,[0]),false);
+  assert.equal(await analisar(5,[0,3]),true);
+  const fallback=vm.runInNewContext('(()=>{'+ENGINE.slice(inicio,fim)+'return analisarSpriteModernoLargo;})()');
+  assert.equal(await fallback(url,asas),false);
 });

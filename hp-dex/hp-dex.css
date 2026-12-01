@@ -177,3 +177,14 @@
   max-height: min(430px, 94%);
   object-fit: contain;
 }
+
+/* Compensação extra apenas de animações largas já classificadas.
+   scale é independente do transform de enquadramento e do translate de idle. */
+#hp-dex-app #charart.hp-hero-wide-motion {
+  scale: 1.10;
+}
+@media (max-width: 600px) {
+  #hp-dex-app #charart.hp-hero-wide-motion {
+    scale: 1.06;
+  }
+}
