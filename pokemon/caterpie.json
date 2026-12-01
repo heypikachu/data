@@ -96,7 +96,9 @@
         "name": "F0010.png",
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0010.png",
         "alt": "Registro da pegada de Caterpie na Pokédex"
-      }
+      },
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/caterpie/footprint.png",
+      "status": "present"
     }
   },
   "records": {
