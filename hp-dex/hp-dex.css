@@ -168,3 +168,12 @@
 #hp-dex-app #directAnswers .hp-quick-obtain-places {display:block;font-weight:700;line-height:1.45;}
 #hp-dex-app #directAnswers .hp-quick-obtain-note {display:block;margin-top:3px;font-weight:400;line-height:1.45;}
 #hp-dex-app #directAnswers .hp-quick-obtain-prose {line-height:1.5;}
+
+/* GIFs modernos alados e largos: mais área visual, sem modificar a animação. */
+#hp-dex-app #charart.hp-hero-winged-gif {
+  width: min(96%, 460px);
+  height: auto;
+  max-width: 96%;
+  max-height: min(430px, 94%);
+  object-fit: contain;
+}
