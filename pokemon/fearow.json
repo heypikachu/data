@@ -23056,10 +23056,22 @@
     "lead": "Participações iniciais em jogos derivados.",
     "entries": [
       {
+        "game": "Pokémon Pinball",
+        "year": 1999,
+        "category": "Pinball",
+        "description": "Obtido por evolução."
+      },
+      {
         "game": "Pokémon Stadium",
         "year": 1999,
         "category": "Batalha",
         "description": "Compatível com a espécie."
+      },
+      {
+        "game": "Super Smash Bros.",
+        "year": 1999,
+        "category": "Luta",
+        "description": "Aparece ao fundo do cenário Saffron City."
       },
       {
         "game": "Pokémon Stadium 2",
@@ -23074,10 +23086,64 @@
         "description": "Disponível por recrutamento ou evolução."
       },
       {
+        "game": "Pokémon Trozei!",
+        "year": 2005,
+        "category": "Puzzle",
+        "description": "Peça colecionável de raridade comum."
+      },
+      {
+        "game": "Pokémon Ranger",
+        "year": 2006,
+        "category": "Aventura",
+        "description": "Navegador R-040. Também é o parceiro de Spenser."
+      },
+      {
         "game": "Pokémon Mystery Dungeon: Explorers of Time / Darkness",
         "year": 2007,
         "category": "RPG",
         "description": "Disponível na linha evolutiva."
+      },
+      {
+        "game": "Pokémon Ranger: Shadows of Almia",
+        "year": 2008,
+        "category": "Aventura",
+        "description": "Navegador R-113."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+        "year": 2009,
+        "category": "RPG",
+        "description": "Integra o elenco de Pokémon dos calabouços."
+      },
+      {
+        "game": "Pokémon Rumble",
+        "year": 2009,
+        "category": "Ação",
+        "description": "Pokémon de brinquedo jogável."
+      },
+      {
+        "game": "Pokémon Rumble Blast",
+        "year": 2011,
+        "category": "Ação",
+        "description": "Pokémon de brinquedo disponível para batalhas."
+      },
+      {
+        "game": "Pokémon Battle Trozei",
+        "year": 2014,
+        "category": "Puzzle",
+        "description": "Espécie presente no jogo de combinações."
+      },
+      {
+        "game": "Pokémon Shuffle",
+        "year": 2015,
+        "category": "Puzzle",
+        "description": "Pode integrar a equipe de quebra-cabeças."
+      },
+      {
+        "game": "Pokémon Super Mystery Dungeon",
+        "year": 2015,
+        "category": "RPG",
+        "description": "Pode integrar a equipe pelo sistema Connection Orb."
       },
       {
         "game": "Pokémon GO",
@@ -23090,13 +23156,64 @@
         "year": 2018,
         "category": "RPG",
         "description": "Disponível na linha evolutiva."
+      },
+      {
+        "game": "Super Smash Bros. Ultimate",
+        "year": 2018,
+        "category": "Luta",
+        "description": "Retorna como elemento do cenário Saffron City."
+      },
+      {
+        "game": "Pokémon Rumble Rush",
+        "year": 2019,
+        "category": "Ação",
+        "description": "Integra o elenco de Pokémon de brinquedo."
       }
     ]
   },
   "media_appearances": {
     "title": "Aparições em outras mídias",
-    "lead": "Seleção inicial de aparições com identificadores; inventário em revisão.",
+    "lead": "Aparições documentadas em anime, filmes, animações e mangás; inventário em expansão.",
     "anime": [
+      {
+        "episode_code": "EP030",
+        "jp_number": 30,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Sparks Fly for Magnemite",
+        "title_pt": "Faíscas para Magnemite",
+        "title_ja": "コイルはでんきネズミのユメをみるか！？",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Estreia da espécie no Centro Pokémon de Gringey.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP030"
+      },
+      {
+        "episode_code": "EP063",
+        "jp_number": 63,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "The Battle of the Badge",
+        "title_pt": "A batalha pela insígnia",
+        "title_ja": "トキワジム！さいごのバッジ！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Togepi se aproxima de um Fearow que abre o bico.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP063"
+      },
+      {
+        "episode_code": "EP069",
+        "jp_number": 69,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Lights, Camera, Quack-tion",
+        "title_pt": "Luzes, câmera, ação!",
+        "title_ja": "ポケモン・ザ・ムービー！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Sobrevoa o local das filmagens.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP069"
+      },
       {
         "episode_code": "EP081",
         "jp_number": 81,
@@ -23109,9 +23226,122 @@
         "appearance": "Participação confirmada",
         "description": "Lidera o bando de Spearow; Pidgeotto de Ash evolui para enfrentá-lo.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP081"
+      },
+      {
+        "episode_code": "EP117",
+        "jp_number": 117,
+        "season_reference": 3,
+        "season": "Jornada Johto",
+        "title_en": "Don't Touch That 'dile",
+        "title_pt": "Não toque naquele Totodile!",
+        "title_ja": "ワカバタウン！はじまりをつげるかぜのふくまち！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um grupo de Fearow sobrevoa a Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP117"
+      },
+      {
+        "episode_code": "EP131",
+        "jp_number": 131,
+        "season_reference": 3,
+        "season": "Jornada Johto",
+        "title_en": "Fighting Flyer with Fire",
+        "title_pt": "Batalha aérea com fogo",
+        "title_ja": "キキョウジム！おおぞらのたたかい！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um grupo de aves cerca a Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP131"
+      },
+      {
+        "episode_code": "EP202",
+        "jp_number": 202,
+        "season_reference": 4,
+        "season": "Campeões da Liga Johto",
+        "title_en": "The Big Balloon Blow-Up",
+        "title_pt": "A grande corrida de balões",
+        "title_ja": "ポケモンききゅうだいレース！あらしをこえて！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "O Fearow de Skyler ajuda a conduzir seu balão.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP202"
+      },
+      {
+        "episode_code": "EP211",
+        "jp_number": 211,
+        "season_reference": 4,
+        "season": "Campeões da Liga Johto",
+        "title_en": "Fly Me to the Moon",
+        "title_pt": "Voe comigo até a Lua",
+        "title_ja": "ポッポとデカポッポ！まだみぬそらへ！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Ataca Orville junto a vários Spearow.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP211"
+      },
+      {
+        "episode_code": "JN015",
+        "jp_number": 15,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "A Snow Day for Searching!",
+        "title_pt": "Um dia de neve para procurar!",
+        "title_ja": "雪の日、カラカラのホネはどこ？",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Indica a Ash e Goh o lago onde caiu o osso de Cubone.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN015"
       }
     ],
     "films": [
+      {
+        "code": "M01",
+        "title_en": "Mewtwo Strikes Back",
+        "title_pt": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title_ja": "ミュウツーの逆襲",
+        "year": 1998,
+        "category": "Filme",
+        "description": "Um treinador tenta chegar à ilha com Fearow; Mewtwo também utiliza um exemplar.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M01"
+      },
+      {
+        "code": "M02",
+        "title_en": "The Power of One",
+        "title_pt": "Pokémon 2000: O Poder de Um",
+        "title": "Pokémon 2000: O Poder de Um",
+        "title_ja": "幻のポケモン ルギア爆誕",
+        "year": 1999,
+        "category": "Filme",
+        "description": "Vários Fearow reagem ao desequilíbrio.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M02"
+      },
+      {
+        "code": "M09",
+        "title_en": "Pokémon Ranger and the Temple of the Sea",
+        "title_pt": "Pokémon Ranger e o Templo do Mar",
+        "title": "Pokémon Ranger e o Templo do Mar",
+        "title_ja": "ポケモンレンジャーと蒼海の王子 マナフィ",
+        "year": 2006,
+        "category": "Filme",
+        "description": "Jack Walker utiliza Fearow para auxiliar no resgate do ovo de Manaphy.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M09"
+      },
+      {
+        "code": "M11",
+        "title_en": "Giratina and the Sky Warrior",
+        "title_pt": "Giratina e o Cavaleiro do Céu",
+        "title": "Giratina e o Cavaleiro do Céu",
+        "title_ja": "ギラティナと氷空の花束 シェイミ",
+        "year": 2008,
+        "category": "Filme",
+        "description": "Vários exemplares aparecem no filme.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M11"
+      },
       {
         "code": "M20",
         "title_en": "I Choose You!",
@@ -23123,6 +23353,18 @@
         "description": "Participação breve no filme.",
         "title_pt_note": "Tradução editorial; conferir localização oficial.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/M20"
+      },
+      {
+        "code": "M22",
+        "title_en": "Mewtwo Strikes Back—Evolution",
+        "title_pt": "Mewtwo Contra-Ataca: Evolução",
+        "title": "Mewtwo Contra-Ataca: Evolução",
+        "title_ja": "ミュウツーの逆襲 EVOLUTION",
+        "year": 2019,
+        "category": "Filme",
+        "description": "O Fearow utilizado por Mewtwo reaparece na releitura.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M22"
       }
     ],
     "animations": [
@@ -23137,6 +23379,30 @@
         "description": "Aparece na apresentação de Professor Oak.",
         "title_pt_note": "Tradução editorial; conferir localização oficial.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PO01"
+      },
+      {
+        "code": "PO04",
+        "title_en": "File 4: Charizard",
+        "title_pt": "Arquivo 4: Charizard",
+        "title": "Arquivo 4: Charizard",
+        "title_ja": "レポート4 リザードン",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "description": "Red captura um Fearow.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PO04"
+      },
+      {
+        "code": "PG05",
+        "title_en": "The Legacy",
+        "title_pt": "O legado",
+        "title": "O legado",
+        "title_ja": "継承",
+        "year": 2016,
+        "category": "Pokémon Generations",
+        "description": "Um exemplar selvagem aparece perto do Planalto Índigo.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PG05"
       }
     ],
     "manga": [
@@ -23158,7 +23424,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 0 registros adicionais e 8 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 15 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 0 registros adicionais e 8 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 15 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +8 episódios, +5 filmes, +2 animações e +13 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/index.json",
@@ -23185,7 +23451,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_PCNY_event_Pok%C3%A9mon_distributions_in_Generation_II",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Stamp_Fearow",
-      "https://www.smogon.com/rb/articles/yellow_japanese_blue_legality_changes"
+      "https://www.smogon.com/rb/articles/yellow_japanese_blue_legality_changes",
+      "https://www.serebii.net/anime/dex/022.shtml",
+      "https://www.wikidex.net/wiki/Fearow",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",

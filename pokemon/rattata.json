@@ -29586,6 +29586,12 @@
     "lead": "Participações iniciais em jogos derivados.",
     "entries": [
       {
+        "game": "Pokémon Pinball",
+        "year": 1999,
+        "category": "Pinball",
+        "description": "Obtido por captura."
+      },
+      {
         "game": "Pokémon Stadium",
         "year": 1999,
         "category": "Batalha",
@@ -29604,10 +29610,64 @@
         "description": "Disponível por recrutamento ou evolução."
       },
       {
+        "game": "Pokémon Trozei!",
+        "year": 2005,
+        "category": "Puzzle",
+        "description": "Peça colecionável de raridade comum."
+      },
+      {
+        "game": "Pokémon Ranger",
+        "year": 2006,
+        "category": "Aventura",
+        "description": "Navegador R-101."
+      },
+      {
         "game": "Pokémon Mystery Dungeon: Explorers of Time / Darkness",
         "year": 2007,
         "category": "RPG",
         "description": "Disponível na linha evolutiva."
+      },
+      {
+        "game": "Pokémon Ranger: Shadows of Almia",
+        "year": 2008,
+        "category": "Aventura",
+        "description": "Navegador R-067."
+      },
+      {
+        "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+        "year": 2009,
+        "category": "RPG",
+        "description": "Integra o elenco de Pokémon dos calabouços."
+      },
+      {
+        "game": "Pokémon Rumble",
+        "year": 2009,
+        "category": "Ação",
+        "description": "É o Pokémon de brinquedo inicial do jogador."
+      },
+      {
+        "game": "Pokémon Rumble Blast",
+        "year": 2011,
+        "category": "Ação",
+        "description": "Pokémon de brinquedo disponível para batalhas."
+      },
+      {
+        "game": "Pokémon Battle Trozei",
+        "year": 2014,
+        "category": "Puzzle",
+        "description": "Espécie presente no jogo de combinações."
+      },
+      {
+        "game": "Pokémon Shuffle",
+        "year": 2015,
+        "category": "Puzzle",
+        "description": "Pode integrar a equipe de quebra-cabeças. Inclui a forma de Alola."
+      },
+      {
+        "game": "Pokémon Super Mystery Dungeon",
+        "year": 2015,
+        "category": "RPG",
+        "description": "Pode integrar a equipe pelo sistema Connection Orb."
       },
       {
         "game": "Pokémon GO",
@@ -29620,12 +29680,30 @@
         "year": 2018,
         "category": "RPG",
         "description": "Disponível na linha evolutiva."
+      },
+      {
+        "game": "Pokémon Rumble Rush",
+        "year": 2019,
+        "category": "Ação",
+        "description": "É o Pokémon de brinquedo inicial; a forma de Alola também está presente."
+      },
+      {
+        "game": "New Pokémon Snap",
+        "year": 2021,
+        "category": "Fotografia",
+        "description": "Fotodex nº 037; aparece na área do laboratório."
+      },
+      {
+        "game": "Pokémon Sleep",
+        "year": 2023,
+        "category": "Mobile",
+        "description": "Especialista em frutos; possui quatro estilos de sono."
       }
     ]
   },
   "media_appearances": {
     "title": "Aparições em outras mídias",
-    "lead": "Seleção inicial de aparições com identificadores; inventário em revisão.",
+    "lead": "Aparições documentadas em anime, filmes, animações e mangás; inventário em expansão.",
     "anime": [
       {
         "episode_code": "EP001",
@@ -29639,9 +29717,280 @@
         "appearance": "Participação confirmada",
         "description": "Tenta roubar comida da mochila de Ash.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP001"
+      },
+      {
+        "episode_code": "EP002",
+        "jp_number": 2,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Pokémon Emergency!",
+        "title_pt": "Emergência Pokémon!",
+        "title_ja": "たいけつ！ポケモンセンター！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Ash tenta usar um Rattata do Centro Pokémon contra a Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP002"
+      },
+      {
+        "episode_code": "EP008",
+        "jp_number": 8,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "The Path to the Pokémon League",
+        "title_pt": "O caminho para a Liga Pokémon",
+        "title_ja": "ポケモンリーグへのみち",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "A.J. treina três Rattata em seu ginásio particular.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP008"
+      },
+      {
+        "episode_code": "EP010",
+        "jp_number": 10,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Bulbasaur and the Hidden Village",
+        "title_pt": "Bulbasaur e a aldeia escondida",
+        "title_ja": "かくれざとのフシギダネ",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Dois exemplares vivem sob os cuidados de Melanie.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP010"
+      },
+      {
+        "episode_code": "EP014",
+        "jp_number": 14,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Electric Shock Showdown",
+        "title_pt": "Duelo elétrico",
+        "title_ja": "でんげきたいけつ！クチバジム",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um Rattata ferido após enfrentar Raichu está no Centro Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP014"
+      },
+      {
+        "episode_code": "EP015",
+        "jp_number": 15,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Battle Aboard the St. Anne",
+        "title_pt": "Batalha a bordo do St. Anne",
+        "title_ja": "サントアンヌごうのたたかい！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um treinador a bordo do navio utiliza Rattata.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP015"
+      },
+      {
+        "episode_code": "EP028",
+        "jp_number": 28,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Pokémon Fashion Flash",
+        "title_pt": "Moda Pokémon",
+        "title_ja": "ロコン！ブリーダーたいけつ！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um treinador carrega seu Rattata na área de moda Pokémon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP028"
+      },
+      {
+        "episode_code": "EP030",
+        "jp_number": 30,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Sparks Fly for Magnemite",
+        "title_pt": "Faíscas para Magnemite",
+        "title_ja": "コイルはでんきネズミのユメをみるか！？",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Está no Centro Pokémon de Gringey.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP030"
+      },
+      {
+        "episode_code": "EP031",
+        "jp_number": 31,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Dig Those Diglett!",
+        "title_pt": "Cavem, Diglett!",
+        "title_ja": "ディグダがいっぱい！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Dois exemplares aparecem durante a discussão sobre a barragem.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP031"
+      },
+      {
+        "episode_code": "EP057",
+        "jp_number": 57,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "The Breeding Center Secret",
+        "title_pt": "O segredo do centro de criação",
+        "title_ja": "そだてやのひみつ！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um cliente leva Rattata ao centro de criação.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP057"
+      },
+      {
+        "episode_code": "EP065",
+        "jp_number": 65,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Showdown at the Po-ké Corral",
+        "title_pt": "Confronto no laboratório Pokémon",
+        "title_ja": "ライバルたいけつ！オーキドけんきゅうじょ",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Vários exemplares vivem no laboratório de Professor Oak.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP065"
+      },
+      {
+        "episode_code": "EP088",
+        "jp_number": 88,
+        "season_reference": 2,
+        "season": "Ilhas Laranja",
+        "title_en": "In the Pink",
+        "title_pt": "Em cor-de-rosa",
+        "title_ja": "ピンクのポケモンじま",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Um Rattata rosa aparece em uma fantasia da Equipe Rocket.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP088"
+      },
+      {
+        "episode_code": "EP118",
+        "jp_number": 118,
+        "season_reference": 3,
+        "season": "Jornada Johto",
+        "title_en": "The Double Trouble Header",
+        "title_pt": "Problemas em dobro",
+        "title_ja": "ルーキーのチコリータ！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Casey captura Rattata e o utiliza contra Charizard de Ash.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP118"
+      },
+      {
+        "episode_code": "EP126",
+        "jp_number": 126,
+        "season_reference": 3,
+        "season": "Jornada Johto",
+        "title_en": "The Chikorita Rescue",
+        "title_pt": "O resgate de Chikorita",
+        "title_ja": "いじっぱりのチコリータ！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "O Rattata de Casey reaparece em uma lembrança.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP126"
+      },
+      {
+        "episode_code": "SM009",
+        "jp_number": 9,
+        "season_reference": 20,
+        "season": "Sol e Lua",
+        "title_en": "To Top a Totem!",
+        "title_pt": "Enfrentando um dominante!",
+        "title_ja": "ぬしポケモンはデカグース！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Rattata de Alola é apresentado no contexto da infestação de roedores.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/SM009"
+      },
+      {
+        "episode_code": "JN019",
+        "jp_number": 19,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "A Talent for Imitation!",
+        "title_pt": "Um talento para imitação!",
+        "title_ja": "ワタシはメタモン！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Goh captura um Rattata.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN019"
+      },
+      {
+        "episode_code": "JN020",
+        "jp_number": 20,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Dreams Are Made of These!",
+        "title_pt": "É disso que os sonhos são feitos!",
+        "title_ja": "夢へ向かってゴー！サトシとゴウ！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Três Rattata seguem um Raticate.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN020"
+      },
+      {
+        "episode_code": "JN021",
+        "jp_number": 21,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Caring for a Mystery!",
+        "title_pt": "Cuidando de um mistério!",
+        "title_ja": "とどけ波導！サトシと不思議なタマゴ！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "Quatro Rattata enfrentam um Riolu selvagem.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN021"
+      },
+      {
+        "episode_code": "JN023",
+        "jp_number": 23,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Panic in the Park!",
+        "title_pt": "Pânico no parque!",
+        "title_ja": "大パニック！サクラギパーク！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "O Rattata de Goh aparece no parque Cerise.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN023"
+      },
+      {
+        "episode_code": "JN035",
+        "jp_number": 35,
+        "season_reference": 23,
+        "season": "Jornadas Pokémon",
+        "title_en": "Gotta Catch a What?!",
+        "title_pt": "Capturar o quê?!",
+        "title_ja": "ピカチュウ、ゲットだぜ！！",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "appearance": "Participação confirmada",
+        "description": "O Rattata de Goh aparece no episódio.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/JN035"
       }
     ],
     "films": [
+      {
+        "code": "M02",
+        "title_en": "The Power of One",
+        "title_pt": "Pokémon 2000: O Poder de Um",
+        "title": "Pokémon 2000: O Poder de Um",
+        "title_ja": "幻のポケモン ルギア爆誕",
+        "year": 1999,
+        "category": "Filme",
+        "description": "Percebe o desequilíbrio ambiental.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M02"
+      },
+      {
+        "code": "M04",
+        "title_en": "Celebi: The Voice of the Forest",
+        "title_pt": "Pokémon 4: Viajantes do Tempo",
+        "title": "Pokémon 4: Viajantes do Tempo",
+        "title_ja": "セレビィ 時を超えた遭遇",
+        "year": 2001,
+        "category": "Filme",
+        "description": "Vários Rattata aparecem no filme.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M04"
+      },
       {
         "code": "M07",
         "title_en": "Destiny Deoxys",
@@ -29653,6 +30002,54 @@
         "description": "Exemplares aparecem na abertura.",
         "title_pt_note": "Tradução editorial; conferir localização oficial.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/M07"
+      },
+      {
+        "code": "M09",
+        "title_en": "Pokémon Ranger and the Temple of the Sea",
+        "title_pt": "Pokémon Ranger e o Templo do Mar",
+        "title": "Pokémon Ranger e o Templo do Mar",
+        "title_ja": "ポケモンレンジャーと蒼海の王子 マナフィ",
+        "year": 2006,
+        "category": "Filme",
+        "description": "Dois exemplares ajudam Jack Walker durante uma nevasca em uma lembrança.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M09"
+      },
+      {
+        "code": "M10",
+        "title_en": "The Rise of Darkrai",
+        "title_pt": "O Pesadelo de Darkrai",
+        "title": "O Pesadelo de Darkrai",
+        "title_ja": "ディアルガVSパルキアVSダークライ",
+        "year": 2007,
+        "category": "Filme",
+        "description": "Dois exemplares vivem nas Torres do Espaço-Tempo.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M10"
+      },
+      {
+        "code": "M12",
+        "title_en": "Arceus and the Jewel of Life",
+        "title_pt": "Arceus e a Joia da Vida",
+        "title": "Arceus e a Joia da Vida",
+        "title_ja": "アルセウス 超克の時空へ",
+        "year": 2009,
+        "category": "Filme",
+        "description": "Participa da resistência contra Marcus.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M12"
+      },
+      {
+        "code": "M13",
+        "title_en": "Zoroark: Master of Illusions",
+        "title_pt": "Zoroark: Mestre das Ilusões",
+        "title": "Zoroark: Mestre das Ilusões",
+        "title_ja": "幻影の覇者 ゾロアーク",
+        "year": 2010,
+        "category": "Filme",
+        "description": "Aparece na abertura.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M13"
       },
       {
         "code": "M20",
@@ -29679,6 +30076,42 @@
         "description": "Red captura um exemplar e o usa contra Brock.",
         "title_pt_note": "Tradução editorial; conferir localização oficial.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PO01"
+      },
+      {
+        "code": "PO02",
+        "title_en": "File 2: Cubone",
+        "title_pt": "Arquivo 2: Cubone",
+        "title": "Arquivo 2: Cubone",
+        "title_ja": "レポート2 カラカラ",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "description": "Está na Casa Pokémon em Lavender Town.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PO02"
+      },
+      {
+        "code": "PO03",
+        "title_en": "File 3: Giovanni",
+        "title_pt": "Arquivo 3: Giovanni",
+        "title": "Arquivo 3: Giovanni",
+        "title_ja": "レポート3 サカキ",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "description": "Aparece na Silph Co.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PO03"
+      },
+      {
+        "code": "PG06",
+        "title_en": "The Reawakening",
+        "title_pt": "O despertar",
+        "title": "O despertar",
+        "title_ja": "再生",
+        "year": 2016,
+        "category": "Pokémon Generations",
+        "description": "Aparece em uma lembrança de Ecruteak City.",
+        "title_pt_note": "Tradução editorial em português; título oficial brasileiro a confirmar.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PG06"
       }
     ],
     "manga": [
@@ -29700,7 +30133,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 6 registros adicionais e 2 notas de origem complementadas, sem duplicar o mesmo golpe no método other. A liberação editorial continua pendente. Revisão de transferências da geração II para I: 30 registros adicionais e 0 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 6 registros adicionais e 2 notas de origem complementadas, sem duplicar o mesmo golpe no método other. A liberação editorial continua pendente. Revisão de transferências da geração II para I: 30 registros adicionais e 0 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +19 episódios, +6 filmes, +3 animações e +13 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/19/index.json",
@@ -29723,14 +30156,17 @@
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Dream_World",
       "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)/Generation_I_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Time_Capsule",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver",
+      "https://www.serebii.net/anime/dex/019.shtml",
+      "https://www.wikidex.net/wiki/Rattata",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
       "Completar encontros por edição, confirmar textos das entradas japonesas, números regionais e dados de experiência históricos.",
       "Completar inventário de mídias, confirmar títulos localizados, hospedar as demais mídias; revisar sprites específicos e diferenças sexuais.",
       "Teste visual no Blogger.",
-      "BLOQUEIO EDITORIAL: motor atual não usa moves_by_method da forma selecionada. Os learnsets de Alola e dominante são separados no JSON; ajustar e testar o renderer em alteração específica, sem redesenhar."
+      "Correção do renderer por forma integrada na PR #8, runtime build-a25d2f9954; confirmação visual das fichas pendente."
     ],
     "form_review": {
       "status": "reviewed",
