@@ -371,3 +371,22 @@ test('hero: decodificação de WebP exige animação e duas silhuetas horizontai
   const fallback=vm.runInNewContext('(()=>{'+ENGINE.slice(inicio,fim)+'return analisarSpriteModernoLargo;})()');
   assert.equal(await fallback(url,asas),false);
 });
+
+test('golpes usam a tabela da forma selecionada e não herdam categorias vazias',()=>{
+  const inicio=ENGINE.indexOf('  function formaAtual(rec) {');
+  const fim=ENGINE.indexOf('  function renderizarPagina()',inicio);
+  const render=ENGINE.indexOf('  function renderizarMovimentos() {');
+  const filtro=ENGINE.indexOf('    const moves = allMoves.filter',render);
+  assert.ok(inicio>=0 && fim>inicio && render>=0 && filtro>render);
+  const selecao=ENGINE.slice(render,filtro).replace('function renderizarMovimentos()','function selecionarMovimentos()')+'    return allMoves;\n  }';
+  const ctx=vm.createContext({POKEDEX_DATA:{records:{sun:{moves_by_method:{level:['Tackle'],egg:['Bite']},forms:[{sprite:'alola',moves_by_method:{level:['Crunch'],egg:[]}},{sprite:'totem',moves_by_method:{level:['Hyper Fang']}},{sprite:'legacy'}]}}},CURRENT_GAME:'sun',CURRENT_METHOD:'level',SPRITE_ATUAL_FORMA:null});
+  const get=vm.runInContext(ENGINE.slice(inicio,fim)+selecao+'\nselecionarMovimentos;',ctx);
+  const names=()=>Array.from(get());
+  assert.deepEqual(names(),['Tackle']);
+  ctx.SPRITE_ATUAL_FORMA='alola';assert.deepEqual(names(),['Crunch']);
+  ctx.CURRENT_METHOD='egg';assert.deepEqual(names(),[]);
+  ctx.SPRITE_ATUAL_FORMA='totem';assert.deepEqual(names(),[]);
+  ctx.CURRENT_METHOD='level';assert.deepEqual(names(),['Hyper Fang']);
+  ctx.SPRITE_ATUAL_FORMA='legacy';assert.deepEqual(names(),['Tackle']);
+  ctx.SPRITE_ATUAL_FORMA='indisponivel';assert.deepEqual(names(),['Tackle']);
+});
