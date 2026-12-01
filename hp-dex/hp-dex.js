@@ -24,6 +24,31 @@ async function hpDexRender() {
 
   const GAME_LIST = { "I": ["rb", "yellow", "red-jp", "green-jp", "blue-jp"], "II": ["gold", "silver", "crystal"], "III": ["ruby", "sapphire", "emerald", "firered", "leafgreen"], "IV": ["diamond", "pearl", "platinum", "heartgold", "soulsilver"], "V": ["black", "white", "black2", "white2"], "VI": ["x", "y", "omega-ruby", "alpha-sapphire"], "VII": ["sun", "moon", "ultra-sun", "ultra-moon", "lets-go-pikachu", "lets-go-eevee"], "VIII": ["sword", "shield", "brilliant-diamond", "shining-pearl", "legends-arceus"], "IX": ["scarlet", "violet", "za"] };
   
+  const SPRITE_POR_EDICAO = [
+    ['rb blue-jp', 'i/red-blue/transparent'],
+    ['red-jp green-jp', 'i/red-green-japan'],
+    ['yellow', 'i/yellow/transparent'],
+    ['gold', 'ii/gold/transparent'],
+    ['silver', 'ii/silver/transparent'],
+    ['crystal', 'ii/crystal/transparent'],
+    ['ruby sapphire', 'iii/ruby-sapphire'],
+    ['emerald', 'iii/emerald'],
+    ['firered leafgreen', 'iii/firered-leafgreen'],
+    ['diamond pearl', 'iv/diamond-pearl'],
+    ['platinum', 'iv/platinum'],
+    ['heartgold soulsilver', 'iv/heartgold-soulsilver'],
+    ['black white black2 white2', 'v/black-white'],
+    ['x y', 'vi/x-y'],
+    ['omega-ruby alpha-sapphire', 'vi/omega-ruby-alpha-sapphire'],
+    ['sun moon ultra-sun ultra-moon', 'vii/ultra-sun-ultra-moon', 'gif'],
+    ['lets-go-pikachu lets-go-eevee', 'vii/lets-go-pikachu-lets-go-eevee', 'gif'],
+    ['sword shield', 'viii/sword-shield', 'webp'],
+    ['brilliant-diamond shining-pearl', 'viii/brilliant-diamond-shining-pearl', 'webp'],
+    ['legends-arceus', 'viii/legends-arceus', 'webp'],
+    ['scarlet violet', 'ix/scarlet-violet', 'webp'],
+    ['za', 'ix/legends-za', 'webp']
+  ];
+
   // Seleção persistente por espécie: visita inicial = última edição cadastrada.
   // Cada espécie tem seu próprio jogo salvo; nenhum outro Pokémon é afetado.
   const GAME_STORAGE_KEY = `hp-dex-ultimo-jogo:${pokemonId}`;
@@ -71,29 +96,37 @@ async function hpDexRender() {
   let DEX_NAMES = {3:'Venusaur',4:'Charmander',5:'Charmeleon',6:'Charizard',7:'Squirtle'};
   let ultimaConsultaRegistro = 0;
   let consultaRegistroEmCurso = null;
-  function carregarRegistroDex() {
+  function carregarRegistroDex(numeroAtual = 0) {
     if (consultaRegistroEmCurso) return consultaRegistroEmCurso;
     ultimaConsultaRegistro = Date.now();
     const chave = '?v=' + ultimaConsultaRegistro;
     const fontes = [
       'https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/registry.json',
       'https://raw.githubusercontent.com/heypikachu/data/refs/heads/main/hp-dex/registry.json',
+      'https://api.github.com/repos/heypikachu/data/contents/hp-dex/registry.json?ref=main',
       'https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/registry.json'
     ];
     consultaRegistroEmCurso = (async () => {
+      let mudou = false;
       for (const fonte of fontes) {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 5000);
         try {
-          const response = await fetch(fonte + chave, {
-            mode:'cors', cache:'no-store', credentials:'omit', signal:controller.signal
+          const api = fonte.includes('api.github.com/');
+          const response = await fetch(fonte + (api ? '&v=' + ultimaConsultaRegistro : chave), {
+            mode:'cors', cache:'no-store', credentials:'omit', signal:controller.signal,
+            ...(api ? {headers:{Accept:'application/vnd.github.raw+json'}} : {})
           });
           if (!response.ok) throw new Error('HTTP ' + response.status);
-          const registry = await response.json();
+          let registry = await response.json();
+          // A API também pode responder com o envelope JSON de Contents.
+          if (api && registry.encoding === 'base64' && typeof registry.content === 'string') {
+            const bytes = Uint8Array.from(atob(registry.content.replace(/\s/g,'')), c => c.charCodeAt(0));
+            registry = JSON.parse(new TextDecoder().decode(bytes));
+          }
           if (!registry || registry.schema !== 1 || !registry.pokemon ||
               typeof registry.pokemon !== 'object' || Array.isArray(registry.pokemon) ||
               !Object.keys(registry.pokemon).length) throw new Error('Registro inválido');
-          let mudou = false;
           for (const [num,item] of Object.entries(registry.pokemon)) {
             const id = Number(num);
             if (!Number.isInteger(id) || id < 1 || !item) continue;
@@ -106,12 +139,15 @@ async function hpDexRender() {
               DEX_PUBLISHED[id] = item.url; mudou = true;
             }
           }
-          return mudou;
+          // Uma resposta válida pode estar desatualizada. Se faltar algum
+          // vizinho, consultar as fontes restantes em vez de aceitar o cache.
+          if (!numeroAtual || (DEX_PUBLISHED[numeroAtual + 1] &&
+              (numeroAtual === 1 || DEX_PUBLISHED[numeroAtual - 1]))) return mudou;
         } catch (error) {
           console.warn('H!P DEX: falha na consulta do registro.', error);
         } finally { clearTimeout(timer); }
       }
-      return false;
+      return mudou;
     })().finally(() => { consultaRegistroEmCurso = null; });
     return consultaRegistroEmCurso;
   }
@@ -142,11 +178,16 @@ async function hpDexRender() {
     // Voltar a uma ficha já aberta (inclusive cache de navegação) atualiza só seus links.
     const revalidarLinksDex = async (forcar = false) => {
       if (!forcar && Date.now() - ultimaConsultaRegistro < 30000) return;
-      if (await carregarRegistroDex()) {
+      if (await carregarRegistroDex(Number(POKEDEX_DATA.number))) {
         renderizarNavegacaoDex();
         renderizarLinhaEvolutiva(POKEDEX_DATA.records[CURRENT_GAME]);
       }
     };
+    // A ficha renderiza normalmente; resolver vizinhos ausentes sem bloquear o conteúdo.
+    if (!DEX_PUBLISHED[Number(POKEDEX_DATA.number) + 1] ||
+        (Number(POKEDEX_DATA.number) > 1 && !DEX_PUBLISHED[Number(POKEDEX_DATA.number) - 1])) {
+      revalidarLinksDex(true);
+    }
     window.addEventListener('pageshow', event => { if (event.persisted) revalidarLinksDex(true); });
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') revalidarLinksDex();
@@ -162,6 +203,22 @@ async function hpDexRender() {
   // ============================================================
   //  GERA LISTA ORDENADA DE CANDIDATOS A SPRITE
   // ============================================================
+  function candidatosSpriteDaEdicao(jogo, numero, shiny, sex) {
+    const edicao = SPRITE_POR_EDICAO.find(([jogos]) => jogos.split(' ').includes(jogo));
+    if (!edicao || !Number.isInteger(numero) || numero < 1) return [];
+    const [, pasta, extensao = 'png'] = edicao;
+    const geracao = pasta.split('/')[0];
+    const temShiny = shiny && geracao !== 'i';
+    const temFemea = sex === 'female' && !['i', 'ii', 'iii'].includes(geracao);
+    const variantes = [];
+    if (temShiny && temFemea) variantes.push('shiny/female/');
+    if (temShiny) variantes.push('shiny/');
+    if (temFemea) variantes.push('female/');
+    variantes.push('');
+    const base = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-';
+    return variantes.map(variante => `${base}${pasta}/${variante}${numero}.${extensao}`);
+  }
+
   function gerarCandidatosSprite(rec, { shiny = false, sex = 'male', formSprite = null } = {}) {
     const homeDefault = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/${parseInt(POKEDEX_DATA.number,10)}.png`;
     const base = formSprite || rec.sprite || homeDefault;
@@ -179,9 +236,13 @@ async function hpDexRender() {
       push(formSprite);
       return cands;
     }
-    if (shiny && sex === 'female' && rec.sprite_female_shiny) push(rec.sprite_female_shiny);
-    if (shiny && rec.sprite_shiny) push(rec.sprite_shiny);
-    if (sex === 'female' && rec.sprite_female) push(rec.sprite_female);
+    const variantes = [
+      shiny && sex === 'female' && rec.sprite_female_shiny,
+      shiny && rec.sprite_shiny,
+      sex === 'female' && rec.sprite_female
+    ].filter(Boolean);
+    const spriteHome = url => /\/other\/home\//i.test(url);
+    for (const url of variantes.filter(url => !spriteHome(url))) push(url);
 
     if (SPRITE_BASE_URL) {
       const id = POKEDEX_DATA.number;
@@ -194,6 +255,12 @@ async function hpDexRender() {
         push(`${SPRITE_BASE_URL}/${gameKey}/${nome}.png`);
       }
     }
+
+    const daEdicao = candidatosSpriteDaEdicao(CURRENT_GAME, parseInt(POKEDEX_DATA.number, 10), shiny, sex);
+    daEdicao.slice(0, -1).forEach(push);
+    if (!spriteHome(base)) push(base);
+    daEdicao.forEach(push);
+    for (const url of variantes.filter(spriteHome)) push(url);
 
     const m = base.match(/^(.*\/other\/home\/)(?:shiny\/)?(?:female\/)?([^/]+\.png)$/);
     if (m) {
@@ -229,10 +296,171 @@ async function hpDexRender() {
   // ============================================================
   //  ATUALIZA O SPRITE DO HERÓI
   // ============================================================
+  // Apenas pixel art histórica comprovada, nunca modelos HOME/3D.
+  function escalaSpriteRetro(url, largura, altura) {
+    if (!/\/versions\/generation-(?:i|ii|iii|iv|v)\//i.test(url || '')) return 0;
+    const maior = Math.max(largura, altura);
+    if (!(largura > 0 && altura > 0) || maior > 128) return 0;
+    const escala = Math.min(8, Math.floor(320 / maior));
+    return escala > 1 ? largura * escala : 0;
+  }
+
+  function limparEscalaSpriteRetro(img) {
+    img.classList.remove('hp-hero-retro');
+    img.style.removeProperty('--hp-retro-width');
+    img.style.removeProperty('--hp-retro-transform');
+  }
+
+  function enquadrarSpriteRetro(pixels, largura, altura, ocupacaoAlvo = 1.125) {
+    let esquerda = largura, topo = altura, direita = -1, base = -1;
+    for (let y = 0; y < altura; y++) {
+      for (let x = 0; x < largura; x++) {
+        if (!pixels[(y * largura + x) * 4 + 3]) continue;
+        esquerda = Math.min(esquerda, x);
+        direita = Math.max(direita, x);
+        topo = Math.min(topo, y);
+        base = Math.max(base, y);
+      }
+    }
+    if (direita < 0) return '';
+    const ocupacao = Math.max((direita - esquerda + 1) / largura, (base - topo + 1) / altura);
+    // A caixa retrô tem 76% do painel. A moderna já usa até 96%.
+    const escala = Math.max(1, Math.min(3, ocupacaoAlvo / ocupacao));
+    const x = (largura - esquerda - direita - 1) * 50 / largura;
+    const y = (altura - topo - base - 1) * 50 / altura;
+    return `scale(${escala}) translate(${x}%, ${y}%)`;
+  }
+
+  async function ampliarAreaVisivelRetro(img, url, ocupacaoAlvo) {
+    // GIFs e WebPs animados não podem ser enquadrados por apenas um quadro.
+    const moderno = ocupacaoAlvo !== undefined;
+    if (!/\.png(?:[?#]|$)/i.test(url) && !(moderno && /\.webp(?:[?#]|$)/i.test(url))) return;
+    const carregamento = img.onload;
+    try {
+      const amostra = new Image();
+      amostra.crossOrigin = 'anonymous';
+      amostra.src = url;
+      await amostra.decode();
+      if (img.onload !== carregamento || img.currentSrc !== amostra.src) return;
+      const { naturalWidth: largura, naturalHeight: altura } = amostra;
+      if (largura !== img.naturalWidth || altura !== img.naturalHeight) return;
+      const canvas = document.createElement('canvas');
+      canvas.width = largura;
+      canvas.height = altura;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(amostra, 0, 0);
+      const transform = enquadrarSpriteRetro(ctx.getImageData(0, 0, largura, altura).data, largura, altura, ocupacaoAlvo);
+      if (transform) img.style.setProperty(moderno ? '--hp-modern-transform' : '--hp-retro-transform', transform);
+    } catch {
+      // A ampliação inicial continua disponível quando o servidor não libera a leitura dos pixels.
+    }
+  }
+
+  function dimensionarSpriteRetro(img, url) {
+    limparEscalaSpriteRetro(img);
+    const largura = escalaSpriteRetro(url, img.naturalWidth, img.naturalHeight);
+    if (largura) {
+      img.style.setProperty('--hp-retro-width', largura + 'px');
+      img.classList.add('hp-hero-retro');
+      ampliarAreaVisivelRetro(img, url);
+    }
+  }
+
+  // Ampliação exclusiva de GIFs modernos, alados e de enquadramento largo.
+  // O formato corporal evita aplicar a regra a todos os Pokémon do tipo Voador.
+  function gifModernoAladoLargo(url, largura, altura, morfologia) {
+    if (!/\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.gif(?:[?#]|$)/i.test(url || '')) return false;
+    const corpo = morfologia?.body_shape;
+    const descricao = [corpo?.official_category, corpo?.name].filter(Boolean).join(' ');
+    const alado = /(?:\basas?\b|\balad[oa]s?\b)/i.test(descricao) || /(?:^|\/)Body(?:09|13)\.webp$/i.test(corpo?.icon?.url || '');
+    return alado && largura > 0 && altura > 0 && largura / altura >= 1.25;
+  }
+
+  // WebP animado pode ter uma tela quadrada de 512 px mesmo com asas
+  // muito abertas. Não confundir a tela do arquivo com a silhueta.
+  function spriteModernoCandidato(url, morfologia) {
+    const corpo = morfologia?.body_shape;
+    const descricao = [corpo?.official_category, corpo?.name].filter(Boolean).join(' ');
+    const alado = /(?:\basas?\b|\balad[oa]s?\b)/i.test(descricao) || /(?:^|\/)Body(?:09|13)\.webp$/i.test(corpo?.icon?.url || '');
+    // Pidgey é a referência de escala já aprovada; nunca aplicar o novo extra.
+    return alado && /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:gif|webp)(?:[?#]|$)/i.test(url || '') &&
+      !/\/16\.(?:gif|webp)(?:[?#]|$)/i.test(url || '');
+  }
+
+  function spriteModernoLargoConhecido(url, largura, altura, morfologia) {
+    if (!spriteModernoCandidato(url, morfologia)) return false;
+    // Compensação por arquivo/edição, não por espécie em todos os jogos.
+    // Fallback independente de WebCodecs para os três modelos apontados
+    // pelo proprietário. Inclui as variantes normal, shiny e por sexo.
+    if (/\/versions\/generation-ix\/legends-za\/(?:(?:shiny|female)\/)*(?:6|17|18)\.webp(?:[?#]|$)/i.test(url)) return true;
+    return gifModernoAladoLargo(url, largura, altura, morfologia);
+  }
+
+  function proporcaoSilhuetaSprite(pixels, largura, altura) {
+    let esquerda = largura, topo = altura, direita = -1, base = -1;
+    for (let y = 0; y < altura; y++) {
+      for (let x = 0; x < largura; x++) {
+        if (pixels[(y * largura + x) * 4 + 3] < 32) continue;
+        esquerda = Math.min(esquerda, x);
+        direita = Math.max(direita, x);
+        topo = Math.min(topo, y);
+        base = Math.max(base, y);
+      }
+    }
+    return direita < 0 ? 0 : (direita - esquerda + 1) / (base - topo + 1);
+  }
+
+  // Classificação de uma animação completa por amostras distribuídas no
+  // tempo, nunca pelo quadro aleatório que estiver na tela. A escala só
+  // muda uma vez por carregamento; sem redimensionar a cada batida de asa.
+  async function analisarSpriteModernoLargo(url, morfologia) {
+    if (!spriteModernoCandidato(url, morfologia) || typeof ImageDecoder !== 'function') return false;
+    const tipo = /\.gif(?:[?#]|$)/i.test(url) ? 'image/gif' : 'image/webp';
+    let decoder;
+    try {
+      if (!(await ImageDecoder.isTypeSupported(tipo))) return false;
+      const resposta = await fetch(url, {cache:'force-cache', credentials:'omit'});
+      if (!resposta.ok) return false;
+      decoder = new ImageDecoder({data:await resposta.arrayBuffer(), type:tipo});
+      await decoder.tracks.ready;
+      const total = decoder.tracks.selectedTrack?.frameCount || 0;
+      // WebP estático não recebe compensação, mesmo que seja largo.
+      if (total < 2) return false;
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d', {willReadFrequently:true});
+      if (!ctx) return false;
+      const amostras = Math.min(total, 9);
+      let largos = 0;
+      for (let i = 0; i < amostras; i++) {
+        const {image: quadro} = await decoder.decode({frameIndex:Math.round(i * (total - 1) / (amostras - 1))});
+        try {
+          const fator = Math.min(1, 128 / Math.max(quadro.displayWidth, quadro.displayHeight));
+          canvas.width = Math.max(1, Math.round(quadro.displayWidth * fator));
+          canvas.height = Math.max(1, Math.round(quadro.displayHeight * fator));
+          ctx.drawImage(quadro, 0, 0, canvas.width, canvas.height);
+          if (proporcaoSilhuetaSprite(ctx.getImageData(0, 0, canvas.width, canvas.height).data, canvas.width, canvas.height) >= 1.25) largos++;
+        } finally { quadro.close(); }
+        // Exigir dois quadros largos; evitar ampliar por uma pose isolada.
+        if (largos >= 2) return true;
+      }
+    } catch {
+      // Sem suporte de decodificação/CORS, preservar a escala anterior.
+    } finally { if (decoder) decoder.close(); }
+    return false;
+  }
+
   function atualizarImagem(rec) {
     const img = document.getElementById('charart');
     const pending = document.getElementById('formArtworkPending');
     if (!img || !pending) return;
+    limparEscalaSpriteRetro(img);
+    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif', 'hp-hero-wide-motion');
+    img.style.removeProperty('--hp-modern-transform');
+    const charizardLegado = pokemonId === 'charizard' && !app.dataset.hpDexRuntimeCommit;
+    if (charizardLegado) {
+      img.style.removeProperty('width');
+      img.style.removeProperty('max-height');
+    }
 
     const candidatos = gerarCandidatosSprite(rec, {
       shiny: IS_SHINY,
@@ -254,6 +482,26 @@ async function hpDexRender() {
       }
       const [url, ...resto] = lista;
       img.onload = () => {
+        dimensionarSpriteRetro(img, url);
+        const modelo3ds = /\/versions\/generation-(?:vi\/|vii\/ultra-sun-ultra-moon\/)/i.test(url);
+        const imagemModernaEstatica = /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:png|webp)(?:[?#]|$)/i.test(url);
+        img.classList.toggle('hp-hero-3ds', modelo3ds);
+        if (charizardLegado && modelo3ds) {
+          // A postagem legada pode manter uma folha @main antiga no cache.
+          img.style.width = 'min(84%, 390px)';
+          img.style.maxHeight = 'min(390px, 84%)';
+        }
+        img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
+        img.classList.toggle('hp-hero-winged-gif', gifModernoAladoLargo(url, img.naturalWidth, img.naturalHeight, POKEDEX_DATA.morphology));
+        const largoConhecido = spriteModernoLargoConhecido(url, img.naturalWidth, img.naturalHeight, POKEDEX_DATA.morphology);
+        img.classList.toggle('hp-hero-wide-motion', largoConhecido);
+        if (!largoConhecido && spriteModernoCandidato(url, POKEDEX_DATA.morphology)) {
+          const carregamento = img.onload;
+          analisarSpriteModernoLargo(url, POKEDEX_DATA.morphology).then(largo => {
+            if (largo && img.onload === carregamento && img.currentSrc === url) img.classList.add('hp-hero-wide-motion');
+          });
+        }
+        if (imagemModernaEstatica && !/\/champions\//i.test(url)) ampliarAreaVisivelRetro(img, url, 0.93);
         img.style.display = 'block';
         pending.style.display = 'none';
       };
@@ -609,6 +857,53 @@ async function hpDexRender() {
     configurarAbasMovimentos(); renderizarMovimentos();
   }
 
+  // Organiza somente o resumo, sem alterar os encontros ou o texto editorial.
+  // Notas de auditoria permanecem no JSON; apresentar somente conteúdo editorial.
+  // Créditos e avisos de licença fora deste campo permanecem intactos.
+  function notaPublicaMovimentos(rec) {
+    const original = typeof rec.learnset_notes === 'string' ? rec.learnset_notes.trim() : '';
+    if (!original) return 'Movimentos listados para esta edição; auditoria factual em andamento.';
+    return original
+      .replace(/Learnset por versão PokeAPI e tabela de Legends: Z-A de Serebii: níveis Plus, potência, recarga, máquinas e golpe Alfa\./gi, 'Movimentos de Pokémon Legends: Z-A, com níveis de aprendizado e níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa.')
+      .replace(/Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes\./gi, 'Movimentos e propriedades históricas específicos desta edição.')
+      .replace(/Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração;/gi, 'Transferências históricas e métodos especiais desta geração:')
+      .replace(/Dados estruturados por versão PokeAPI; métodos e propriedades históricas cruzados com tabelas de alterações\./gi, 'Movimentos, métodos de aprendizado e propriedades históricas específicos desta edição.')
+      .replace(/Conferência específica de golpes de pré-evolução: https:\/\/pokemondb\.net\/\S+?\/moves\/\d+\./gi, 'Golpes de pré-evolução considerados separadamente.')
+      .replace(/Revisão de métodos especiais e dados históricos: https:\/\/bulbapedia\.bulbagarden\.net\/\S+?_learnset\./gi, 'Métodos especiais e dados históricos considerados.')
+      .replace(/Golpes por nível e tutores conferidos por edição com PokeAPI e Pokémon Database \(geração \d+\);/gi, 'Golpes por nível e por tutores desta edição;')
+      .replace(/Potência, recarga e Plus conferidos com Serebii\./gi, 'Potência, recarga e níveis Plus específicos desta edição.')
+      .replace(/confrontados com a tabela específica de Legends: Z-A de Serebii/gi, 'específicos de Legends: Z-A')
+      .replace(/Golpes importados do conjunto de dados Pokémon\/6 da base de dados versionada pelo grupo de versão \d+\. Números TM\/HM\/TR verificados pelo identificador de item em machines\.csv; valores antigos restaurados por move_changelog\.csv, divisão físico\/especial histórica respeitada\./gi, 'Golpes, números de máquinas e propriedades históricas desta edição, respeitando a divisão entre ataques físicos e especiais.')
+      .replace(/Golpes e máquinas aproveitados do JSON histórico de Charmeleon, ainda sujeitos a conferência factual item a item\./gi, 'Golpes e máquinas desta edição, ainda sujeitos a conferência factual individual.');
+  }
+
+  function organizarObtencaoRapida(rec) {
+    const texto = String(rec.obtaining || 'Obtenção não registrada nesta edição.').trim();
+    const entradas = (Array.isArray(rec.encounters) ? rec.encounters : [])
+      .filter(e => e && typeof e.location === 'string' && typeof e.details === 'string' && e.location.trim() && e.details.trim())
+      .map(e => ({local:e.location.trim(), detalhe:e.details.trim()}))
+      .map(e => ({...e, trecho:e.local + ': ' + e.detalhe}))
+      .sort((a,b) => b.trecho.length - a.trecho.length);
+    const grupos = new Map();
+    let restante = texto;
+    while (restante) {
+      // Só reconhecer trechos que correspondem aos dados reais da edição.
+      const entrada = entradas.find(e => restante.startsWith(e.trecho) &&
+        (!restante[e.trecho.length] || /[\s|]/.test(restante[e.trecho.length])));
+      if (!entrada) break;
+      if (!grupos.has(entrada.detalhe)) grupos.set(entrada.detalhe, new Set());
+      grupos.get(entrada.detalhe).add(entrada.local);
+      restante = restante.slice(entrada.trecho.length).trimStart();
+      if (restante.startsWith('|')) restante = restante.slice(1).trimStart();
+    }
+    const linhas = [...grupos].map(([detalhe, locais]) =>
+      '<span class="hp-quick-obtain-group"><span class="hp-quick-obtain-places">' +
+      escapeHtml([...locais].join(' · ')) +
+      '</span><span class="hp-quick-obtain-note">' + escapeHtml(detalhe) + '</span></span>');
+    if (restante) linhas.push('<span class="hp-quick-obtain-group hp-quick-obtain-prose">' + escapeHtml(restante) + '</span>');
+    return linhas.join('');
+  }
+
   function preencherRespostasRapidas() {
     const resHost = document.getElementById('directAnswers');
     if (!resHost) return;
@@ -621,7 +916,7 @@ async function hpDexRender() {
 
     resHost.innerHTML = `
       <div><small>COMO EVOLUIR</small><strong>${evoText}</strong></div>
-      <div><small>ONDE OBTER</small><strong>${rec.obtaining || 'Obtenção não registrada nesta edição.'}</strong></div>
+      <div><small>ONDE OBTER</small><strong class="hp-quick-obtain">${organizarObtencaoRapida(rec)}</strong></div>
       <div><small>DIFERENÇA DESTA EDIÇÃO</small><strong>${CURRENT_GAME === 'za' ? 'Combate em tempo real; recarga em segundos' : 'Consulte os detalhes da edição'}</strong></div>
     `;
   }
@@ -752,7 +1047,7 @@ async function hpDexRender() {
     const allMoves = (moveTable && moveTable[CURRENT_METHOD]) || [];
     const moves = allMoves.filter(m => `${m.name||m.movement||''} ${m.type||''}`.toLocaleLowerCase('pt-BR').includes(MOVE_QUERY.toLocaleLowerCase('pt-BR')));
     const panel = document.getElementById('specieshint');
-    if(panel) panel.innerHTML = `<div class="hp-review-meta"><div class="hp-review-chip"><span class="hp-review-kicker">STATUS DA EDIÇÃO</span><strong class="hp-review-status">${rec.review_status === 'approved' ? 'Revisado' : 'Revisão parcial'}</strong></div><div class="hp-review-chip"><span class="hp-review-kicker">ÚLTIMA REVISÃO</span><strong class="hp-review-date">${rec.last_review || 'Data não informada'}</strong></div></div><div class="hp-review-note"><div class="hp-review-label">O QUE VOCÊ ENCONTRA AQUI</div><p class="hp-review-description">${rec.learnset_notes || 'Movimentos listados para esta edição; auditoria factual em andamento.'}</p></div>`;
+    if(panel) panel.innerHTML = `<div class="hp-review-meta"><div class="hp-review-chip"><span class="hp-review-kicker">STATUS DA EDIÇÃO</span><strong class="hp-review-status">${rec.review_status === 'approved' ? 'Revisado' : 'Revisão parcial'}</strong></div><div class="hp-review-chip"><span class="hp-review-kicker">ÚLTIMA REVISÃO</span><strong class="hp-review-date">${rec.last_review || 'Data não informada'}</strong></div></div><div class="hp-review-note"><div class="hp-review-label">O QUE VOCÊ ENCONTRA AQUI</div><p class="hp-review-description">${escapeHtml(notaPublicaMovimentos(rec))}</p></div>`;
     document.getElementById('learnbadge').textContent = `${GAME_NAMES[CURRENT_GAME]||CURRENT_GAME} · ${moves.length} REGISTROS`;
     
     if (moves && moves.length > 0) {
@@ -834,11 +1129,34 @@ function hpDexTheme(){
 (function(){
   'use strict';
   const script = document.currentScript;
+  async function carregarEstiloLegado() {
+    if (!script?.src || !/\/heypikachu\/data@main\/hp-dex\/hp-dex\.js(?:[?#]|$)/i.test(script.src)) return;
+    const antigo = document.querySelector('link[rel="stylesheet"][href*="/heypikachu/data@main/hp-dex/hp-dex.css"]');
+    if (!antigo) return;
+    try {
+      const janela = Math.floor(Date.now() / 300000);
+      const resposta = await fetch(`https://raw.githubusercontent.com/heypikachu/data/main/hp-dex/runtime-manifest.json?v=${janela}`, {
+        cache: 'no-store', credentials: 'omit'
+      });
+      if (!resposta.ok) return;
+      const { schema, commit } = await resposta.json();
+      if (schema !== 1 || typeof commit !== 'string' || !/^[a-f0-9]{40}$/.test(commit)) return;
+      const estilo = document.createElement('link');
+      estilo.rel = 'stylesheet';
+      estilo.href = antigo.href.replace('/data@main/', `/data@${commit}/`).split('?')[0];
+      estilo.onload = () => antigo.remove();
+      estilo.onerror = () => estilo.remove();
+      antigo.after(estilo);
+    } catch {
+      // A ficha mantém a folha já carregada quando o manifesto está inacessível.
+    }
+  }
   const template = "\n\n<div class=\"subbar\"><div class=\"subinner\"><div class=\"breadcrumb\">Hey!Pikachu › H!P DEX › <strong id=\"crumb\">Carregando...</strong></div><label class=\"searchbox\"><span aria-hidden=\"true\">⌕</span><input id=\"dexQuickSearch\" placeholder=\"Buscar movimentos nesta ficha...\" type=\"search\"/></label></div></div>\n<main class=\"main\">\n<div class=\"alpha\"><span>HEY!PIKACHU / ENCICLOPÉDIA NACIONAL / PT-BR</span><strong>H!P DEX • FICHAS POR EDIÇÃO</strong></div>\n<div id=\"pokedexpage\">\n<nav aria-label=\"Navegação pela Pokédex Nacional\" class=\"hp-dex-neighbors\" id=\"hpDexNeighbors\"></nav>\n<section class=\"hero\">\n<div class=\"heroleft\">\n<div class=\"pretitle\"><span class=\"no\" id=\"hero-number\">#0000</span><span id=\"herogen\">CARREGANDO...</span></div>\n<h1 id=\"hero-name\">Carregando</h1>\n<div class=\"japan-line\" id=\"hero-japanese\"></div>\n<p class=\"hero-sub\" id=\"hero-species\">Carregando descrição...</p>\n<div class=\"chips\" id=\"hero-types\"></div>\n<div class=\"herostatus\" id=\"hero-status\"></div>\n<div aria-live=\"polite\" class=\"hp-selected-game\">\n<span>JOGO SELECIONADO</span>\n<strong id=\"heroSelectedGame\">---</strong>\n</div>\n</div>\n<div class=\"heroart\" id=\"hero-art\">\n<div class=\"heroflag\" id=\"heroEra\">--</div>\n<img alt=\"Sprite\" class=\"pokeart\" id=\"charart\" style=\"display:none;\"/>\n<div class=\"form-image-error\" id=\"formArtworkPending\"><div><span class=\"symbol\">◈</span>Carregando...</div></div>\n</div>\n</section>\n<div class=\"controls\">\n<div class=\"gamecontrol\">\n<div class=\"joy\">🎮</div>\n<div style=\"min-width:0;flex:1\">\n<div class=\"gamelabel\">VOCÊ ESTÁ EXPLORANDO</div>\n<strong class=\"gamecurrent\" id=\"gamecurrent\">...</strong>\n<span class=\"gamemeta\" id=\"gamemeta\">Geração IX · Dados por edição</span>\n</div>\n<button class=\"changegame\" id=\"pickgame\">\n<span>Trocar jogo</span>\n<svg fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" style=\"margin-left: 6px; transform: translateY(1px);\" viewbox=\"0 0 24 24\" width=\"14\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg>\n</button>\n</div>\n<div class=\"actions\">\n<button aria-pressed=\"false\" class=\"secondarybtn\" id=\"shinybtn\">✧ Brilhante</button>\n<div aria-label=\"Visual por sexo\" class=\"sex-control\" id=\"gendercontrols\">\n<button aria-pressed=\"true\" class=\"sexbtn\" id=\"maleBtn\" title=\"Mostrar aparência masculina\" type=\"button\"><svg class=\"hp-sex-symbol\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" viewbox=\"0 0 32 32\"><circle cx=\"12\" cy=\"20\" r=\"6.5\"></circle><path d=\"M17 15 27 5M20 5h7v7\"></path></svg></button>\n<button aria-pressed=\"false\" class=\"sexbtn\" id=\"femaleBtn\" title=\"Mostrar aparência feminina\" type=\"button\"><svg class=\"hp-sex-symbol\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" viewbox=\"0 0 32 32\"><circle cx=\"16\" cy=\"12\" r=\"7\"></circle><path d=\"M16 19v10M10 25h12\"></path></svg></button>\n</div>\n<button aria-haspopup=\"dialog\" class=\"secondarybtn\" id=\"formsbtn\" type=\"button\">◈ Formas <span id=\"formBadge\">1</span></button>\n</div>\n</div>\n<div class=\"contextbar\"><span id=\"contexttext\">Carregando contexto...</span><span class=\"small\" id=\"coverage\">...</span></div>\n<nav class=\"jumpnav\" id=\"jumpnav\">\n<a class=\"active\" href=\"#guia-rapido\">◉ Visão geral</a><a href=\"#entradas\">▤ Pokédex</a><a href=\"#evs\">◈ EVs</a><a href=\"#defesas\">🛡 Tipos</a><a href=\"#evolucao\">↗ Evolução</a><a href=\"#localizacao\">⌖ Localização</a><a href=\"#movimentos\">✦ Movimentos</a><a href=\"#biologia\">⚥ Biologia</a><a href=\"#universo\">★ Universo</a>\n</nav>\n<div class=\"content\">\n<section class=\"section full hp-direct\" id=\"guia-rapido\"><div class=\"sectitle\"><h2><b>⚡</b> <span id=\"direct-title\">Respostas rápidas</span></h2><span class=\"caption\">ENCONTRE EM SEGUNDOS</span></div><div class=\"hp-direct-grid\" id=\"directAnswers\"></div></section>\n<section class=\"section full\" id=\"entradas\" style=\"background: transparent; border: none; box-shadow: none; padding: 0;\">\n<div class=\"hp-pokedex-device\">\n<div class=\"hp-pokedex-header\">\n<div class=\"hp-pokedex-lights\">\n<div class=\"hp-light-blue\"></div>\n<div class=\"hp-light-small red\"></div>\n<div class=\"hp-light-small yellow\"></div>\n<div class=\"hp-light-small green\"></div>\n</div>\n<h2 class=\"hp-pokedex-title\">Entradas da Pokédex <span>TEXTOS DO JOGO</span></h2>\n</div>\n<div class=\"hp-pokedex-body\">\n<div class=\"hp-pokedex-screen\">\n<div class=\"hp-screen-glare\"></div>\n<div class=\"hp-pokedex-text\" id=\"dexentry\"></div>\n</div>\n<div class=\"hp-pokedex-footer\">Tradução adaptada para o português, preservando o significado e a essência da descrição original da Pokédex.</div>\n</div>\n</div>\n</section>\n<section class=\"section\" id=\"atributos\">\n<div class=\"sectitle\"><h2><b>▥</b> Atributos e habilidades</h2><span class=\"caption\">BASE STATS</span></div>\n<div class=\"statslist\" id=\"statslist\"></div>\n<div class=\"stat-insight\" id=\"statInsight\"></div>\n<div class=\"statfoot\"><span id=\"stattotalLabel\">Total</span><span id=\"stattotal\">0</span></div>\n<div id=\"abilities\"></div>\n</section>\n<section class=\"section\" id=\"evs\">\n<div class=\"sectitle\"><h2><b>◈</b> Pontos de EVs</h2><span class=\"caption\">VALORES DE ESFORÇO</span></div>\n<p class=\"subnote\">Recompensa de treinamento ao derrotar este Pokémon. O sistema varia conforme a geração selecionada.</p>\n<div id=\"evDisplay\"></div>\n</section>\n<section class=\"section\" id=\"defesas\"><div class=\"sectitle\"><h2><b>🛡</b> Tipos e efetividades</h2><span class=\"caption\">DEFESA</span></div><p style=\"color:var(--muted);font-size:12px;margin:0 0 12px\">Veja rapidamente quais tipos oferecem mais perigo no contexto selecionado.</p><div class=\"factgrid\" id=\"defenses\"></div><div class=\"hint\">ⓘ As resistências podem variar quando a tabela de tipos muda ao longo das gerações.</div></section>\n<section class=\"section\" id=\"evolucao\">\n<div class=\"sectitle\"><h2><b>↗</b> Linha evolutiva</h2><span class=\"caption\">LINHA EVOLUTIVA</span></div>\n<div class=\"evo\" id=\"evoLine\"></div>\n<div class=\"form-spotlight\"><div><strong>Transformações e formas</strong><small>Selecionadas conforme o jogo ativo</small></div><button class=\"secondarybtn\" id=\"formsInline\" type=\"button\">Explorar formas ↗</button></div>\n<div id=\"formsinfo\"></div>\n</section>\n<section class=\"section\" id=\"localizacao\"><div class=\"sectitle\"><h2><b>⌖</b> Onde encontrar?</h2><span class=\"caption\">NO JOGO ATUAL</span></div><div id=\"location\"></div></section>\n<section class=\"section full\" id=\"movimentos\">\n<div class=\"sectitle\"><h2><b>✦</b> Movimentos aprendidos</h2><span class=\"caption\" id=\"learnbadge\">MOVIMENTOS POR MÉTODO</span></div>\n<div class=\"hint hp-review-panel\" id=\"specieshint\" style=\"margin-bottom:22px\"></div>\n<div class=\"movetools\"><div class=\"minitabs\" id=\"movetools\"><button class=\"sel\" data-method=\"level\">Por nível</button><button data-method=\"evolution\">Ao evoluir</button><button data-method=\"tm\">TM / HM</button><button data-method=\"egg\">Ovo</button><button data-method=\"tutor\">Tutor</button><button data-method=\"tr\">TR</button></div><input class=\"input\" id=\"moveSearch\" placeholder=\"⌕ Procurar movimento...\" type=\"search\"/></div>\n<div class=\"tablewrap\" id=\"learncontent\"></div>\n</section>\n<section class=\"section full\" id=\"biologia\">\n<div class=\"sectitle\"><h2><b>⚥</b> Biologia e Reprodução</h2><span class=\"caption\">DADOS DA ESPÉCIE E DO JOGO</span></div>\n<div class=\"hp-bio-layout\"><div class=\"hp-bio-panel\"><h3>Informações da espécie</h3><div class=\"factgrid\" id=\"speciesfacts\"></div></div><div class=\"hp-bio-panel\"><h3>Reprodução e características</h3><div class=\"factgrid\" id=\"breeding\"></div><div class=\"sex-visual-wrap\" id=\"sexVisualNote\"></div><div class=\"morphology\" id=\"morphology\"></div></div></div>\n</section>\n<section class=\"section full\" id=\"universo\">\n<div class=\"sectitle\"><h2><b>★</b> Além dos jogos principais</h2><span class=\"caption\">ANIME, SPIN-OFFS E HISTÓRIA</span></div>\n<div class=\"stateempty\">Registros do anime e spin-offs serão incluídos somente após conferência específica.</div>\n</section>\n</div>\n</div>\n</main>\n<div class=\"modalback\" id=\"gamemodal\"><div class=\"modal\"><div class=\"modalhead\"><div><h2>Escolha o jogo que quer explorar</h2></div><button class=\"close\" id=\"closegame\">✕</button></div><div class=\"modalbody\" id=\"gamegrid\"></div><div class=\"modalnote\">🟢 Revisado · 🟠 Parcial · ⚪ Beta</div></div></div><div class=\"formmodal\" id=\"formModal\"><div class=\"formdialog\"><div class=\"formdialog-head\"><div><h2>Formas do Pokémon</h2></div><button class=\"form-close\" id=\"closeForms\">✕</button></div><div class=\"form-choices\" id=\"formChoices\"></div></div></div>";
   const bootstrap = async () => {
     const app = document.querySelector('#hp-dex-app[data-pokemon]');
     if (!app || app.dataset.hpDexBooted === 'true') return;
     app.dataset.hpDexBooted='true';
+    carregarEstiloLegado();
     if (!app.querySelector('#pokedexpage')) app.insertAdjacentHTML('beforeend',template);
     try { await hpDexRender(); }
     catch(e) { console.error('H!P DEX - falha ao inicializar:', e); }

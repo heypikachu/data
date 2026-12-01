@@ -27,6 +27,12 @@ TIMEOUT = 18
 RETRIES = 2
 
 
+class FetchError(RuntimeError):
+    def __init__(self, url, cause):
+        super().__init__(f"Falha ao consultar {url}: {cause}")
+        self.status = getattr(cause, "code", None)
+
+
 class DexMarker(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -62,9 +68,13 @@ def fetch(url):
                 return data.decode(charset, errors="replace")
         except (HTTPError, URLError, TimeoutError, OSError, ValueError) as exc:
             last_exc = exc
+            # 429 é limite do servidor, não prova de página inexistente.
+            # Evitar multiplicar requisições que já foram recusadas.
+            if isinstance(exc, HTTPError) and exc.code in (404, 410, 429):
+                break
             if attempt < RETRIES:
                 time.sleep(attempt + 1)
-    raise RuntimeError(f"Falha ao consultar {url}: {last_exc}")
+    raise FetchError(url, last_exc)
 
 
 def read_feed():
@@ -154,15 +164,38 @@ def official_alternate(url):
     return urlunparse(("https", "dex.heypikachu.com", parsed.path, "", "", ""))
 
 
-def verified_url(slug, post_url):
-    # Prioridade ao permalink curto; se não for roteado, usar permalink Blogger no domínio oficial.
-    candidates = [f"{SITE}/{slug}", official_alternate(post_url)]
+def feed_confirms_permalink(slug, entry, canonical):
+    # Somente conteúdo da postagem pública, não título ou resumo, e URL
+    # alternate da mesma entrada. Não aceitar um endereço adivinhado.
+    if not entry or not canonical or official_alternate(alternate_url(entry)) != canonical:
+        return False
+    if detect_slugs(entry.get("content", {}).get("$t", "")) != {slug}:
+        return False
+    parsed = urlparse(canonical)
+    return (parsed.hostname == "dex.heypikachu.com" and
+            bool(re.fullmatch(r"/[0-9]{4}/[0-9]{2}/[a-z0-9-]+\.html", parsed.path)))
+
+
+def verified_url(slug, post_url, entry=None):
+    canonical = official_alternate(post_url)
+    # O feed público e a identidade do JSON local são independentes da
+    # capacidade do runner de consultar a página individual.
+    candidates = [f"{SITE}/{slug}", canonical]
     for candidate in dict.fromkeys(x for x in candidates if x):
-        try:
-            if slug in detect_slugs(fetch(candidate)):
-                return candidate
-        except RuntimeError:
-            pass
+        for url in (candidate, candidate + "?m=1"):
+            try:
+                slugs = detect_slugs(fetch(url))
+                if slug in slugs:
+                    return url
+                print(f"AVISO: {slug}: marcador ausente em {url}; encontrados: {sorted(slugs)}", file=sys.stderr)
+            except RuntimeError as exc:
+                print(f"AVISO: {slug}: {url}: {exc}", file=sys.stderr)
+                if getattr(exc, "status", None) == 429:
+                    if url == canonical and feed_confirms_permalink(slug, entry, canonical):
+                        print(f"Confirmado pelo conteúdo do feed público (HTTP 429 na página): {canonical}")
+                        return canonical
+                    # Não repetir a mesma rota em modo mobile sob rate limit.
+                    break
     return None
 
 
@@ -188,7 +221,7 @@ def main():
             if old.get("published") is True and old.get("url", "").startswith(SITE + "/"):
                 # Preserva permalinks oficiais atuais; não troca links aprovados.
                 continue
-            chosen = verified_url(slug, url)
+            chosen = verified_url(slug, url, entry)
             if not chosen:
                 print(f"AVISO: página de {name} sem URL funcional confirmada; registro mantido", file=sys.stderr)
                 continue

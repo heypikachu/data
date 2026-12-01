@@ -88,9 +88,12 @@
       "description": "Pegada da espécie exibida nas Pokédex históricas.",
       "icon": {
         "name": "F0001.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0001.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0001.png",
         "alt": "Pegada da Pokédex de Bulbasaur"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/bulbasaur/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0001.png"
     }
   },
   "spin_off_games": {

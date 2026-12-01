@@ -87,9 +87,12 @@
       "description": "Representação da pegada de Ivysaur utilizada na Pokédex clássica.",
       "icon": {
         "name": "F0002.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0002.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0002.png",
         "alt": "Pegada de Ivysaur"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/ivysaur/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0002.png"
     }
   },
   "spin_off_games": {

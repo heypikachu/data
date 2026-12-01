@@ -27679,9 +27679,12 @@
       "description": "Pegada da espécie usada em interfaces históricas da Pokédex.",
       "icon": {
         "name": "F0007.png",
-        "url": "https://archives.bulbagarden.net/media/upload/8/87/F0007.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0007.png",
         "alt": "Pegada da Pokédex de Squirtle"
-      }
+      },
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/squirtle/footprint.png",
+      "status": "present",
+      "previous_source": "https://archives.bulbagarden.net/media/upload/8/87/F0007.png"
     }
   },
   "spin_off_games": {

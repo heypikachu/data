@@ -3,17 +3,29 @@
   "project": "dexH!P",
   "status": "Beta · Em desenvolvimento",
   "latest": {
-    "version": "4.89",
-    "date": "2026-11-27",
-    "title": "Novas fichas de Kanto e habilidades mais completas",
+    "version": "4.90",
+    "date": "2026-11-30",
+    "title": "Sprites históricos por jogo e novas fichas de Kanto",
     "changes": [
-      "Novas fichas disponíveis: Bulbasaur, Squirtle, Wartortle, Blastoise, Caterpie e Metapod.",
-      "Habilidades principais, secundárias e ocultas com identificação e descrição de seus efeitos em português, respeitando a edição e a forma selecionadas.",
-      "Formato corporal e pegadas com apresentação aprimorada. Pokémon sem pegada identificável recebem um card especial com uma Poké Bola dourada.",
-      "Melhorias na navegação entre fichas e na estabilidade da exibição das informações."
+      "Novo sistema visual: sprites e modelos correspondentes ao jogo selecionado, com ampliação nítida da pixel art clássica e preservação das animações originais quando disponíveis.",
+      "Novas fichas disponíveis: Butterfree, Weedle, Kakuna, Beedrill e Pidgey. A dexH!P já reúne 16 espécies de Kanto.",
+      "Navegação entre fichas com reconhecimento automático de novas publicações e sincronização periódica dos links da Pokédex.",
+      "Respostas rápidas mais organizadas, com agrupamento dos locais de obtenção e redução de informações repetidas.",
+      "Seção de movimentos aprendidos com notas explicativas mais claras e específicas para cada edição."
     ]
   },
   "history": [
+    {
+      "version": "4.89",
+      "date": "2026-11-27",
+      "title": "Novas fichas de Kanto e habilidades mais completas",
+      "changes": [
+        "Novas fichas disponíveis: Bulbasaur, Squirtle, Wartortle, Blastoise, Caterpie e Metapod.",
+        "Habilidades principais, secundárias e ocultas com identificação e descrição de seus efeitos em português, respeitando a edição e a forma selecionadas.",
+        "Formato corporal e pegadas com apresentação aprimorada. Pokémon sem pegada identificável recebem um card especial com uma Poké Bola dourada.",
+        "Melhorias na navegação entre fichas e na estabilidade da exibição das informações."
+      ]
+    },
     {
       "version": "4.88",
       "date": "2026-11-23",

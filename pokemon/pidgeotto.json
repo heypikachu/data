@@ -83,13 +83,14 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Pidgeotto",
-      "description": "Registro original da pegada em Pokémon Emerald; hospedagem H!P e transparência ainda a revisar.",
+      "description": "Símbolo original da pegada utilizado na Pokédex, com fundo transparente.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/pidgeotto/footprint.png",
       "icon": {
         "name": "F0017.png",
-        "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/pidgeotto/footprint.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0017.png",
         "alt": "Pegada original de Pidgeotto"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {

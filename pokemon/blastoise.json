@@ -110,9 +110,11 @@
       "description": "Ilustração usada em interfaces históricas da Pokédex.",
       "icon": {
         "name": "F0009.png",
-        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEX4+PgAAAAAAAAAAAAAAAAAAAAAAAD4+PgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADW1T24AAAAAXRSTlMAQObYZgAAAAlwSFlzAAALEgAACxIB0t1+/AAAAC9JREFUCJljYEACLA5QhosLlO/iAhZzATFcwBIgAJIC0Q5EMhigmhAmIzHgloIBAAQcDdELOr5aAAAAAElFTkSuQmCC",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0009.png",
         "alt": "Pegada de Blastoise"
-      }
+      },
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/blastoise/footprint.png",
+      "status": "present"
     }
   },
   "records": {
