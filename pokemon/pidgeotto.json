@@ -89,7 +89,8 @@
         "name": "F0017.png",
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0017.png",
         "alt": "Pegada original de Pidgeotto"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {
