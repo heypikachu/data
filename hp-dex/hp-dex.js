@@ -376,12 +376,85 @@ async function hpDexRender() {
     return alado && largura > 0 && altura > 0 && largura / altura >= 1.25;
   }
 
+  // WebP animado pode ter uma tela quadrada de 512 px mesmo com asas
+  // muito abertas. Não confundir a tela do arquivo com a silhueta.
+  function spriteModernoCandidato(url, morfologia) {
+    const corpo = morfologia?.body_shape;
+    const descricao = [corpo?.official_category, corpo?.name].filter(Boolean).join(' ');
+    const alado = /(?:\basas?\b|\balad[oa]s?\b)/i.test(descricao) || /(?:^|\/)Body(?:09|13)\.webp$/i.test(corpo?.icon?.url || '');
+    // Pidgey é a referência de escala já aprovada; nunca aplicar o novo extra.
+    return alado && /\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.(?:gif|webp)(?:[?#]|$)/i.test(url || '') &&
+      !/\/16\.(?:gif|webp)(?:[?#]|$)/i.test(url || '');
+  }
+
+  function spriteModernoLargoConhecido(url, largura, altura, morfologia) {
+    if (!spriteModernoCandidato(url, morfologia)) return false;
+    // Compensação por arquivo/edição, não por espécie em todos os jogos.
+    // Fallback independente de WebCodecs para os três modelos apontados
+    // pelo proprietário. Inclui as variantes normal, shiny e por sexo.
+    if (/\/versions\/generation-ix\/legends-za\/(?:(?:shiny|female)\/)*(?:6|17|18)\.webp(?:[?#]|$)/i.test(url)) return true;
+    return gifModernoAladoLargo(url, largura, altura, morfologia);
+  }
+
+  function proporcaoSilhuetaSprite(pixels, largura, altura) {
+    let esquerda = largura, topo = altura, direita = -1, base = -1;
+    for (let y = 0; y < altura; y++) {
+      for (let x = 0; x < largura; x++) {
+        if (pixels[(y * largura + x) * 4 + 3] < 32) continue;
+        esquerda = Math.min(esquerda, x);
+        direita = Math.max(direita, x);
+        topo = Math.min(topo, y);
+        base = Math.max(base, y);
+      }
+    }
+    return direita < 0 ? 0 : (direita - esquerda + 1) / (base - topo + 1);
+  }
+
+  // Classificação de uma animação completa por amostras distribuídas no
+  // tempo, nunca pelo quadro aleatório que estiver na tela. A escala só
+  // muda uma vez por carregamento; sem redimensionar a cada batida de asa.
+  async function analisarSpriteModernoLargo(url, morfologia) {
+    if (!spriteModernoCandidato(url, morfologia) || typeof ImageDecoder !== 'function') return false;
+    const tipo = /\.gif(?:[?#]|$)/i.test(url) ? 'image/gif' : 'image/webp';
+    let decoder;
+    try {
+      if (!(await ImageDecoder.isTypeSupported(tipo))) return false;
+      const resposta = await fetch(url, {cache:'force-cache', credentials:'omit'});
+      if (!resposta.ok) return false;
+      decoder = new ImageDecoder({data:await resposta.arrayBuffer(), type:tipo});
+      await decoder.tracks.ready;
+      const total = decoder.tracks.selectedTrack?.frameCount || 0;
+      // WebP estático não recebe compensação, mesmo que seja largo.
+      if (total < 2) return false;
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d', {willReadFrequently:true});
+      if (!ctx) return false;
+      const amostras = Math.min(total, 9);
+      let largos = 0;
+      for (let i = 0; i < amostras; i++) {
+        const {image: quadro} = await decoder.decode({frameIndex:Math.round(i * (total - 1) / (amostras - 1))});
+        try {
+          const fator = Math.min(1, 128 / Math.max(quadro.displayWidth, quadro.displayHeight));
+          canvas.width = Math.max(1, Math.round(quadro.displayWidth * fator));
+          canvas.height = Math.max(1, Math.round(quadro.displayHeight * fator));
+          ctx.drawImage(quadro, 0, 0, canvas.width, canvas.height);
+          if (proporcaoSilhuetaSprite(ctx.getImageData(0, 0, canvas.width, canvas.height).data, canvas.width, canvas.height) >= 1.25) largos++;
+        } finally { quadro.close(); }
+        // Exigir dois quadros largos; evitar ampliar por uma pose isolada.
+        if (largos >= 2) return true;
+      }
+    } catch {
+      // Sem suporte de decodificação/CORS, preservar a escala anterior.
+    } finally { if (decoder) decoder.close(); }
+    return false;
+  }
+
   function atualizarImagem(rec) {
     const img = document.getElementById('charart');
     const pending = document.getElementById('formArtworkPending');
     if (!img || !pending) return;
     limparEscalaSpriteRetro(img);
-    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif');
+    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif', 'hp-hero-wide-motion');
     img.style.removeProperty('--hp-modern-transform');
     const charizardLegado = pokemonId === 'charizard' && !app.dataset.hpDexRuntimeCommit;
     if (charizardLegado) {
@@ -420,6 +493,14 @@ async function hpDexRender() {
         }
         img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
         img.classList.toggle('hp-hero-winged-gif', gifModernoAladoLargo(url, img.naturalWidth, img.naturalHeight, POKEDEX_DATA.morphology));
+        const largoConhecido = spriteModernoLargoConhecido(url, img.naturalWidth, img.naturalHeight, POKEDEX_DATA.morphology);
+        img.classList.toggle('hp-hero-wide-motion', largoConhecido);
+        if (!largoConhecido && spriteModernoCandidato(url, POKEDEX_DATA.morphology)) {
+          const carregamento = img.onload;
+          analisarSpriteModernoLargo(url, POKEDEX_DATA.morphology).then(largo => {
+            if (largo && img.onload === carregamento && img.currentSrc === url) img.classList.add('hp-hero-wide-motion');
+          });
+        }
         if (imagemModernaEstatica && !/\/champions\//i.test(url)) ampliarAreaVisivelRetro(img, url, 0.93);
         img.style.display = 'block';
         pending.style.display = 'none';
