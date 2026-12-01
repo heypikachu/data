@@ -22739,13 +22739,91 @@
         "description": "Professor Oak possui um Spearow capaz de usar Mirror Move.",
         "title_pt_note": "Tradução editorial; conferir edição brasileira.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PS039"
+      },
+      {
+        "code": "PS042",
+        "title_en": "Do Do That Doduo",
+        "title_pt": "VS Doduo",
+        "title": "VS Doduo",
+        "title_ja": "VS ドードー",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 42,
+        "description": "Oak utiliza seu Spearow no confronto com Yellow.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS042"
+      },
+      {
+        "code": "PS052",
+        "title_en": "Growing Out of Gengar",
+        "title_pt": "VS Gengar",
+        "title": "VS Gengar",
+        "title_ja": "VS ゲンガー",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 52,
+        "description": "Dois Spearow aparecem em lembrança da usina abandonada.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS052"
+      },
+      {
+        "code": "PS056",
+        "title_en": "The Coming of Slowpoke (Eventually)",
+        "title_pt": "VS Slowpoke",
+        "title": "VS Slowpoke",
+        "title_ja": "VS ヤドン",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 56,
+        "description": "Spearow de Oak aparece em uma gravação.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS056"
+      },
+      {
+        "code": "PS096",
+        "title_en": "Number One Donphan",
+        "title_pt": "VS Donphan",
+        "title": "VS Donphan",
+        "title_ja": "VS ドンファン",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 96,
+        "description": "Acompanha Oak durante uma conversa com Elm.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS096"
+      },
+      {
+        "code": "PS179",
+        "title_en": "The Last Battle XIII",
+        "title_pt": "A batalha final XIII",
+        "title": "A batalha final XIII",
+        "title_ja": "最終決戦 XIII",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 179,
+        "description": "Um exemplar auxilia na batalha da Ilex Forest.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS179"
+      },
+      {
+        "code": "PS446",
+        "title_en": "Weavile Wobbles But It Won't Fall Down",
+        "title_pt": "VS Weavile",
+        "title": "VS Weavile",
+        "title_ja": "VS マニューラ",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 446,
+        "description": "Um treinador possui Spearow na Safari Zone.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS446"
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1350 registros diretos, 104 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 208 registros históricos de transferência/evento/Dream World e 401 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1559 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 8 registros adicionais e 0 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 12 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +16 episódios, +6 filmes, +0 animações e +12 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1350 registros diretos, 104 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 208 registros históricos de transferência/evento/Dream World e 401 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1559 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 8 registros adicionais e 0 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 12 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +16 episódios, +6 filmes, +0 animações e +12 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes. Inventário de Pokémon Adventures ampliado com capítulos e títulos EN/JA confrontados com os índices; PT editorial identificado; capturas e outros mangás permanecem em revisão.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Spearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/21/index.json",
@@ -22772,7 +22850,9 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_PCNY_event_Pok%C3%A9mon_distributions_in_Generation_II",
       "https://www.serebii.net/anime/dex/021.shtml",
       "https://www.wikidex.net/wiki/Spearow",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes",
+      "https://www.serebii.net/manga/dex/021.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Adventures_rounds"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",

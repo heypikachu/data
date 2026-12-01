@@ -23418,13 +23418,104 @@
         "description": "Um Fearow selvagem captura Bill após sua transformação; Red o captura.",
         "title_pt_note": "Tradução editorial; conferir edição brasileira.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/PS009"
+      },
+      {
+        "code": "PS056",
+        "title_en": "The Coming of Slowpoke (Eventually)",
+        "title_pt": "VS Slowpoke",
+        "title": "VS Slowpoke",
+        "title_ja": "VS ヤドン",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 56,
+        "description": "O Fearow do presidente do fã-clube Pokémon conhece Pay Day.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS056"
+      },
+      {
+        "code": "PS096",
+        "title_en": "Number One Donphan",
+        "title_pt": "VS Donphan",
+        "title": "VS Donphan",
+        "title_ja": "VS ドンファン",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 96,
+        "description": "Um Fearow selvagem sobrevoa New Bark Town.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS096"
+      },
+      {
+        "code": "PS174",
+        "title_en": "The Last Battle VIII",
+        "title_pt": "A batalha final VIII",
+        "title": "A batalha final VIII",
+        "title_ja": "最終決戦 VIII",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 174,
+        "description": "Um Fearow aparece em lembrança perto da Tin Tower.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS174"
+      },
+      {
+        "code": "PS309",
+        "title_en": "Moving Past Milotic",
+        "title_pt": "VS Milotic",
+        "title": "VS Milotic",
+        "title_ja": "VS ミロカロス",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 309,
+        "description": "Um exemplar é visto no Battle Pike.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS309"
+      },
+      {
+        "code": "PS314",
+        "title_en": "A Sketchy Smattering of Smeargle",
+        "title_pt": "VS Smeargle",
+        "title": "VS Smeargle",
+        "title_ja": "VS ドーブル",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 314,
+        "description": "Fearow do Battle Pike aparece em lembrança.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS314"
+      },
+      {
+        "code": "PS317",
+        "title_en": "Sneaky Like Shedinja",
+        "title_pt": "VS Shedinja",
+        "title": "VS Shedinja",
+        "title_ja": "VS ヌケニン",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 317,
+        "description": "O Fearow de Oak aparece em lembrança.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS317"
+      },
+      {
+        "code": "PS418",
+        "title_en": "Deprogramming Porygon-Z",
+        "title_pt": "VS Porygon-Z",
+        "title": "VS Porygon-Z",
+        "title_ja": "VS ポリゴンZ",
+        "series": "Pokémon Adventures",
+        "category": "Mangá",
+        "chapter": 418,
+        "description": "Um treinador possui Fearow na Battle Frontier.",
+        "title_pt_note": "Tradução editorial; conferir edição brasileira.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS418"
       }
     ]
   },
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 0 registros adicionais e 8 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 15 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +8 episódios, +5 filmes, +2 animações e +13 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 0 registros adicionais e 8 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente. Revisão de transferências da geração II para I: 15 registros adicionais e 3 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial. Ampliação de mídias e spin-offs: +8 episódios, +5 filmes, +2 animações e +13 jogos derivados; títulos PT editoriais identificados, imagens não inventadas. Inventário de mangás e verificação completa de mídias ainda pendentes. Inventário de Pokémon Adventures ampliado com capítulos e títulos EN/JA confrontados com os índices; PT editorial identificado; capturas e outros mangás permanecem em revisão.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/index.json",
@@ -23454,7 +23545,9 @@
       "https://www.smogon.com/rb/articles/yellow_japanese_blue_legality_changes",
       "https://www.serebii.net/anime/dex/022.shtml",
       "https://www.wikidex.net/wiki/Fearow",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_episodes",
+      "https://www.serebii.net/manga/dex/022.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Adventures_rounds"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
