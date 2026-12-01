@@ -74,6 +74,12 @@ function selftest(){
   const corrupted=Buffer.from(good);corrupted[20]^=1;assert.throws(()=>checkImage(corrupted));
   const bicolor=Buffer.alloc(64,255);bicolor.set([98,98,98,255],20);const orig=encode({w:4,h:4,pixels:bicolor});assert.throws(()=>prepare(orig));assert.deepEqual(decode(prepare(orig,true)).pixels.filter((_,i)=>i%4===3),d.pixels.filter((_,i)=>i%4===3));
   assert.throws(()=>prepare(opaque,true));
+  // Original bicolor indexado de 16×16: pixels da silhueta não podem mudar.
+  const source=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAABlBMVEX///9iYmLq5sVhAAAAIUlEQVQImWNgAAMWARDiswAh9g9QxPyAgfEAFDE0gBEDAJRWB8CEkp4UAAAAAElFTkSuQmCC','base64');
+  const src=decode(source),dst=checkImage(prepare(source,true));
+  assert.equal(dst.w,src.w);assert.equal(dst.h,src.h);
+  for(let i=0;i<src.pixels.length;i+=4){assert.equal(dst.pixels[i+3],src.pixels[i]===255?0:255);if(dst.pixels[i+3])assert.deepEqual(dst.pixels.subarray(i,i+3),src.pixels.subarray(i,i+3));}
+
   const fp={name:'Pegada',description:'Original',source:'https://example.org/original',icon:{name:'F0001.png',url:prefix+dir+'F0001.png',alt:'Pegada'}};
   const item={number:'0001',morphology:{footprint:fp}};assert.equal(validateFootprint(item,()=>good),'present');
   assert.throws(()=>validateFootprint(item,()=>opaque));assert.throws(()=>validateFootprint(item,()=>{throw Error('Arquivo ausente');}));
