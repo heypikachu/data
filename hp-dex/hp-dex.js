@@ -366,12 +366,22 @@ async function hpDexRender() {
     }
   }
 
+  // Ampliação exclusiva de GIFs modernos, alados e de enquadramento largo.
+  // O formato corporal evita aplicar a regra a todos os Pokémon do tipo Voador.
+  function gifModernoAladoLargo(url, largura, altura, morfologia) {
+    if (!/\/versions\/generation-(?:vi|vii|viii|ix)\/[^?#]+\.gif(?:[?#]|$)/i.test(url || '')) return false;
+    const corpo = morfologia?.body_shape;
+    const descricao = [corpo?.official_category, corpo?.name].filter(Boolean).join(' ');
+    const alado = /(?:\basas?\b|\balad[oa]s?\b)/i.test(descricao) || /(?:^|\/)Body(?:09|13)\.webp$/i.test(corpo?.icon?.url || '');
+    return alado && largura > 0 && altura > 0 && largura / altura >= 1.25;
+  }
+
   function atualizarImagem(rec) {
     const img = document.getElementById('charart');
     const pending = document.getElementById('formArtworkPending');
     if (!img || !pending) return;
     limparEscalaSpriteRetro(img);
-    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion');
+    img.classList.remove('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif');
     img.style.removeProperty('--hp-modern-transform');
     const charizardLegado = pokemonId === 'charizard' && !app.dataset.hpDexRuntimeCommit;
     if (charizardLegado) {
@@ -409,6 +419,7 @@ async function hpDexRender() {
           img.style.maxHeight = 'min(390px, 84%)';
         }
         img.classList.toggle('hp-hero-modern-motion', imagemModernaEstatica);
+        img.classList.toggle('hp-hero-winged-gif', gifModernoAladoLargo(url, img.naturalWidth, img.naturalHeight, POKEDEX_DATA.morphology));
         if (imagemModernaEstatica && !/\/champions\//i.test(url)) ampliarAreaVisivelRetro(img, url, 0.93);
         img.style.display = 'block';
         pending.style.display = 'none';
