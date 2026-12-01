@@ -259,3 +259,52 @@ test('notas públicas de movimentos preservam informação editorial e não exib
   assert.equal(formatar({learnset_notes:'Crédito obrigatório: autor da imagem.'}),'Crédito obrigatório: autor da imagem.');
   assert.match(formatar({}),/auditoria factual em andamento/);
 });
+
+test('hero: apenas GIF moderno de Pokémon alado e largo recebe ampliação',()=>{
+  const a=ENGINE.indexOf('  function gifModernoAladoLargo(');
+  const b=ENGINE.indexOf('  function atualizarImagem(',a);
+  assert.ok(a>=0&&b>a);
+  const aplicar=vm.runInNewContext('(()=>{'+ENGINE.slice(a,b)+'return gifModernoAladoLargo;})()');
+  const base='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/';
+  const gif=base+'generation-vii/ultra-sun-ultra-moon/17.gif';
+  const asas={body_shape:{official_category:'Asas',name:'Corpo alado'}};
+  const multiplo={body_shape:{official_category:'Múltiplas asas'}};
+  assert.equal(aplicar(gif,115,86,asas),true);
+  assert.equal(aplicar(gif,124,124,asas),false);
+  assert.equal(aplicar(gif,36,49,asas),false);
+  assert.equal(aplicar(gif,115,86,{}),false);
+  assert.equal(aplicar(gif,115,86,multiplo),true);
+  assert.equal(aplicar(gif.replace('generation-vii','generation-v'),115,86,asas),false);
+  assert.equal(aplicar(gif.replace('.gif','.png'),115,86,asas),false);
+  assert.equal(aplicar(gif.replace('.gif','.webp'),115,86,asas),false);
+  assert.equal(aplicar('https://example.com/other/home/17.gif',115,86,asas),false);
+  assert.match(ENGINE,/classList\.remove\('hp-hero-3ds', 'hp-hero-modern-motion', 'hp-hero-winged-gif'\)/);
+  assert.match(ENGINE,/classList\.toggle\('hp-hero-winged-gif', gifModernoAladoLargo/);
+});
+test('Pidgey e Pidgeotto usam pegadas H!P com transparência RGBA',()=>{
+  const zlib=require('node:zlib');
+  for(const [species,number,expectedPixels] of [['pidgey','0016',43],['pidgeotto','0017',53]]){
+    const j=JSON.parse(fs.readFileSync(path.join(__dirname,'..','pokemon',species+'.json'),'utf8'));
+    assert.equal(j.morphology.footprint.icon.url,'https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F'+number+'.png');
+    const data=fs.readFileSync(path.join(__dirname,'..','pokemon','media','footprints','F'+number+'.png'));
+    assert.equal(data.readUInt32BE(16),16);
+    assert.equal(data.readUInt32BE(20),16);
+    assert.equal(data[25],6);
+    let at=8,parts=[];
+    while(at<data.length){const size=data.readUInt32BE(at);if(data.toString('ascii',at+4,at+8)==='IDAT')parts.push(data.subarray(at+8,at+8+size));at+=size+12;}
+    const raw=zlib.inflateSync(Buffer.concat(parts));assert.equal(raw.length,16*(1+16*4));
+    let prior=Buffer.alloc(64),count=0;
+    for(let y=0;y<16;y++){
+      const row=Buffer.alloc(64),start=y*65,filter=raw[start];
+      for(let x=0;x<64;x++){
+        const a=x>=4?row[x-4]:0,b=prior[x],c=x>=4?prior[x-4]:0;
+        const p=a+b-c,pa=Math.abs(p-a),pb=Math.abs(p-b),pc=Math.abs(p-c);
+        const predictor=[0,a,b,Math.floor((a+b)/2),pa<=pb&&pa<=pc?a:pb<=pc?b:c][filter];
+        row[x]=(raw[start+1+x]+predictor)&255;
+      }
+      for(let x=3;x<64;x+=4)if(row[x]===255)count++;else assert.equal(row[x],0);
+      prior=row;
+    }
+    assert.equal(count,expectedPixels);
+  }
+});
