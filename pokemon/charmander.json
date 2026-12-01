@@ -66,9 +66,12 @@
       "description": "Registro clássico da pegada de Charmander, utilizado nas Pokédex de gerações anteriores.",
       "icon": {
         "name": "F0004.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0004.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0004.png",
         "alt": "Pegada de Charmander na Pokédex"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/charmander/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0004.png"
     }
   },
   "spin_off_games": {

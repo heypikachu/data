@@ -66,9 +66,12 @@
       "description": "Registro clássico da pegada de Charmeleon na Pokédex, utilizado historicamente em jogos de gerações anteriores.",
       "icon": {
         "name": "F0005.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0005.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0005.png",
         "alt": "Ilustração da pegada oficial de Charmeleon"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/charmeleon/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0005.png"
     }
   },
   "spin_off_games": {

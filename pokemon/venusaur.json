@@ -98,9 +98,12 @@
       "description": "Registro da pegada histórica de Venusaur na Pokédex.",
       "icon": {
         "name": "F0003.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0003.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0003.png",
         "alt": "Pegada de Venusaur"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/venusaur/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0003.png"
     }
   },
   "spin_off_games": {

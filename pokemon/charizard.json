@@ -82,9 +82,12 @@
       "description": "Ilustração da pegada de Charizard registrada na Pokédex. O desenho clássico existe nas gerações III, IV e V, com versão refeita nos remakes de Brilliant Diamond e Shining Pearl.",
       "icon": {
         "name": "F0006.png",
-        "url": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0006.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0006.png",
         "alt": "Ilustração da pegada de Charizard"
-      }
+      },
+      "status": "present",
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/charizard/footprint.png",
+      "previous_source": "https://archives.bulbagarden.net/wiki/Special:Redirect/file/F0006.png"
     }
   },
   "spin_off_games": {

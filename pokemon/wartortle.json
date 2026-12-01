@@ -87,9 +87,12 @@
       "description": "Ilustração usada em interfaces históricas da Pokédex.",
       "icon": {
         "name": "F0008.png",
-        "url": "https://archives.bulbagarden.net/media/upload/8/81/F0008.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0008.png",
         "alt": "Pegada da Pokédex de Wartortle"
-      }
+      },
+      "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/wartortle/footprint.png",
+      "status": "present",
+      "previous_source": "https://archives.bulbagarden.net/media/upload/8/81/F0008.png"
     }
   },
   "spin_off_games": {
