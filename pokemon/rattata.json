@@ -463,7 +463,68 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bite",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Counter",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Defense Curl",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Fury Swipes",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 18,
+            "accuracy": 80,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Headbutt",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Screech",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 85,
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          }
+        ]
       },
       "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Métodos especiais incluem pré-evoluções, eventos e transferências quando identificados. A conferência independente de todos os dados continua em andamento.",
       "last_review": "30/11/2026",
@@ -865,7 +926,68 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bite",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Counter",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Defense Curl",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Fury Swipes",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 18,
+            "accuracy": 80,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Headbutt",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Screech",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 85,
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          }
+        ]
       },
       "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Métodos especiais incluem pré-evoluções, eventos e transferências quando identificados. A conferência independente de todos os dados continua em andamento.",
       "last_review": "30/11/2026",
@@ -28603,7 +28725,68 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bite",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Counter",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Defense Curl",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Fury Swipes",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 18,
+            "accuracy": 80,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Headbutt",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Screech",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 85,
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          }
+        ]
       },
       "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Métodos especiais incluem pré-evoluções, eventos e transferências quando identificados. A conferência independente de todos os dados continua em andamento.",
       "last_review": "30/11/2026",
@@ -28950,7 +29133,68 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bite",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Counter",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Defense Curl",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Fury Swipes",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 18,
+            "accuracy": 80,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Headbutt",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Screech",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 85,
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          }
+        ]
       },
       "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Métodos especiais incluem pré-evoluções, eventos e transferências quando identificados. A conferência independente de todos os dados continua em andamento.",
       "last_review": "30/11/2026",
@@ -29261,7 +29505,68 @@
         "tr": [],
         "egg": [],
         "tutor": [],
-        "other": []
+        "other": [
+          {
+            "name": "Bite",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Counter",
+            "method": "other",
+            "type": "Lutador",
+            "category": "Físico",
+            "power": "—",
+            "accuracy": 100,
+            "pp": 20,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Defense Curl",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Fury Swipes",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 18,
+            "accuracy": 80,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Headbutt",
+            "method": "other",
+            "type": "Normal",
+            "category": "Físico",
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          },
+          {
+            "name": "Screech",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": 85,
+            "pp": 40,
+            "note": "Transferência retroativa por Time Capsule de Gold, Silver ou Crystal de idioma compatível; requer golpe existente na geração I."
+          }
+        ]
       },
       "learnset_notes": "Movimentos e propriedades históricas específicos desta edição. Métodos especiais incluem pré-evoluções, eventos e transferências quando identificados. A conferência independente de todos os dados continua em andamento.",
       "last_review": "30/11/2026",
@@ -29395,7 +29700,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 6 registros adicionais e 2 notas de origem complementadas, sem duplicar o mesmo golpe no método other. A liberação editorial continua pendente.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 6 registros adicionais e 2 notas de origem complementadas, sem duplicar o mesmo golpe no método other. A liberação editorial continua pendente. Revisão de transferências da geração II para I: 30 registros adicionais e 0 notas de evento refinadas; compatibilidade regional preservada. Auditoria permanece parcial.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/19/index.json",
@@ -29415,7 +29720,10 @@
       "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js",
       "https://bulbapedia.bulbagarden.net/wiki/Pleasant_Forest_(Dream_World)",
       "https://www.serebii.net/blackwhite/dreamworldattacks.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Dream_World"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Dream_World",
+      "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)/Generation_I_learnset",
+      "https://bulbapedia.bulbagarden.net/wiki/Time_Capsule",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
