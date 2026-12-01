@@ -93,7 +93,8 @@
         "name": "F0015.png",
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0015.png",
         "alt": "Registro da pegada de Beedrill na Pokédex"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {
