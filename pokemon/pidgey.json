@@ -83,11 +83,11 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Pidgey",
-      "description": "Registro original da pegada em Pokémon Emerald; hospedagem H!P e transparência ainda a revisar.",
+      "description": "Símbolo original da pegada utilizado na Pokédex, com fundo transparente.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/pidgey/footprint.png",
       "icon": {
         "name": "F0016.png",
-        "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/pidgey/footprint.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0016.png",
         "alt": "Pegada original de Pidgey"
       }
     }
