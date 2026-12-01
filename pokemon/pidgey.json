@@ -89,7 +89,8 @@
         "name": "F0016.png",
         "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0016.png",
         "alt": "Pegada original de Pidgey"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {
