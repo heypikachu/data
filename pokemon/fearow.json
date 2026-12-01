@@ -5837,7 +5837,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -6041,7 +6041,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -6627,7 +6627,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -6831,7 +6831,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -7412,7 +7412,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -7616,7 +7616,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -8261,7 +8261,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -8455,7 +8455,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -9118,7 +9118,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -9312,7 +9312,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -9860,7 +9860,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -10650,7 +10650,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -11429,7 +11429,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -11752,7 +11752,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5
+            "pp": 10
           },
           {
             "name": "Tailwind",
@@ -12221,7 +12221,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -12544,7 +12544,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5
+            "pp": 10
           },
           {
             "name": "Tailwind",
@@ -13029,7 +13029,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -13133,7 +13133,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -13834,7 +13834,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -13938,7 +13938,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -14633,7 +14633,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -14737,7 +14737,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -15437,7 +15437,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 41
           },
           {
@@ -15541,7 +15541,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -16287,7 +16287,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -16391,7 +16391,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -17202,7 +17202,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -17306,7 +17306,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -18122,7 +18122,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -18226,7 +18226,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -19039,7 +19039,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -19143,7 +19143,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM19"
           },
           {
@@ -19939,7 +19939,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 29
           },
           {
@@ -20072,7 +20072,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM50"
           },
           {
@@ -20355,7 +20355,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 29
           },
           {
@@ -20488,7 +20488,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM50"
           },
           {
@@ -20763,7 +20763,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -20916,7 +20916,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -21443,7 +21443,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "level": 36
           },
           {
@@ -21596,7 +21596,7 @@
             "category": "Status",
             "power": "—",
             "accuracy": "—",
-            "pp": 5,
+            "pp": 10,
             "machine": "TM51"
           },
           {
@@ -23003,7 +23003,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/index.json",
@@ -23017,7 +23017,11 @@
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_V_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_VI_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)/Generation_VII_learnset",
-      "https://bulbapedia.bulbagarden.net/wiki/Egg_Move"
+      "https://bulbapedia.bulbagarden.net/wiki/Egg_Move",
+      "https://github.com/Scotts-Thoughts/pokemon-data",
+      "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js",
+      "https://pokemondb.net/move/roost",
+      "https://bulbapedia.bulbagarden.net/wiki/Roost_(move)"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
@@ -23091,7 +23095,62 @@
         "format": "PNG RGBA 16x16; fundo branco original removido; silhueta cinza preservada",
         "visible_pixels": 69
       },
-      "egg_transfer_source": "https://bulbapedia.bulbagarden.net/wiki/Egg_Move"
+      "egg_transfer_source": "https://bulbapedia.bulbagarden.net/wiki/Egg_Move",
+      "historical_attributes": {
+        "source": "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js",
+        "records_compared": 1689,
+        "scope": "Confronto de tipo, categoria, poder, precisão e PP por geração em 29 edições, incluindo tabelas regionais e dominante existentes. Fonte secundária com referências parcialmente compartilhadas; não certifica peculiaridades de todas as edições.",
+        "roost_pp_corrections": 40,
+        "corrections_by_game": {
+          "diamond": 2,
+          "pearl": 2,
+          "platinum": 2,
+          "heartgold": 2,
+          "soulsilver": 2,
+          "black": 1,
+          "white": 1,
+          "black2": 2,
+          "white2": 2,
+          "x": 2,
+          "y": 2,
+          "omega-ruby": 2,
+          "alpha-sapphire": 2,
+          "sun": 2,
+          "moon": 2,
+          "ultra-sun": 2,
+          "ultra-moon": 2,
+          "lets-go-pikachu": 2,
+          "lets-go-eevee": 2,
+          "brilliant-diamond": 2,
+          "shining-pearl": 2
+        },
+        "exceptions": "Sonic Boom conserva 20 fixo na geração II. Edições japonesas e Let's Go não incluídas neste confronto por geração."
+      },
+      "learnset_crosscheck": {
+        "source": "https://github.com/Scotts-Thoughts/pokemon-data",
+        "scope": "Confronto de listas históricas de aprendizado direto por grupo de edição, incluindo níveis, evolução, nomes de TM/HM, tutor e ovos. Para evoluídos anteriores a BDSP, golpes de ovo da pré-evolução são classificados como método adicional, não aprendizado direto.",
+        "groups_checked": [
+          "red_blue",
+          "yellow",
+          "gold_silver",
+          "crystal",
+          "ruby_sapphire",
+          "emerald",
+          "firered_leafgreen",
+          "diamond_pearl",
+          "platinum",
+          "heartgold_soulsilver",
+          "black_white",
+          "black2_white2",
+          "x_y",
+          "omega_ruby_alpha_sapphire",
+          "sun_moon",
+          "ultra_sun_ultra_moon",
+          "brilliant_diamond_shining_pearl"
+        ],
+        "regional_forms": "Alola Sun/Moon e Ultra Sun/Ultra Moon: aprendizado direto confrontado. A referência secundária lista transferências de gerações anteriores à introdução das formas; não foram incorporadas sem comprovação de legalidade.",
+        "limitations": "Revisão por grupo de edição; variantes japonesas, Let's Go, eventos, métodos especiais, códigos de máquina fora de BDSP e inventário de mídias ainda não certificados."
+      }
     }
   }
 }
