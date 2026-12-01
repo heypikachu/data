@@ -10200,7 +10200,7 @@
             "power": 60,
             "accuracy": "—",
             "pp": 20,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Steel Wing",
@@ -10210,7 +10210,7 @@
             "power": 70,
             "accuracy": 90,
             "pp": 25,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Uproar",
@@ -10990,7 +10990,7 @@
             "power": 60,
             "accuracy": "—",
             "pp": 20,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Steel Wing",
@@ -11000,7 +11000,7 @@
             "power": 70,
             "accuracy": 90,
             "pp": 25,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Uproar",
@@ -11832,7 +11832,7 @@
             "power": 60,
             "accuracy": "—",
             "pp": 20,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Steel Wing",
@@ -11842,7 +11842,7 @@
             "power": 70,
             "accuracy": 90,
             "pp": 25,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Feather Dance",
@@ -12624,7 +12624,7 @@
             "power": 60,
             "accuracy": "—",
             "pp": 20,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Steel Wing",
@@ -12634,7 +12634,7 @@
             "power": 70,
             "accuracy": 90,
             "pp": 25,
-            "note": "Aprendido por Spearow antes de evoluir (ovo)."
+            "note": "Aprendido por Spearow antes de evoluir (ovo). Também obtido por Spearow no Pokémon Dream World (Windswept Sky) e conservado após a evolução; encontro histórico no Entralink."
           },
           {
             "name": "Feather Dance",
@@ -23003,7 +23003,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1271 registros diretos, 322 métodos adicionais na forma base; 0 registros de forma por edição, 0 golpes diretos e 0 outros nessas formas. Acrescentados 203 registros históricos de transferência/evento/Dream World e 223 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Registrado o compartilhamento de golpes de ovo na creche para a forma evoluída (sem eliminar o aprendizado pré-evolutivo). Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 1689 registros de atributos de golpes; 40 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 0 registros adicionais e 8 notas de origem complementadas, sem duplicar o mesmo golpe no método other. Mantida a nomenclatura Feint Attack do catálogo atual (Faint Attack na geração V). A liberação editorial continua pendente.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/22/index.json",
@@ -23021,7 +23021,10 @@
       "https://github.com/Scotts-Thoughts/pokemon-data",
       "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js",
       "https://pokemondb.net/move/roost",
-      "https://bulbapedia.bulbagarden.net/wiki/Roost_(move)"
+      "https://bulbapedia.bulbagarden.net/wiki/Roost_(move)",
+      "https://bulbapedia.bulbagarden.net/wiki/Windswept_Sky_(Dream_World)",
+      "https://www.serebii.net/blackwhite/dreamworldattacks.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Dream_World"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",

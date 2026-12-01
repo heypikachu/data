@@ -12765,7 +12765,7 @@
             "power": 100,
             "accuracy": 75,
             "pp": 15,
-            "note": "Troca com uma edição compatível do grupo Black 2 White 2 após aprendizado nessa edição."
+            "note": "Troca com uma edição compatível do grupo Black 2 White 2 após aprendizado nessa edição. Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           },
           {
             "name": "Covet",
@@ -12896,6 +12896,16 @@
             "accuracy": "—",
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Me First",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           }
         ]
       },
@@ -13571,7 +13581,7 @@
             "power": 100,
             "accuracy": 75,
             "pp": 15,
-            "note": "Troca com uma edição compatível do grupo Black 2 White 2 após aprendizado nessa edição."
+            "note": "Troca com uma edição compatível do grupo Black 2 White 2 após aprendizado nessa edição. Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           },
           {
             "name": "Covet",
@@ -13702,6 +13712,16 @@
             "accuracy": "—",
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Me First",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           }
         ]
       },
@@ -14565,6 +14585,26 @@
             "accuracy": "—",
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Iron Tail",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 100,
+            "accuracy": 75,
+            "pp": 15,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
+          },
+          {
+            "name": "Me First",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           }
         ]
       },
@@ -15428,6 +15468,26 @@
             "accuracy": "—",
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
+          },
+          {
+            "name": "Iron Tail",
+            "method": "other",
+            "type": "Aço",
+            "category": "Físico",
+            "power": 100,
+            "accuracy": 75,
+            "pp": 15,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
+          },
+          {
+            "name": "Me First",
+            "method": "other",
+            "type": "Normal",
+            "category": "Status",
+            "power": "—",
+            "accuracy": "—",
+            "pp": 20,
+            "note": "Distribuição histórica pelo Pokémon Dream World (Pleasant Forest): Rattata no nível 10, recebido no Entralink."
           }
         ]
       },
@@ -29335,7 +29395,7 @@
   "audit": {
     "status": "partial",
     "review_date": "01/12/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Em 01/12: pegada original preparada e vinculada à hospedagem própria; confrontados os nomes, níveis, TMs, evolução e golpes de ovo em Brilliant Diamond e Shining Pearl. Auditoria integral ainda pendente. Confronto adicional em 17 grupos históricos de edição e 2100 registros de atributos de golpes; 0 correções de PP de Roost (10 nas gerações IV–VIII). Auditoria editorial permanece parcial. Revisão específica do Dream World em 01/12/2026: 8 rotas históricas conferidas nas quatro edições da geração V; 6 registros adicionais e 2 notas de origem complementadas, sem duplicar o mesmo golpe no método other. A liberação editorial continua pendente.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/19/index.json",
@@ -29352,7 +29412,10 @@
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/10091/index.json",
       "https://pokemondb.net/pokedex/rattata/moves/8",
       "https://github.com/Scotts-Thoughts/pokemon-data",
-      "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js"
+      "https://github.com/Scotts-Thoughts/pokemon-data/blob/main/moves/moves.js",
+      "https://bulbapedia.bulbagarden.net/wiki/Pleasant_Forest_(Dream_World)",
+      "https://www.serebii.net/blackwhite/dreamworldattacks.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Dream_World"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
