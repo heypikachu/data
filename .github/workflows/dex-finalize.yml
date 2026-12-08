@@ -1,0 +1,52 @@
+name: dexH!P - Validação editorial final
+on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: ID da execução de preenchimento editorial
+        required: true
+      expected:
+        description: Quantidade de candidatos
+        default: '100'
+  workflow_run:
+    workflows: ['dexH!P - Preenchimento editorial']
+    types: [completed]
+  pull_request:
+    paths:
+      - scripts/dex_finalize.py
+      - scripts/dex_verify.py
+      - tests/test_dex_finalize.py
+      - .github/workflows/dex-finalize.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 -m unittest discover -s tests
+  finalize:
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run || github.event.workflow_run.id }}
+          pattern: dex-filled-*
+          path: filled
+      - name: Validar candidatos
+        env:
+          EXPECTED: ${{ inputs.expected || '100' }}
+        run: |
+          python3 scripts/dex_finalize.py --input filled --expected "$EXPECTED"
+          python3 scripts/dex_verify.py --input filled --output filled/direct-moves-verification.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-finalized
+          path: filled/
+          retention-days: 30
