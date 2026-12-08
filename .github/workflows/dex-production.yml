@@ -37,11 +37,13 @@ jobs:
           [[ "$DATA_REF" =~ ^[a-zA-Z0-9][a-zA-Z0-9._/-]*$ ]]
           read -ra SPECIES_LIST <<< "$SPECIES"
           git fetch origin "$DATA_REF"
-          python3 scripts/audit_dex_production.py --ref FETCH_HEAD "${SPECIES_LIST[@]}"
+          python3 scripts/audit_dex_production.py --prepare-dir prepared --ref FETCH_HEAD "${SPECIES_LIST[@]}"
       - name: Arquivar relatório
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: dex-production-report
-          path: dex-production-report.json
+          path: |
+            dex-production-report.json
+            prepared/pokemon/
           if-no-files-found: warn
