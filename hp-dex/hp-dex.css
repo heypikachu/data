@@ -188,3 +188,24 @@
     scale: 1.06;
   }
 }
+
+/* H!P DEX | Colunas independentes (09/12/2026): Linha evolutiva sobe para baixo dos EVs.
+   O tema usa grid 2 colunas por linha: a linha de baixo so comeca depois do bloco
+   mais alto da linha de cima, e sobrava um vao embaixo dos EVs quando Atributos
+   era mais alto. Com float, cada coluna empilha sozinha, sem mudar o visual
+   dos cards, a ordem no celular, nem os blocos de largura total.
+   Esquerda: Atributos + Tipos (+ Localizacao). Direita: EVs + Linha evolutiva. */
+#hp-dex-app .content{display:block}
+#hp-dex-app .content::after{content:"";display:block;clear:both}
+#hp-dex-app .content>.section:not(.full){float:left;width:calc(50% - 9px);box-sizing:border-box;margin:0 0 18px}
+#hp-dex-app .content>.section:not(.full):nth-child(even){float:right}
+#hp-dex-app .content>.section.full{clear:both;width:100%;box-sizing:border-box;margin:0 0 18px}
+#hp-dex-app .content>.section.full:last-child{margin-bottom:0}
+@media(max-width:980px){
+  #hp-dex-app .content>.section:not(.full){width:calc(50% - 6px);margin-bottom:12px}
+  #hp-dex-app .content>.section.full{margin-bottom:12px}
+}
+@media(max-width:730px){
+  #hp-dex-app .content>.section:not(.full),
+  #hp-dex-app .content>.section.full{float:none;width:100%;margin-bottom:12px}
+}
