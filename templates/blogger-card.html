@@ -1,0 +1,70 @@
+<!-- H!P DEX | Capa social personalizada da espécie: {{NAME}} -->
+<img class="hp-dex-social-cover" src="{{COVER_URL}}" alt="{{ALT}}" title="{{TITLE}}" width="1200" height="630" decoding="async" style="display:none!important;" />
+<!-- H!P DEX | Carregador unico imutavel (release automatica) -->
+<div class="hp-dex-entry" id="hp-dex-app" data-pokemon="{{SLUG}}" data-number="{{NUMBER}}"></div>
+<script defer src="https://cdn.jsdelivr.net/gh/heypikachu/data@main/hp-dex/hp-dex-loader.js"></script>
+<!-- H!P DEX V4 | Tipografia refinada, mantendo largura e layout do card -->
+<style>
+.hp-seo-card{
+  --hp-seo-gold:#e09711;--hp-seo-goldlight:#ffcb67;--hp-seo-ink:#f6f8fc;--hp-seo-muted:#c8d2e4;--hp-seo-line:#37475f;
+  box-sizing:border-box!important;display:block!important;position:relative;isolation:isolate;clear:both;
+  width:calc(100% - 48px)!important;max-width:1202px!important;margin:18px auto 28px!important;
+  padding:clamp(17px,2vw,24px)!important;border:1px solid rgba(224,151,17,.48)!important;
+  border-top:3px solid var(--hp-seo-gold)!important;border-radius:18px!important;
+  background:linear-gradient(145deg,#1a2330 0%,#202d3e 100%)!important;color:var(--hp-seo-ink)!important;
+  box-shadow:0 9px 30px rgba(0,0,0,.12);font-family:Arial,Helvetica,sans-serif!important;
+  font-size:13px!important;line-height:1.58!important;overflow:hidden;
+}
+.hp-seo-card,.hp-seo-card *{box-sizing:border-box!important;font-family:Arial,Helvetica,sans-serif!important;text-shadow:none!important;-webkit-font-smoothing:antialiased}
+.hp-seo-card .hp-seo-inner{position:relative;max-width:100%;}
+.hp-seo-card .hp-seo-kicker{display:inline-flex;align-items:center;margin:0 0 10px;padding:5px 9px;
+  border-radius:999px;background:#e097111f;color:var(--hp-seo-goldlight)!important;
+  border:1px solid #e0971138;font-size:10px!important;font-weight:700!important;letter-spacing:.04em;text-transform:uppercase}
+.hp-seo-card .hp-seo-title{margin:0 0 13px!important;color:var(--hp-seo-ink)!important;
+  font-size:clamp(20px,2vw,25px)!important;line-height:1.3!important;font-weight:700!important;letter-spacing:-.015em}
+.hp-seo-card .hp-seo-title span{color:var(--hp-seo-goldlight)!important}
+.hp-seo-card .hp-seo-lead{margin:0 0 10px!important;color:var(--hp-seo-ink)!important;
+  font-size:13.5px!important;line-height:1.7!important;font-weight:500!important}
+.hp-seo-card .hp-seo-text{margin:0 0 11px!important;color:var(--hp-seo-muted)!important;
+  font-size:13px!important;line-height:1.72!important;font-weight:400!important}
+.hp-seo-card .hp-seo-highlight{margin:15px 0!important;padding:12px 15px!important;border:0!important;
+  border-left:3px solid var(--hp-seo-gold)!important;border-radius:11px!important;background:#ffffff08!important}
+.hp-seo-card .hp-seo-highlight p{margin:0 0 5px!important;color:var(--hp-seo-ink)!important;
+  font-size:13px!important;line-height:1.65!important;font-weight:500!important}
+.hp-seo-card .hp-seo-highlight small{display:block;color:#b4c2d8!important;font-size:10.5px!important;font-style:italic}
+.hp-seo-card .hp-seo-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:9px!important;margin:15px 0 0!important}
+.hp-seo-card .hp-seo-mini{min-width:0;padding:11px 12px!important;border:1px solid var(--hp-seo-line)!important;
+  border-radius:11px!important;background:#ffffff08!important}
+.hp-seo-card .hp-seo-mini .label{display:block;margin-bottom:4px;color:#b4c2d8!important;
+  font-size:10px!important;font-weight:600!important;letter-spacing:.025em;text-transform:uppercase}
+.hp-seo-card .hp-seo-mini .value{display:block;margin:0!important;padding:0!important;background:none!important;
+  color:var(--hp-seo-ink)!important;font-family:inherit!important;font-size:15px!important;
+  font-weight:650!important;line-height:1.4!important;white-space:normal!important;overflow-wrap:anywhere}
+.hp-seo-card .hp-seo-mini .value.small{font-size:12.5px!important}
+.hp-seo-card .hp-seo-details{margin:13px 0 0!important;border:1px solid var(--hp-seo-line)!important;border-radius:11px!important;background:#ffffff06!important;overflow:hidden}
+.hp-seo-card .hp-seo-details summary{cursor:pointer;padding:12px 14px;color:var(--hp-seo-goldlight)!important;font-size:12.5px!important;font-weight:650!important;list-style-position:inside}
+.hp-seo-card .hp-seo-details[open] summary{border-bottom:1px solid var(--hp-seo-line)}
+.hp-seo-card .hp-seo-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:11px}
+.hp-seo-card .hp-seo-stat-grid>div{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border-radius:8px;background:#ffffff08!important;font-size:11px;color:var(--hp-seo-muted)}
+.hp-seo-card .hp-seo-stat-grid strong{color:var(--hp-seo-ink)!important;font-weight:650!important}
+@media(max-width:760px){.hp-seo-card{width:calc(100% - 24px)!important;padding:17px!important;margin:14px auto 22px!important;border-radius:15px!important}.hp-seo-card .hp-seo-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hp-seo-card .hp-seo-title{font-size:21px!important}}
+@media(max-width:430px){.hp-seo-card{width:calc(100% - 16px)!important;padding:14px!important}.hp-seo-card .hp-seo-grid{gap:7px!important}.hp-seo-card .hp-seo-mini{padding:9px!important}.hp-seo-card .hp-seo-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hp-seo-card" aria-label="Introdução à Pokédex de {{NAME}}">
+  <div class="hp-seo-inner">
+    <div class="hp-seo-kicker">H!P DEX &#8226; Ficha enciclopédica</div>
+    <h2 class="hp-seo-title"><span>{{NAME}}</span>: Pokédex, tipos, evoluções e movimentos nos jogos de Pokémon</h2>
+    <p class="hp-seo-lead">{{LEAD}}</p>
+    <p class="hp-seo-text">Na H!P DEX, você pode consultar dados por jogo, habilidades, atributos, fraquezas, resistências, formas especiais, localização e movimentos. Selecione a edição para descobrir quais recursos estão disponíveis em cada aventura.</p>
+    <p class="hp-seo-text">{{EVOLUTION}}</p>
+    <div class="hp-seo-highlight"><p>{{ENTRY}}</p><small>{{ENTRY_SOURCE}}</small></div>
+    <div class="hp-seo-grid">
+      <div class="hp-seo-mini"><span class="label">Nome japonês</span><div class="value small">{{JAPANESE}}</div></div>
+      <div class="hp-seo-mini"><span class="label">Altura</span><div class="value">{{HEIGHT}}</div></div>
+      <div class="hp-seo-mini"><span class="label">Peso</span><div class="value">{{WEIGHT}}</div></div>
+      <div class="hp-seo-mini"><span class="label">Grupos de ovos</span><div class="value small">{{EGGS}}</div></div>
+    </div>
+    <details class="hp-seo-details"><summary>Atributos base de {{NAME}}</summary><div class="hp-seo-stat-grid">{{STATS}}</div></details>
+  </div>
+</section>
