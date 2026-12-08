@@ -1,0 +1,130 @@
+name: dexH!P - Preenchimento editorial
+on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: ID da execução dex-mass que contém os candidatos
+        required: true
+      start:
+        description: Primeiro número (intervalo contido no lote de origem)
+        required: true
+        default: '18'
+      end:
+        description: Último número (máximo 100)
+        required: true
+        default: '117'
+  pull_request:
+    paths:
+      - scripts/dex_fill.py
+      - scripts/dex_media_catalog.py
+      - tests/test_dex_fill.py
+      - .github/workflows/dex-fill.yml
+permissions:
+  contents: read
+  actions: read
+env:
+  ARGOS_CHUNK_TYPE: MINISBD
+  OMP_NUM_THREADS: '2'
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 -m unittest discover -s tests
+      - id: plan
+        env:
+          START: ${{ inputs.start || '18' }}
+          END: ${{ inputs.end || '117' }}
+        run: |
+          echo "matrix=$(python3 scripts/dex_mass.py plan --start "$START" --end "$END")" >> "$GITHUB_OUTPUT"
+  fill:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run || '48172221811' }}
+          pattern: dex-mass-*
+          path: input
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            ~/.cache/argos-translate
+            .dex-fill-cache
+          key: dex-fill-v1-${{ matrix.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            dex-fill-v1-${{ matrix.id }}-
+      - name: Instalar tradutor offline
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check argostranslate==1.11.0
+      - name: Preencher candidatos existentes
+        if: always()
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          PY=python3
+          if [ -x .venv/bin/python ]; then PY=.venv/bin/python; fi
+          "$PY" scripts/dex_fill.py --input input --output dex-filled --start "$START" --end "$END" --translate --wiki
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            ~/.cache/argos-translate
+            .dex-fill-cache
+          key: dex-fill-v1-${{ matrix.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-filled-${{ matrix.id }}
+          path: dex-filled/
+          retention-days: 30
+          if-no-files-found: warn
+  report:
+    needs: [plan,fill]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: dex-filled-*
+          path: filled
+      - name: Consolidar
+        env:
+          START: ${{ inputs.start || '18' }}
+          END: ${{ inputs.end || '117' }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, os, collections
+          root=pathlib.Path('filled');root.mkdir(exist_ok=True)
+          rows={}
+          for p in root.rglob('fill-batch-report.json'):
+              for x in json.loads(p.read_text())['items']:
+                  if x['number'] in rows:raise RuntimeError('Número duplicado')
+                  rows[x['number']]=x
+          wanted=range(int(os.environ['START']),int(os.environ['END'])+1)
+          items=[rows.get(i,{'number':i,'state':'missing','ready':False}) for i in wanted]
+          counts=collections.Counter()
+          for x in items:counts.update(x.get('changes',{}))
+          out={'requested':len(items),'states':dict(collections.Counter(x['state'] for x in items)),'changes':dict(counts),'ready':sum(x.get('ready') is True for x in items),'items':items}
+          (root/'fill-report.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          print({k:v for k,v in out.items() if k!='items'})
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dex-filled-report
+          path: filled/fill-report.json
+          retention-days: 30
