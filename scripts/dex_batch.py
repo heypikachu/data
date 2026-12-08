@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 import audit_dex_production as auditor
+import dex_editorial as editorial
 
 ROOT = Path(__file__).resolve().parents[1]
 API = 'https://pokeapi.co/api/v2/'
@@ -191,7 +192,7 @@ def form_name(slug,form):
 def flavor(sp,key,group):
     versions=VERSION_NAMES.get(key,{key})
     entries=[x for x in sp.get('flavor_text_entries',[]) if api_name(x['version']) in versions]
-    for lang in ('pt-BR','pt'):
+    for lang in ('pt-BR','pt-br','pt'):
         for x in entries:
             if api_name(x['language'])==lang:
                 value=' '.join(x['flavor_text'].split())
@@ -318,6 +319,40 @@ def source_audit(d,variants,source):
             results.append(row)
     return results
 
+def technical_review(d,variants,t,folder):
+    """Compare historical fields against source data, without erasing curated exceptions."""
+    findings=[]
+    slug=d['species']
+    for edition,r in d['records'].items():
+        group=EDITION.get(edition)
+        if not group or group not in t.groups:continue
+        gen=int(t.groups[group]['generation_id'])
+        eligible=[v for v in variants if group in groups_of(v)]
+        def compare(unit,v,path):
+            if not v:return
+            stats,names,ev=stats_for(v,gen)
+            types=[label(api_name(x['type']),TYPES) for x in past_value(v,'past_types',gen,'types')]
+            candidates={'stats':stats,'stat_names':names,'types':types}
+            if gen>=3 and group not in ('lets-go-pikachu-lets-go-eevee','legends-arceus','legends-za'):candidates['ev_yield']=ev
+            candidates['defenses']=t.defenses([api_name(x['type']) for x in past_value(v,'past_types',gen,'types')],gen)
+            for k,value in candidates.items():
+                if k=='defenses':
+                    a={x['type']:x['multiplier'] for x in unit.get(k,[]) or []}
+                    b={x['type']:x['multiplier'] for x in value}
+                    if a==b:continue
+                elif unit.get(k)==value:continue
+                findings.append({'path':path+'.'+k,'current':unit.get(k),'expected':value,'status':'review_required'})
+            for k,value in sprite_for(v,group,gen,edition).items():
+                if not value or not unit.get(k) or unit[k]==value:continue
+                findings.append({'path':path+'.'+k,'current':unit[k],'expected':value,'status':'visual_review_required'})
+        base=next((v for v in eligible if v['is_default']),None)
+        compare(r,base,'records.'+edition)
+        for i,f in enumerate(r.get('forms',[])):
+            v=next((x for x in eligible if f.get('api_slug')==x['name'] or f.get('name')==form_name(slug,x['name'])),None)
+            compare({**r,**f} if v and v['is_default'] else f,v,f'records.{edition}.forms.{i}')
+    write_json(folder/'technical-diff.json',{'species':slug,'findings':findings})
+    return len(findings)
+
 def quality_report(target,folder,slug):
     # The same validator as the production gate, without publishing any candidate.
     js="""const fs=require('fs'),p=require('path');const [root,folder,target,slug]=process.argv.slice(1);
@@ -342,18 +377,19 @@ def run_one(n,args,source,tables,gameinfo):
     if sp['id']!=n:raise ValueError('Identidade nacional divergente')
     if not re.fullmatch('[a-z0-9-]+',slug):raise ValueError('Slug inválido')
     report=folder/'report.json'
-    if report.exists() and target.exists() and (folder/'quality.json').exists() and not args.refresh:
+    if report.exists() and target.exists() and (folder/'quality.json').exists() and (folder/'publication-status.json').exists() and not args.refresh:
         prior=json.loads(report.read_text())
-        if prior.get('input_sha')==args.input_sha and prior.get('candidate_sha256')==digest(target.read_bytes()) and prior.get('engine_sha')==args.engine_sha and prior.get('state') in ('existing_reused','draft_generated'):
+        if prior.get('input_sha')==args.input_sha and prior.get('candidate_sha256')==digest(target.read_bytes()) and prior.get('engine_sha')==args.engine_sha and prior.get('state') in ('existing_reused','draft_generated') and not prior.get('editorial',{}).get('source_errors'):
             if prior.get('footprint') in ('prepared','reused'):
                 fp=folder/'pokemon/media/footprints'/f'F{n:04}.png'
                 if not fp.exists() or prior.get('footprint_sha256')!=digest(fp.read_bytes()): prior=None
             if prior:
                 print(f'{n:04} {slug}: checkpoint reutilizado');return prior
     # Main files cannot be overwritten by this pipeline. A published entry is skipped.
-    if str(n) in args.published or f'{n:04}' in args.published or slug in args.published:
+    if n not in args.review_published and (str(n) in args.published or f'{n:04}' in args.published or slug in args.published):
         return {'number':n,'species':slug,'state':'published_skipped','input_sha':args.input_sha}
-    raw=file_record(args.ref,slug) or file_record('HEAD',slug)
+    data_ref=next((ref for ref in [args.ref,*args.fallback_ref,'HEAD'] if file_record(ref,slug)),None)
+    raw=file_record(data_ref,slug)
     variants=[source.api('pokemon/'+str(id_of(v['pokemon']['url']))) for v in sp['varieties']]
     gaps=set()
     if raw:
@@ -368,28 +404,41 @@ def run_one(n,args,source,tables,gameinfo):
             except Exception as e:gaps.add('Encontros: '+v['name']+' '+str(e))
         write_json(folder/'evidence/species.json',sp);write_json(folder/'evidence/evolution.json',chain);write_json(folder/'evidence/encounters.json',enc)
         d=make_draft(sp,variants,chain,enc,tables,gameinfo,gaps);state='draft_generated'
+    write_json(folder/'evidence/species.json',sp)
     write_json(folder/'evidence/varieties.json',variants)
     write_json(target,d)
-    foot=prepare_footprint(d,folder,args.ref if raw and file_record(args.ref,slug) else 'HEAD',gaps)
+    foot=prepare_footprint(d,folder,data_ref or 'HEAD',gaps)
+    # Use the main branch asset if an older data branch references it but lacks the binary.
+    if foot=='source_review_required' and data_ref and data_ref!='HEAD':foot=prepare_footprint(d,folder,'HEAD',gaps)
+    editorial_report=editorial.evidence(d,sp,source,folder,write_json)
+    if editorial_report['source_errors']:gaps.add('Fonte editorial indisponível: '+', '.join(editorial_report['source_errors']))
+    technical_flags=technical_review(d,variants,tables,folder)
     audit=source_audit(d,variants,source)
     if state=='draft_generated':
         d['audit']['pending_verification']=sorted(gaps);write_json(target,d)
+    write_json(target,d)
     quality=quality_report(target,folder,slug)
-    seo(d,folder)
     # A research worklist is not a fabricated media inventory.
     write_json(folder/'research.json',{'species':slug,'review_required':True,'links_to_consult':{'bulbapedia':f'https://bulbapedia.bulbagarden.net/wiki/{quote(d["name"])}_(Pok%C3%A9mon)','serebii':f'https://www.serebii.net/pokedex-sv/{slug}/','pokemondb':f'https://pokemondb.net/pokedex/{slug}'},'sections':['anime','films','animations','manga','spin_off_games','concept_origin','special_moves','historical_parameters','sprite_availability']})
     fp=folder/'pokemon/media/footprints'/f'F{n:04}.png'
-    result={'number':n,'species':slug,'state':state,'editorial_ready':False,'input_sha':args.input_sha,'engine_sha':args.engine_sha,'candidate_sha256':digest(target.read_bytes()),'footprint':foot,'footprint_sha256':digest(fp.read_bytes()) if fp.exists() else None,'records':len(d['records']),'moves':sum(sum(len(a) for a in r['moves_by_method'].values()) for r in d['records'].values()),'quality':quality,'audit':audit,'source_match_count':sum(x['status']=='match' for x in audit),'source_row_count':len(audit),'independent_triage_flags':sum(bool(x['independent_generation_triage'].get('error') or x['independent_generation_triage'].get('not_seen')) for x in audit),'pending':sorted(set(d.get('audit',{}).get('pending_verification',[]))|gaps),'source_urls':source.used.copy()}
+    result={'number':n,'species':slug,'state':state,'editorial_ready':False,'input_sha':args.input_sha,'engine_sha':args.engine_sha,'candidate_sha256':digest(target.read_bytes()),'footprint':foot,'footprint_sha256':digest(fp.read_bytes()) if fp.exists() else None,'records':len(d['records']),'moves':sum(sum(len(a) for a in r['moves_by_method'].values()) for r in d['records'].values()),'quality':quality,'editorial':editorial_report,'technical_flags':technical_flags,'data_ref':data_ref,'audit':audit,'source_match_count':sum(x['status']=='match' for x in audit),'source_row_count':len(audit),'independent_triage_flags':sum(bool(x['independent_generation_triage'].get('error') or x['independent_generation_triage'].get('not_seen')) for x in audit),'pending':sorted(set(d.get('audit',{}).get('pending_verification',[]))|gaps),'source_urls':source.used.copy()}
+    receipt_path=ROOT/'editorial-reviews'/f'{slug}.json'
+    receipt=json.loads(receipt_path.read_text()) if receipt_path.exists() else None
+    status=editorial.approval(d,quality,result,receipt)
+    result['editorial_ready']=status['ready'];result['publication']=status
+    write_json(folder/'publication-status.json',status)
+    editorial.blogger(d,folder,(ROOT/'templates/blogger-card.html').read_text(),write_json,status['ready'])
     write_json(report,result);print(f'{n:04} {slug}: {state}, {result["records"]} edições, {result["moves"]} entradas base, pegada {foot}, quality {result["quality"]["blocking"]} bloqueios, matches {sum(x["status"]=="match" for x in audit)}/{len(audit)}')
     return result
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--start',type=int,required=True);p.add_argument('--end',type=int,required=True);p.add_argument('--ref',default='HEAD');p.add_argument('--output',type=Path,default=Path('dex-batch'));p.add_argument('--cache',type=Path,default=Path('.dex-source-cache'));p.add_argument('--refresh',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--start',type=int,required=True);p.add_argument('--end',type=int,required=True);p.add_argument('--ref',default='HEAD');p.add_argument('--output',type=Path,default=Path('dex-batch'));p.add_argument('--cache',type=Path,default=Path('.dex-source-cache'));p.add_argument('--refresh',action='store_true');p.add_argument('--review-published',type=int,nargs='*',default=[]);p.add_argument('--fallback-ref',action='append',default=[]);args=p.parse_args()
     if not 1<=args.start<=args.end<=2000 or args.end-args.start>=20:p.error('Intervalo de 1 a 20 Pokémon; números 1–2000')
     args.output=args.output.resolve();args.cache=args.cache.resolve()
     if args.refresh:args.cache=args.cache / ('refresh-'+datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S'))
     args.input_sha=subprocess.check_output(['git','rev-parse',args.ref],cwd=ROOT,text=True).strip();args.ref=args.input_sha
-    args.engine_sha=digest(Path(__file__).read_bytes())
+    args.fallback_ref=[subprocess.check_output(['git','rev-parse',ref],cwd=ROOT,text=True).strip() for ref in args.fallback_ref]
+    args.engine_sha=digest(b''.join(p.read_bytes() for p in (Path(__file__),ROOT/'scripts/dex_editorial.py',ROOT/'templates/blogger-card.html',ROOT/'scripts/audit_dex_production.py',ROOT/'pokemon-schema.json',ROOT/'scripts/validate_pokemon.cjs'))+json.dumps({'refs':args.fallback_ref,'review':args.review_published},sort_keys=True).encode()+b''.join(p.read_bytes() for p in sorted((ROOT/'editorial-reviews').glob('*.json'))))
     args.published=json.loads((ROOT/'hp-dex/registry.json').read_text())['pokemon'];args.published={k for k,v in args.published.items() if v.get('published')}
     s=Sources(args.cache);tables=Tables(s)
     sample=json.loads((ROOT/'pokemon/pidgeot.json').read_text());gameinfo={k:(r['game_name'],r['gen'],r['console']) for k,r in sample['records'].items()};gameinfo.update(GAME_EXTRA)
