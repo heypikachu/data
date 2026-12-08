@@ -1,0 +1,47 @@
+name: dexH!P - Auditoria de produção
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/audit_dex_production.py'
+      - '.github/workflows/dex-production.yml'
+  workflow_dispatch:
+    inputs:
+      species:
+        description: 'Slugs separados por espaços'
+        required: true
+        default: 'rattata raticate'
+      data_ref:
+        description: 'Branch ou SHA com os JSONs'
+        required: true
+        default: 'dex-rattata-raticate-spearow-fearow'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Testes unitários
+        run: python3 scripts/audit_dex_production.py --self-test
+      - name: Executar auditoria
+        env:
+          SPECIES: ${{ inputs.species || 'rattata raticate' }}
+          DATA_REF: ${{ inputs.data_ref || 'dex-rattata-raticate-spearow-fearow' }}
+        run: |
+          set -euo pipefail
+          [[ "$DATA_REF" =~ ^[a-zA-Z0-9][a-zA-Z0-9._/-]*$ ]]
+          read -ra SPECIES_LIST <<< "$SPECIES"
+          git fetch origin "$DATA_REF"
+          python3 scripts/audit_dex_production.py --ref FETCH_HEAD "${SPECIES_LIST[@]}"
+      - name: Arquivar relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dex-production-report
+          path: dex-production-report.json
+          if-no-files-found: warn
