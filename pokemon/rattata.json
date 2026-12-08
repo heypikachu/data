@@ -76,13 +76,14 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Rattata",
-      "description": "Pegada original de Pokémon Emerald; arquivo de origem verificado. Cópia transparente no H!P ainda pendente.",
+      "description": "Pegada histórica de Pokémon Emerald, preparada em PNG transparente. Amostra de produção; publicação depende de integração autorizada.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/rattata/footprint.png",
       "icon": {
         "name": "F0019.png",
-        "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/rattata/footprint.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0019.png",
         "alt": "Pegada de Rattata"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {
@@ -29334,7 +29335,7 @@
   "audit": {
     "status": "partial",
     "review_date": "30/11/2026",
-    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente.",
+    "notes": "Lote inicial. Aprendizado direto estruturado da PokeAPI por versão; atributos históricos reconstruídos por changelog e exceções explícitas. Disponibilidade e formas consultadas em Bulbapedia. Conferência independente integral de learnsets ainda não certificada. Não publicar até concluir revisão factual. 34 edições, 1659 registros diretos, 89 métodos adicionais na forma base; 6 registros de forma por edição, 288 golpes diretos e 14 outros nessas formas. Acrescentados 224 registros históricos de transferência/evento/Dream World e 702 registros de localização (dados estruturados e complementos Bulbapedia). Revisão independente integral permanece pendente. Auditoria automatizada 08/12/2026: 40 registros de edição/forma coincidentes com PokeAPI para métodos diretos; triagem Pokémon Database por geração sem nomes ausentes; não constitui certificação factual integral. Pegada preparada e vinculada.",
     "sources": [
       "https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)",
       "https://github.com/PokeAPI/api-data/blob/master/data/api/v2/pokemon/19/index.json",
