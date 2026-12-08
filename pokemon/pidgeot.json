@@ -22182,15 +22182,15 @@
     "anime": [
       {
         "episode_code": "EP081",
-        "jp_number": 81,
+        "jp_number": 83,
         "season_reference": 2,
         "season": "Ilhas Laranja",
         "title_en": "Pallet Party Panic",
-        "title_pt": "Pânico na festa de Pallet",
+        "title_pt": "Uma Festa de Arromba",
         "title_ja": "マサラタウン！あらたなるたびだち",
-        "title_pt_note": "Tradução editorial quando o título oficial brasileiro não foi confirmado.",
+        "title_pt_note": "Título brasileiro confirmado no WikiDex; EP081 segue o identificador Bulbapedia.",
         "appearance": "Participação confirmada",
-        "description": "Pidgeotto de Ash evolui em Pidgeot e protege o bando de Fearow.",
+        "description": "O Pidgeotto de Ash evolui para Pidgeot, enfrenta Fearow e os Spearow e permanece para proteger um bando de Pidgey e Pidgeotto selvagens.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/EP081"
       }
     ],
@@ -22280,7 +22280,8 @@
       "https://bulbapedia.bulbagarden.net/wiki/Pidgeot_(Pok%C3%A9mon)/Generation_V_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Pidgeot_(Pok%C3%A9mon)/Generation_VI_learnset",
       "https://bulbapedia.bulbagarden.net/wiki/Pidgeot_(Pok%C3%A9mon)/Generation_VII_learnset",
-      "https://pokemondb.net/pokedex/pidgeot"
+      "https://pokemondb.net/pokedex/pidgeot",
+      "https://www.wikidex.net/wiki/EP083"
     ],
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral das propriedades históricas, distribuições/eventos raros e conferência de todas as tabelas diretas; as tabelas de transferências II/IV/V/VI/VII e métodos XD/Dream World foram complementadas.",
