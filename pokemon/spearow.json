@@ -77,13 +77,14 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Spearow",
-      "description": "Pegada original de Pokémon Emerald; arquivo de origem verificado. Cópia transparente no H!P ainda pendente.",
+      "description": "Pegada histórica de Pokémon Emerald, preparada em PNG transparente.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/spearow/footprint.png",
       "icon": {
         "name": "F0021.png",
-        "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/spearow/footprint.png",
+        "url": "https://raw.githubusercontent.com/heypikachu/data/main/pokemon/media/footprints/F0021.png",
         "alt": "Pegada de Spearow"
-      }
+      },
+      "status": "present"
     }
   },
   "records": {
@@ -22205,7 +22206,7 @@
     "pending_verification": [
       "BLOQUEIO EDITORIAL: revisão independente integral por edição dos learnsets, propriedades históricas, transferências entre gerações e eventos raros.",
       "Completar encontros por edição, confirmar textos das entradas japonesas, números regionais e dados de experiência históricos.",
-      "Completar inventário de mídias, confirmar títulos localizados, verificar pegada e hospedar imagens; revisar sprites específicos e diferenças sexuais.",
+      "Completar inventário de mídias, confirmar títulos localizados, hospedar imagens de mídia; revisar sprites específicos e diferenças sexuais.",
       "Teste visual no Blogger."
     ],
     "form_review": {
