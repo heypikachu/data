@@ -170,11 +170,11 @@ def stats_for(p,gen):
     keys=['hp','attack','defense','special','speed'] if gen==1 else ['hp','attack','defense','special-attack','special-defense','speed']
     return [st.get(k,{}).get('base_stat') for k in keys],[STAT_NAMES[k] for k in keys],None if gen<=2 else [st.get(k,{}).get('effort') for k in keys]
 def groups_of(p): return {api_name(x['version_group']) for m in p['moves'] for x in m['version_group_details']}
-def sprite_for(p,group,gen):
-    v=p['sprites'].get('versions',{}).get('generation-'+ROMAN[gen].lower(),{}).get(SPRITE_GROUP.get(group,group),{})
+def sprite_for(p,group,gen,key=None):
+    v=p['sprites'].get('versions',{}).get('generation-'+ROMAN[gen].lower(),{}).get(key if group=='gold-silver' and key in ('gold','silver') else SPRITE_GROUP.get(group,group),{})
     if not isinstance(v,dict):v={}
-    anim=v.get('animated') or {};front=anim.get('front_default') or v.get('front_default')
-    shiny=anim.get('front_shiny') or v.get('front_shiny')
+    anim=v.get('animated') or {};front=anim.get('front_default') or v.get('front_transparent') or v.get('front_default')
+    shiny=anim.get('front_shiny') or v.get('front_shiny_transparent') or v.get('front_shiny')
     return {'sprite':front,'sprite_shiny':shiny,'sprite_female':anim.get('front_female') or v.get('front_female'),'sprite_shiny_female':anim.get('front_shiny_female') or v.get('front_shiny_female')}
 
 def form_name(slug,form):
@@ -210,7 +210,7 @@ def file_record(ref,slug): return git_show(ref,'pokemon/'+slug+'.json') if ref e
 def make_draft(sp,variants,chain,encounters,t,gameinfo,gaps):
     slug=sp['name'];n=sp['id'];p=next(x for x in variants if x['is_default']);name=title(slug)
     jp=next((x['name'] for x in sp['names'] if api_name(x['language'])=='ja'),None)
-    romaji=next((x['name'] for x in sp['names'] if api_name(x['language'])=='roomaji'),None)
+    romaji=next((x['name'] for x in sp['names'] if api_name(x['language']) in ('ja-roma','roomaji')),None)
     en=next((x['genus'] for x in sp['genera'] if api_name(x['language'])=='en'),None)
     type_names=[api_name(x['type']) for x in p['types']]
     typ=[label(x,TYPES) for x in type_names]
@@ -242,9 +242,10 @@ def make_draft(sp,variants,chain,encounters,t,gameinfo,gaps):
             st,statnames,ev=stats_for(v,gen)
             ability=abilities_for(v,gen)
             ab='Não aplicável nesta edição' if gen<=2 else ', '.join(title(api_name(x['ability']))+(' (oculta)' if x['is_hidden'] else '') for x in ability if x['ability'])
-            sprites=sprite_for(v,group,gen)
+            sprites=sprite_for(v,group,gen,key)
             if not sprites['sprite']:gaps.add(key+': sprite específico ausente ('+v['name']+')')
-            if gen==1:sprites['sprite_shiny']=None
+            if gen==1:
+                sprites['sprite_shiny']=None  # shiny histórico não existe; fallback editorial somente
             if group=='sun-moon':gaps.add('Sun/Moon: sprite de grupo VII exige confirmação de versão')
             if group in ('red-green-japan','blue-japan'):gaps.add('Sprites japoneses exigem confirmação da edição')
             if group=='legends-za':gaps.add('Sprite animado específico Z-A exige fonte visual')
@@ -317,6 +318,19 @@ def source_audit(d,variants,source):
             results.append(row)
     return results
 
+def quality_report(target,folder,slug):
+    # The same validator as the production gate, without publishing any candidate.
+    js="""const fs=require('fs'),p=require('path');const [root,folder,target,slug]=process.argv.slice(1);
+    const v=require(p.join(root,'scripts/validate_pokemon.cjs')).validate;
+    const s=JSON.parse(fs.readFileSync(p.join(root,'pokemon-schema.json')));
+    const exists=x=>!x.includes('..')&&[folder,root].some(r=>fs.existsSync(p.join(r,x))&&fs.statSync(p.join(r,x)).isFile());
+    const r=v(JSON.parse(fs.readFileSync(target)),s,exists,slug);
+    console.log(JSON.stringify({blocking:[...r.errors],warnings:[...r.warnings]}));"""
+    proc=subprocess.run(['node','-e',js,str(ROOT),str(folder),str(target),slug],capture_output=True,text=True,timeout=40)
+    if proc.returncode:raise RuntimeError('Validação de candidato: '+proc.stderr)
+    q=json.loads(proc.stdout);write_json(folder/'quality.json',q)
+    return {'blocking':len(q['blocking']),'warnings':len(q['warnings'])}
+
 def seo(d,folder):
     name=d['name'];slug=d['species'];num=d['number']
     desc=f'{name} na Pokédex: tipos, atributos, evoluções, fraquezas, golpes e localizações por jogo. Guia completo em português na dexH!P.'
@@ -328,7 +342,7 @@ def run_one(n,args,source,tables,gameinfo):
     if sp['id']!=n:raise ValueError('Identidade nacional divergente')
     if not re.fullmatch('[a-z0-9-]+',slug):raise ValueError('Slug inválido')
     report=folder/'report.json'
-    if report.exists() and target.exists() and not args.refresh:
+    if report.exists() and target.exists() and (folder/'quality.json').exists() and not args.refresh:
         prior=json.loads(report.read_text())
         if prior.get('input_sha')==args.input_sha and prior.get('candidate_sha256')==digest(target.read_bytes()) and prior.get('engine_sha')==args.engine_sha and prior.get('state') in ('existing_reused','draft_generated'):
             if prior.get('footprint') in ('prepared','reused'):
@@ -360,12 +374,13 @@ def run_one(n,args,source,tables,gameinfo):
     audit=source_audit(d,variants,source)
     if state=='draft_generated':
         d['audit']['pending_verification']=sorted(gaps);write_json(target,d)
+    quality=quality_report(target,folder,slug)
     seo(d,folder)
     # A research worklist is not a fabricated media inventory.
     write_json(folder/'research.json',{'species':slug,'review_required':True,'links_to_consult':{'bulbapedia':f'https://bulbapedia.bulbagarden.net/wiki/{quote(d["name"])}_(Pok%C3%A9mon)','serebii':f'https://www.serebii.net/pokedex-sv/{slug}/','pokemondb':f'https://pokemondb.net/pokedex/{slug}'},'sections':['anime','films','animations','manga','spin_off_games','concept_origin','special_moves','historical_parameters','sprite_availability']})
     fp=folder/'pokemon/media/footprints'/f'F{n:04}.png'
-    result={'number':n,'species':slug,'state':state,'editorial_ready':False,'input_sha':args.input_sha,'engine_sha':args.engine_sha,'candidate_sha256':digest(target.read_bytes()),'footprint':foot,'footprint_sha256':digest(fp.read_bytes()) if fp.exists() else None,'records':len(d['records']),'moves':sum(sum(len(a) for a in r['moves_by_method'].values()) for r in d['records'].values()),'audit':audit,'source_match_count':sum(x['status']=='match' for x in audit),'source_row_count':len(audit),'independent_triage_flags':sum(bool(x['independent_generation_triage'].get('error') or x['independent_generation_triage'].get('not_seen')) for x in audit),'pending':sorted(set(d.get('audit',{}).get('pending_verification',[]))|gaps),'source_urls':source.used.copy()}
-    write_json(report,result);print(f'{n:04} {slug}: {state}, {result["records"]} edições, {result["moves"]} entradas base, pegada {foot}, matches {sum(x["status"]=="match" for x in audit)}/{len(audit)}')
+    result={'number':n,'species':slug,'state':state,'editorial_ready':False,'input_sha':args.input_sha,'engine_sha':args.engine_sha,'candidate_sha256':digest(target.read_bytes()),'footprint':foot,'footprint_sha256':digest(fp.read_bytes()) if fp.exists() else None,'records':len(d['records']),'moves':sum(sum(len(a) for a in r['moves_by_method'].values()) for r in d['records'].values()),'quality':quality,'audit':audit,'source_match_count':sum(x['status']=='match' for x in audit),'source_row_count':len(audit),'independent_triage_flags':sum(bool(x['independent_generation_triage'].get('error') or x['independent_generation_triage'].get('not_seen')) for x in audit),'pending':sorted(set(d.get('audit',{}).get('pending_verification',[]))|gaps),'source_urls':source.used.copy()}
+    write_json(report,result);print(f'{n:04} {slug}: {state}, {result["records"]} edições, {result["moves"]} entradas base, pegada {foot}, quality {result["quality"]["blocking"]} bloqueios, matches {sum(x["status"]=="match" for x in audit)}/{len(audit)}')
     return result
 
 def main():
