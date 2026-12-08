@@ -121,6 +121,22 @@ def identifiers(doc,base):
             out[group][code]={'code':code,'label':a['text'],'source':urljoin(base,a['href']),'section':s['heading'],'status':'candidate_requires_context'}
     return {k:list(v.values()) for k,v in out.items()}
 
+def wikidex_media(doc,base):
+    """WikiDex episode/chapter IDs use its own numbering; preserve the namespace."""
+    found=defaultdict(dict)
+    categories={'en el anime':'anime','en las películas':'films','en los cortos':'animations','en otras animaciones':'animations','en el manga':'manga'}
+    for tab in doc.tables:
+        heading=tab['heading'].lower().split('editar')[0].strip(' [')
+        cat=categories.get(heading)
+        if not cat:continue
+        for row in tab['rows']:
+            for cell in row[:2]:
+                codes=re.findall(r'(?<![A-Z0-9])(?:EP|PMS|P|PK|GEN|EVO|LCP|TOON|MP|PV|M|AG|DP|BW|XY|SM|JN|HZ)\d{1,4}(?![A-Z0-9])',cell['text'])
+                for code in codes:
+                    link=next((x for x in cell['links'] if code in x['text'] or code in x['href']),None)
+                    found[cat][code]={'code':code,'label':code,'source':urljoin(base,link['href']) if link else base,'section':tab['heading'],'namespace':'wikidex','status':'candidate_requires_context_and_numbering'}
+    return {k:list(v.values()) for k,v in found.items()}
+
 def evidence(d,sp,source,folder,write_json):
     slug=d['species'];name=d['name'];findings=[];sources={}
     db='https://pokemondb.net/pokedex/'+slug
@@ -138,6 +154,13 @@ def evidence(d,sp,source,folder,write_json):
                 sources[kind]={'url':url,'candidates':ids}
         except Exception as e:sources[kind]={'url':url,'error':str(e)}
     if 'error' in sources['media']:
+        es=next((v['name'] for v in sp.get('names',[]) if v.get('language',{}).get('name')=='es'),name)
+        altwiki='https://www.wikidex.net/wiki/'+quote(es.replace(' ','_'))
+        try:
+            candidates=wikidex_media(parse_html(source.bytes(altwiki)),altwiki)
+            sources['media']['wikidex']={'url':altwiki,'candidates':candidates,'scope':'verify WikiDex numbering and context before merging'}
+            if candidates:sources['media']['candidates']=candidates
+        except Exception as e:sources['media']['wikidex']={'url':altwiki,'error':str(e)}
         alt=f'https://www.serebii.net/anime/dex/{sp["id"]:03}.shtml'
         try:
             doc=parse_html(source.bytes(alt))

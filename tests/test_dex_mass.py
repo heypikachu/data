@@ -18,6 +18,9 @@ class Mass(unittest.TestCase):
     def test_media(self):
         doc=e.parse_html('<h2>In animation</h2><h3>Main series</h3><p><a href="/wiki/EP081">Pallet Party Panic</a></p><h2>In the manga</h2><p><a href="/wiki/PS018">A Tale of Ninetales</a></p>')
         a=e.identifiers(doc,'https://bulbapedia.bulbagarden.net/wiki/Test');self.assertEqual(a['anime'][0]['code'],'EP081');self.assertEqual(a['manga'][0]['code'],'PS018')
+    def test_wikidex(self):
+        doc=e.parse_html('<h3>En el anime[editar código]</h3><table><tr><td>EP079 (ES)</td><td>Contexto</td></tr></table><h3>En las películas</h3><table><tr><td><a href="/wiki/P20">P20</a></td><td>Contexto</td></tr></table>')
+        a=e.wikidex_media(doc,'https://www.wikidex.net/wiki/Pidgeot');self.assertEqual(a['anime'][0]['namespace'],'wikidex');self.assertEqual(a['films'][0]['code'],'P20')
     def test_no_false_approval(self):
         report={'candidate_sha256':'test','source_match_count':1,'source_row_count':1,'pending':[],'editorial':{}}
         q={'blocking':0,'warnings':43}
