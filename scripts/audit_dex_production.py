@@ -15,7 +15,7 @@ GROUPS = {
     'x-y':'x y', 'omega-ruby-alpha-sapphire':'omega-ruby alpha-sapphire',
     'sun-moon':'sun moon', 'ultra-sun-ultra-moon':'ultra-sun ultra-moon',
     'lets-go-pikachu-lets-go-eevee':'lets-go-pikachu lets-go-eevee',
-    'sword-shield':'sword shield', 'brilliant-diamond-and-shining-pearl':'brilliant-diamond shining-pearl',
+    'sword-shield':'sword shield', 'brilliant-diamond-shining-pearl':'brilliant-diamond shining-pearl',
     'legends-arceus':'legends-arceus', 'scarlet-violet':'scarlet violet', 'legends-za':'legends-za',
 }
 EDITION = {k:g for g,keys in GROUPS.items() for k in keys.split()}
@@ -55,12 +55,13 @@ def source_rows(data, group):
         for d in entry['version_group_details']:
             method = METHOD.get(d['move_learn_method']['name'])
             if d['version_group']['name'] == group and method:
-                rows.add((method, norm(entry['move']['name']), d['level_learned_at'] if method=='level' else None))
+                level = d['level_learned_at']
+                rows.add(('evolution' if method=='level' and level==0 else method, norm(entry['move']['name']), level if method=='level' and level!=0 else None))
     return rows
 
 def local_rows(moves):
     rows = set()
-    for method in ('level','egg','tutor','tm','tr'):
+    for method in ('level','evolution','egg','tutor','tm','tr'):
         for m in moves.get(method, []):
             rows.add(('machine' if method in ('tm','tr') else method, norm(m['name']), int(m['level']) if method=='level' else None))
     return rows
@@ -79,7 +80,7 @@ def audit(path, ref, cache):
     def variant(name):
         n = name.lower()
         if 'alola' in n:
-            suffix = '-alola-totem' if 'dominante' in n else '-alola'
+            suffix = '-totem-alola' if 'dominante' in n else '-alola'
             return slug+suffix if slug+suffix in varieties else None
         return None
     results = []
@@ -93,13 +94,13 @@ def audit(path, ref, cache):
         units += [(variant(f['name']),f['moves_by_method']) for f in record.get('forms',[]) if 'moves_by_method' in f]
         for form,moves in units:
             row = {'edition':key,'form':form,'version_group':group,
-                   'special_method_count':len(moves.get('other',[]))+len(moves.get('evolution',[]))}
+                   'special_method_count':len(moves.get('other',[]))}
             if not group or not form:
                 row['status']='unmapped'
             else:
                 if form not in cache: cache[form] = get_json('https://pokeapi.co/api/v2/pokemon/'+form+'/')
                 row.update(compare(moves,cache[form],group))
-                row['status']='difference' if row['missing'] or row['extra'] else ('match' if row['expected'] else 'source_empty')
+                row['status']='source_empty' if not row['expected'] else ('difference' if row['missing'] or row['extra'] else 'match')
             gen=roman.get(record.get('gen'))
             if gen:
                 if gen not in independent:
