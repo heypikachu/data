@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Auditoria reproduzível de learnsets: não altera fichas nem certifica dados não verificados."""
-import argparse, json, re, subprocess, sys, unicodedata, unittest
+import argparse, json, re, subprocess, sys, unicodedata, unittest, shutil
 from pathlib import Path
 from urllib.request import Request, urlopen
 from collections import defaultdict
@@ -126,11 +126,33 @@ class TestAudit(unittest.TestCase):
         self.assertEqual(compare({'tm':[{'name':'Toxic'}]},src,'red-blue')['extra'],[('machine','toxic',None)])
         self.assertEqual(compare({},src,'yellow')['expected'],0)
 
+def prepare_footprint(slug, ref, out):
+    path=Path('pokemon')/(slug+'.json')
+    raw=subprocess.check_output(['git','show',f'{ref}:{path.as_posix()}']) if ref else path.read_bytes()
+    d=json.loads(raw)
+    fp=d['morphology']['footprint']
+    if fp.get('status')=='absent': return {'status':'documented_absent'}
+    canonical='https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/'+slug+'/footprint.png'
+    if fp.get('source')!=canonical:
+        return {'status':'source_review_required','source':fp.get('source')}
+    target=out/path
+    target.parent.mkdir(parents=True,exist_ok=True)
+    target.write_bytes(raw)
+    (out/'scripts').mkdir(exist_ok=True)
+    shutil.copyfile('scripts/footprints.cjs',out/'scripts/footprints.cjs')
+    url='https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/'+slug+'/footprint.png'
+    subprocess.run(['node',str(out/'scripts/footprints.cjs'),'--prepare',slug,'--url',url,'--source',canonical,'--white-background'],check=True)
+    d=json.loads(target.read_text())
+    d['morphology']['footprint']['description']='Pegada histórica de Pokémon Emerald, preparada em PNG transparente. Amostra de produção; publicação depende de integração autorizada.'
+    target.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+    return {'status':'prepared','path':'pokemon/media/footprints/F'+d['number']+'.png'}
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('species',nargs='*')
     p.add_argument('--ref',default=None,help='Git ref contendo as fichas a auditar')
     p.add_argument('--output',default='dex-production-report.json')
+    p.add_argument('--prepare-dir',type=Path,help='Grava candidatos com pegadas em diretório separado, sem publicar')
     p.add_argument('--self-test',action='store_true')
     a=p.parse_args()
     if a.self_test:
@@ -140,13 +162,23 @@ def main():
     report={'schema':1,'certified':False,'items':[],'errors':[]}
     cache={}
     for s in a.species:
-        try: report['items'].append(audit(Path('pokemon')/(s+'.json'),a.ref,cache))
+        try:
+            item=audit(Path('pokemon')/(s+'.json'),a.ref,cache)
+            report['items'].append(item)
+            if a.prepare_dir:
+                try: item['footprint_preparation']=prepare_footprint(s,a.ref,a.prepare_dir.resolve())
+                except Exception as e: item['footprint_preparation']={'status':'error','error':str(e)}
+        
         except Exception as e: report['errors'].append({'species':s,'error':str(e)})
     Path(a.output).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     for item in report['items']:
         counts=defaultdict(int)
         for row in item['records']: counts[row['status']]+=1
-        print(item['species'],dict(counts))
+        print(item['species'],dict(counts),item.get('footprint_preparation',{}))
+        for row in item['records']:
+            if row['status']!='match':
+                print('REVISAR',item['species'],row['edition'],row['form'],row['status'], 'missing:',row.get('missing',[]),'extra:',row.get('extra',[]))
+        print('Triagem externa:',sum(r.get('independent_generation_only',{}).get('status')=='source_error' for r in item['records']),'registros com fonte indisponível')
     print('Erros de coleta:',len(report['errors']))
     return 1 if report['errors'] else 0
 if __name__=='__main__': sys.exit(main())
