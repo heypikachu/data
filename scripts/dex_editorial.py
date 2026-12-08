@@ -95,7 +95,7 @@ def location_pt(value):
     if re.fullmatch(r'Not available in this game|Not available|Unobtainable',v,re.I):return ('unavailable',None)
     if re.fullmatch(r'Trade/migrate from another game|Trade from another game|Trade',v,re.I):return ('available','Obtenção por troca ou transferência de outro jogo compatível, conforme a edição.')
     m=re.fullmatch(r'Evolve ([A-Za-z0-9 .\-/]+)',v,re.I)
-    if m:return ('available','Evolua '+m.group(1).replace('/',' ou ')+'.')
+    if m:return ('available','Evolua '+clean(m.group(1).replace('/',' ou '))+'.')
     if re.fullmatch(r'Route \d+(?:\s*,\s*\d+)*',v,re.I):return ('available',re.sub(r'Route','Rota',v,flags=re.I)+'.')
     return ('unresolved',None)
 
@@ -137,6 +137,20 @@ def evidence(d,sp,source,folder,write_json):
                 if not ids:raise ValueError('Nenhum identificador reconhecido nas seções')
                 sources[kind]={'url':url,'candidates':ids}
         except Exception as e:sources[kind]={'url':url,'error':str(e)}
+    if 'error' in sources['media']:
+        alt=f'https://www.serebii.net/anime/dex/{sp["id"]:03}.shtml'
+        try:
+            doc=parse_html(source.bytes(alt))
+            candidates={}
+            for tab in doc.tables:
+                for row in tab['rows']:
+                    for cell in row:
+                        for link in cell['links']:
+                            if re.search(r'/anime/epiguide/[^?#]+/\d+\.shtml',link['href']):
+                                url=urljoin(alt,link['href'])
+                                candidates[url]={'label':link['text'],'source':url,'status':'candidate_requires_context'}
+            sources['media']['fallback']={'url':alt,'anime_candidates':list(candidates.values()),'scope':'anime only; manga, films and spin-offs remain pending'}
+        except Exception as e:sources['media']['fallback']={'url':alt,'error':str(e)}
     loc=sources['locations'].get('locations',{})
     for edition,r in d['records'].items():
         value=loc.get(edition)
@@ -145,6 +159,8 @@ def evidence(d,sp,source,folder,write_json):
             if status=='available' and pt:
                 # Override only generic/unverified text, retaining any detailed encounter rows.
                 old=r.get('obtaining') or ''
+                if pt.startswith('Evolua ') and r.get('evolves_from') and re.search(r'\bnível \d+\b',r['evolves_from'],re.I):
+                    pt='Evolução de '+r['evolves_from'].rstrip('.')+'.'
                 if not r.get('encounters') and (not old or re.search(r'sem encontro documentado|obtenção em revisão|conferir troca',old,re.I)):
                     r['obtaining']=pt;findings.append({'path':f'records.{edition}.obtaining','before':old,'after':pt,'source':db,'kind':'specific_method'})
             elif status=='unavailable':findings.append({'path':f'records.{edition}','kind':'availability_conflict','source':db,'evidence':value})

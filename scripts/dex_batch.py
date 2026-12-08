@@ -349,7 +349,7 @@ def technical_review(d,variants,t,folder):
         compare(r,base,'records.'+edition)
         for i,f in enumerate(r.get('forms',[])):
             v=next((x for x in eligible if f.get('api_slug')==x['name'] or f.get('name')==form_name(slug,x['name'])),None)
-            compare(f,v,f'records.{edition}.forms.{i}')
+            compare({**r,**f} if v and v['is_default'] else f,v,f'records.{edition}.forms.{i}')
     write_json(folder/'technical-diff.json',{'species':slug,'findings':findings})
     return len(findings)
 
