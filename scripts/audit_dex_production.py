@@ -7,7 +7,7 @@ from collections import defaultdict
 from html.parser import HTMLParser
 
 GROUPS = {
-    'red-blue':'rb red-jp green-jp blue-jp', 'yellow':'yellow',
+    'red-blue':'rb', 'red-green-japan':'red-jp green-jp', 'blue-japan':'blue-jp', 'yellow':'yellow',
     'gold-silver':'gold silver', 'crystal':'crystal', 'ruby-sapphire':'ruby sapphire',
     'emerald':'emerald', 'firered-leafgreen':'firered leafgreen',
     'diamond-pearl':'diamond pearl', 'platinum':'platinum', 'heartgold-soulsilver':'heartgold soulsilver',
@@ -88,8 +88,6 @@ def audit(path, ref, cache):
     roman = dict(zip(('I','II','III','IV','V','VI','VII','VIII','IX'),range(1,10)))
     for key, record in d['records'].items():
         group = EDITION.get(key)
-        # Japanese releases require separate historical source, not a Western proxy.
-        if key.endswith('-jp'): group = None
         units = [(default, record['moves_by_method'])]
         units += [(variant(f['name']),f['moves_by_method']) for f in record.get('forms',[]) if 'moves_by_method' in f]
         for form,moves in units:
@@ -120,6 +118,9 @@ class TestAudit(unittest.TestCase):
         p=DBMoves()
         p.feed('<a href="/move/tackle">outside</a><table><tr><td><a href="/move/quick-attack">Quick Attack</a></td></tr></table>')
         self.assertEqual(p.moves,{'quickattack'})
+    def test_mapping(self):
+        self.assertEqual(EDITION['red-jp'],'red-green-japan')
+        self.assertEqual(EDITION['brilliant-diamond'],'brilliant-diamond-shining-pearl')
     def test_compare(self):
         src={'moves':[{'move':{'name':'quick-attack'},'version_group_details':[{'version_group':{'name':'red-blue'},'move_learn_method':{'name':'level-up'},'level_learned_at':7}]}]}
         self.assertEqual(compare({'level':[{'name':'Quick Attack','level':7}]},src,'red-blue')['missing'],[])
