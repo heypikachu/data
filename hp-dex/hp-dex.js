@@ -77,6 +77,10 @@ async function hpDexRender() {
   const TYPE_COLORS = { 'Pedra': 'rock', 'Água': 'water', 'Elétrico': 'electric', 'Terrestre': 'ground', 'Grama': 'grass', 'Inseto': 'bug', 'Fogo': 'fire', 'Lutador': 'fighting', 'Aço': 'steel', 'Fada': 'fairy', 'Voador': 'flying', 'Dragão': 'dragon', 'Normal': 'normal', 'Venenoso': 'poison', 'Psíquico': 'psychic', 'Fantasma': 'ghost', 'Sombrio': 'dark', 'Gelo': 'ice' };
   const CAT_MAP = { 'fisico': { slug: 'fisico', label: 'Físico', css: 'physical' }, 'especial': { slug: 'especial', label: 'Especial', css: 'special' }, 'status': { slug: 'status', label: 'Status', css: 'status' } };
 
+  // Rótulos da notinha de golpe repetido: declarado aqui (antes do init) e não
+  // junto de notaGolpeRepetido, porque const em TDZ quebra a inicialização.
+  const ROTULO_METODO_GOLPE = { level: 'por nível', evolution: 'ao evoluir', tm: 'TM', egg: 'ovo', tutor: 'tutor', tr: 'TR', other: 'especial' };
+
   const svgEspecie = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.3 2.8c1.6 4.6 5.6 5.3 5.6 11a6.1 6.1 0 0 1-12.2 0c0-3.3 1.8-5.9 4.4-8.2.1 3.2 1 3.8 2.2 4.5.8-2.3.7-4.8 0-7.3Z" fill="#ff8846" stroke="#ffad58" stroke-width="1.5" stroke-linejoin="round"/><path d="M12.2 13.3c1.1 1.5 1.8 2.7 1.8 4a2 2 0 0 1-4 0c0-1.5 1-2.8 2.2-4Z" fill="#fff0bb"/></svg>';
   const svgOrigem = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#d9eaf9" stroke="#82b9ed" stroke-width="1.7"/><path d="M3.7 12h16.6M12 3.2c-3 3.1-3.6 14.4 0 17.6M12 3.2c3 3.1 3.6 14.4 0 17.6" fill="none" stroke="#467db4" stroke-width="2" stroke-linecap="round"/></svg>';
   const svgPokedex = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="4.4" y="2.8" width="15.2" height="18.4" rx="2.7" fill="#78afff" stroke="#bedbff" stroke-width="1.7"/><path d="M8.2 3.8v16.3" stroke="#285eae" stroke-width="2.1"/><circle cx="13.5" cy="9.4" r="2.2" fill="#fff"/><path d="M10.4 15h6.4M10.4 17.8h5" stroke="#f7fbff" stroke-width="1.6" stroke-linecap="round"/></svg>';
@@ -1056,7 +1060,6 @@ async function hpDexRender() {
   // Notinha em golpe repetido entre métodos (ex.: Bite em "Por nível" e "Ovo").
   // Só exibe, não muda os dados: devolve os outros métodos onde o mesmo golpe
   // aparece nesta edição, ou '' quando o golpe só existe neste método.
-  const ROTULO_METODO_GOLPE = { level: 'por nível', evolution: 'ao evoluir', tm: 'TM', egg: 'ovo', tutor: 'tutor', tr: 'TR', other: 'especial' };
   function notaGolpeRepetido(moveTable, nomeGolpe, metodoAtual) {
     const nome = (nomeGolpe || '').trim().toLowerCase();
     if (!nome || !moveTable) return '';
