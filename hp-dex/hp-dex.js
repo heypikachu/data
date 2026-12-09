@@ -79,7 +79,7 @@ async function hpDexRender() {
 
   // Rótulos da notinha de golpe repetido: declarado aqui (antes do init) e não
   // junto de notaGolpeRepetido, porque const em TDZ quebra a inicialização.
-  const ROTULO_METODO_GOLPE = { level: 'por nível', evolution: 'ao evoluir', tm: 'TM', egg: 'ovo', tutor: 'tutor', tr: 'TR', other: 'especial' };
+  const ROTULO_METODO_GOLPE = { level: 'por nível', evolution: 'ao evoluir', tm: 'TM', egg: 'por ovo', tutor: 'tutor', tr: 'TR', other: 'especial' };
 
   const svgEspecie = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.3 2.8c1.6 4.6 5.6 5.3 5.6 11a6.1 6.1 0 0 1-12.2 0c0-3.3 1.8-5.9 4.4-8.2.1 3.2 1 3.8 2.2 4.5.8-2.3.7-4.8 0-7.3Z" fill="#ff8846" stroke="#ffad58" stroke-width="1.5" stroke-linejoin="round"/><path d="M12.2 13.3c1.1 1.5 1.8 2.7 1.8 4a2 2 0 0 1-4 0c0-1.5 1-2.8 2.2-4Z" fill="#fff0bb"/></svg>';
   const svgOrigem = '<svg class="hp-bio-fact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#d9eaf9" stroke="#82b9ed" stroke-width="1.7"/><path d="M3.7 12h16.6M12 3.2c-3 3.1-3.6 14.4 0 17.6M12 3.2c3 3.1 3.6 14.4 0 17.6" fill="none" stroke="#467db4" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -1058,8 +1058,10 @@ async function hpDexRender() {
   }
 
   // Notinha em golpe repetido entre métodos (ex.: Bite em "Por nível" e "Ovo").
-  // Só exibe, não muda os dados: devolve os outros métodos onde o mesmo golpe
-  // aparece nesta edição, ou '' quando o golpe só existe neste método.
+  // Só exibe, não muda os dados: devolve o texto curto do selo ("também por ovo",
+  // "também por nível, ovo") com os outros métodos onde o mesmo golpe aparece
+  // nesta edição, ou '' quando o golpe só existe neste método. O selo é uma
+  // pílula dourada discreta renderizada em renderizarMovimentos().
   function notaGolpeRepetido(moveTable, nomeGolpe, metodoAtual) {
     const nome = (nomeGolpe || '').trim().toLowerCase();
     if (!nome || !moveTable) return '';
@@ -1071,7 +1073,7 @@ async function hpDexRender() {
         outros.push(ROTULO_METODO_GOLPE[metodo] || metodo);
       }
     }
-    return outros.join(', ');
+    return outros.length ? 'também ' + outros.join(', ') : '';
   }
 
   function renderizarMovimentos() {
@@ -1094,7 +1096,7 @@ async function hpDexRender() {
         const moveType = typeLabel(m.type);
         const tipoHTML = moveType === 'Variável' ? '<span class="movetype" title="Tipo determinado pelos valores individuais do Pokémon">Variável</span>' : `<span class="movetype hp-move-${TYPE_ICONS[moveType] || 'normal'}"><img class="hp-type-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/champions@tipo/${TYPE_ICONS[moveType] || 'normal'}.webp" alt=""> ${moveType}</span>`;
         const categoriaHTML = catInfo ? `<span class="mcat hp-cat-${catInfo.css}"><img class="hp-category-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/pokemon/${catInfo.slug}.webp" alt=""> ${catInfo.label}</span>` : '<span class="mcat" title="Depende do tipo do movimento nesta geração">Variável</span>';
-        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${m.note}"` : ''}>${m.name || m.movement}</span>${notaRepetido ? `<br><small class="hp-move-also" style="display:block;font-size:11px;line-height:1.35;opacity:.72">também: ${notaRepetido}</small>` : ''}</td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
+        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${m.note}"` : ''}>${m.name || m.movement}</span>${notaRepetido ? `<br><small class="hp-move-also" style="display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;border:1px solid rgba(147,230,168,.35);background:rgba(147,230,168,.10);color:#93e6a8;font-size:9px;font-weight:500;letter-spacing:.02em;line-height:1.4;white-space:nowrap">${notaRepetido}</small>` : ''}</td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
       }).join('');
       document.getElementById('learncontent').innerHTML = `<table class="movetable"><thead><tr><th>${CURRENT_METHOD === 'level' ? 'Nível' : 'Método'}</th><th>Movimento</th><th>Tipo</th><th>Categoria</th><th>Poder</th><th>${CURRENT_GAME === 'za' ? 'Recarga' : 'Prec.'}</th><th>${CURRENT_GAME === 'za' ? 'Golpe PLUS' : 'PP'}</th></tr></thead><tbody>${rows}</tbody></table>`;
     } else { document.getElementById('learncontent').innerHTML = `<div class="stateempty">Nenhum movimento cadastrado nesta categoria.</div>`; }
