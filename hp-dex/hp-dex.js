@@ -1053,6 +1053,24 @@ async function hpDexRender() {
     }
   }
 
+  // Notinha em golpe repetido entre métodos (ex.: Bite em "Por nível" e "Ovo").
+  // Só exibe, não muda os dados: devolve os outros métodos onde o mesmo golpe
+  // aparece nesta edição, ou '' quando o golpe só existe neste método.
+  const ROTULO_METODO_GOLPE = { level: 'por nível', evolution: 'ao evoluir', tm: 'TM', egg: 'ovo', tutor: 'tutor', tr: 'TR', other: 'especial' };
+  function notaGolpeRepetido(moveTable, nomeGolpe, metodoAtual) {
+    const nome = (nomeGolpe || '').trim().toLowerCase();
+    if (!nome || !moveTable) return '';
+    const outros = [];
+    for (const metodo of Object.keys(moveTable)) {
+      if (metodo === metodoAtual) continue;
+      const lista = moveTable[metodo] || [];
+      if (lista.some(m => ((m.name || m.movement || '').trim().toLowerCase()) === nome)) {
+        outros.push(ROTULO_METODO_GOLPE[metodo] || metodo);
+      }
+    }
+    return outros.join(', ');
+  }
+
   function renderizarMovimentos() {
     const rec = POKEDEX_DATA.records[CURRENT_GAME];
     const selectedForm = formaAtual(rec);
@@ -1067,12 +1085,13 @@ async function hpDexRender() {
     if (moves && moves.length > 0) {
       const rows = moves.map(m => {
         const methodLabel = m.machine || (CURRENT_METHOD === 'egg' ? 'Ovo' : CURRENT_METHOD === 'tutor' ? 'Tutor' : CURRENT_METHOD === 'evolution' ? 'Evolução' : CURRENT_METHOD === 'other' ? 'Especial' : CURRENT_METHOD === 'level' ? (m.level === 0 ? 'Evolução' : (m.level ?? '—')) : '—');
+        const notaRepetido = notaGolpeRepetido(moveTable, m.name || m.movement, CURRENT_METHOD);
         const rawCat = (m.category || 'Status').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
         const catInfo = CAT_MAP[rawCat] || null;
         const moveType = typeLabel(m.type);
         const tipoHTML = moveType === 'Variável' ? '<span class="movetype" title="Tipo determinado pelos valores individuais do Pokémon">Variável</span>' : `<span class="movetype hp-move-${TYPE_ICONS[moveType] || 'normal'}"><img class="hp-type-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/champions@tipo/${TYPE_ICONS[moveType] || 'normal'}.webp" alt=""> ${moveType}</span>`;
         const categoriaHTML = catInfo ? `<span class="mcat hp-cat-${catInfo.css}"><img class="hp-category-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/pokemon/${catInfo.slug}.webp" alt=""> ${catInfo.label}</span>` : '<span class="mcat" title="Depende do tipo do movimento nesta geração">Variável</span>';
-        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${m.note}"` : ''}>${m.name || m.movement}</span></td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
+        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${m.note}"` : ''}>${m.name || m.movement}</span>${notaRepetido ? `<br><small class="hp-move-also" style="display:block;font-size:11px;line-height:1.35;opacity:.72">também: ${notaRepetido}</small>` : ''}</td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
       }).join('');
       document.getElementById('learncontent').innerHTML = `<table class="movetable"><thead><tr><th>${CURRENT_METHOD === 'level' ? 'Nível' : 'Método'}</th><th>Movimento</th><th>Tipo</th><th>Categoria</th><th>Poder</th><th>${CURRENT_GAME === 'za' ? 'Recarga' : 'Prec.'}</th><th>${CURRENT_GAME === 'za' ? 'Golpe PLUS' : 'PP'}</th></tr></thead><tbody>${rows}</tbody></table>`;
     } else { document.getElementById('learncontent').innerHTML = `<div class="stateempty">Nenhum movimento cadastrado nesta categoria.</div>`; }
