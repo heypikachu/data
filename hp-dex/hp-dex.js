@@ -232,6 +232,20 @@ async function hpDexRender() {
       const home = formSprite.match(/^(.*\/other\/home\/)(?:shiny\/)?([^/]+\.png)$/);
       if (shiny && home) push(`${home[1]}shiny/${home[2]}`);
       if (shiny && formSprite === rec.sprite && rec.sprite_shiny) push(rec.sprite_shiny);
+      // H!P DEX 09/12/2026 | Shiny de forma alternativa: o JSON ja traz
+      // sprite_shiny de cada forma (ex. Alola 10092, dominante 10093).
+      // Antes o motor so usava sprite_shiny quando a forma era a de Kanto
+      // (formSprite === rec.sprite), entao o Brilhante nao mudava nada
+      // na forma de Alola / dominante, mesmo com a URL existindo.
+      // Agora usa o sprite_shiny da forma selecionada, e como reserva
+      // deriva /shiny/ da propria URL da forma (vale para gif/png
+      // versionados: .../ultra-sun-ultra-moon/shiny/10092.gif etc.).
+      // Sem shiny, nada muda: so entra o sprite normal da forma.
+      const formaSelecionada = (rec.forms || []).find(f => f.sprite === formSprite) || null;
+      if (shiny && formaSelecionada && formaSelecionada.sprite_shiny) push(formaSelecionada.sprite_shiny);
+      if (shiny && sex === 'female' && formaSelecionada && formaSelecionada.sprite_female_shiny) push(formaSelecionada.sprite_female_shiny);
+      if (shiny && !home) push(formSprite.replace(/\/([^/]+)$/, '/shiny/$1'));
+      if (sex === 'female' && formaSelecionada && formaSelecionada.sprite_female) push(formaSelecionada.sprite_female);
       if (sex === 'female' && formSprite === rec.sprite && rec.sprite_female) push(rec.sprite_female);
       push(formSprite);
       return cands;
