@@ -875,13 +875,28 @@ async function hpDexRender() {
     configurarAbasMovimentos(); renderizarMovimentos();
   }
 
+  // REGRA DO SITE: nenhuma fonte é citada na dex. Notas de auditoria
+  // permanecem no JSON; só conteúdo editorial é exibido, sem PokeAPI,
+  // Bulbapedia, Serebii, WikiDex, Pokémon Database ou links desses sites.
   // Organiza somente o resumo, sem alterar os encontros ou o texto editorial.
-  // Notas de auditoria permanecem no JSON; apresentar somente conteúdo editorial.
-  // Créditos e avisos de licença fora deste campo permanecem intactos.
+  // Rede de segurança: as trocas específicas abaixo cuidam da redação, e
+  // semFontes garante que nenhuma variante de citação vaze para a página.
+  function semFontes(texto) {
+    return String(texto || '')
+      .replace(/; conferir origem exata na tabela histórica da (?:Bulbapedia|Serebii|PokeAPI|WikiDex)\.?/gi, '')
+      .replace(/https?:\/\/\S*(?:pokemondb\.net|bulbapedia\.bulbagarden\.net|serebii\.net|pokeapi\.co)\S*/gi, '')
+      .replace(/\s*\((?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database)\)/gi, '')
+      .replace(/\b(?:da|de|do|das|dos|com|por|em|na|no|nas|nos|à|ao)\s+(?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database)\b/gi, '')
+      .replace(/\b(?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database|pokemondb\.net|bulbapedia\.bulbagarden\.net)\b/gi, '')
+      .replace(/\(\s*\)/g, '')
+      .replace(/\s+([,.;:])/g, '$1')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  }
   function notaPublicaMovimentos(rec) {
     const original = typeof rec.learnset_notes === 'string' ? rec.learnset_notes.trim() : '';
     if (!original) return 'Movimentos listados para esta edição; auditoria factual em andamento.';
-    return original
+    const limpo = original
       .replace(/Learnset por versão PokeAPI e tabela de Legends: Z-A de Serebii: níveis Plus, potência, recarga, máquinas e golpe Alfa\./gi, 'Movimentos de Pokémon Legends: Z-A, com níveis de aprendizado e níveis Plus, potência, tempo de recarga, máquinas técnicas e golpes de Pokémon Alfa.')
       .replace(/Learnset direto por edição a partir da PokeAPI; propriedades históricas obtidas do changelog de golpes\./gi, 'Movimentos e propriedades históricas específicos desta edição.')
       .replace(/Transferências históricas e métodos especiais: consulta à tabela Bulbapedia da geração;/gi, 'Transferências históricas e métodos especiais desta geração:')
@@ -892,7 +907,20 @@ async function hpDexRender() {
       .replace(/Potência, recarga e Plus conferidos com Serebii\./gi, 'Potência, recarga e níveis Plus específicos desta edição.')
       .replace(/confrontados com a tabela específica de Legends: Z-A de Serebii/gi, 'específicos de Legends: Z-A')
       .replace(/Golpes importados do conjunto de dados Pokémon\/6 da base de dados versionada pelo grupo de versão \d+\. Números TM\/HM\/TR verificados pelo identificador de item em machines\.csv; valores antigos restaurados por move_changelog\.csv, divisão físico\/especial histórica respeitada\./gi, 'Golpes, números de máquinas e propriedades históricas desta edição, respeitando a divisão entre ataques físicos e especiais.')
-      .replace(/Golpes e máquinas aproveitados do JSON histórico de Charmeleon, ainda sujeitos a conferência factual item a item\./gi, 'Golpes e máquinas desta edição, ainda sujeitos a conferência factual individual.');
+      .replace(/Golpes e máquinas aproveitados do JSON histórico de Charmeleon, ainda sujeitos a conferência factual item a item\./gi, 'Golpes e máquinas desta edição, ainda sujeitos a conferência factual individual.')
+      .replace(/Aprendizado direto por versão \(PokeAPI\), atributos históricos e códigos de máquinas\./gi, 'Aprendizado direto por versão, atributos históricos e códigos de máquinas.')
+      .replace(/ ATENÇÃO: tabela principal é da forma de Kanto; learnset de Alola separado no JSON, ainda não exibido pelo motor atual\./gi, '')
+      // Rede de segurança (mesma de semFontes): nenhuma variante vaza.
+      .replace(/; conferir origem exata na tabela histórica da (?:Bulbapedia|Serebii|PokeAPI|WikiDex)\.?/gi, '')
+      .replace(/https?:\/\/\S*(?:pokemondb\.net|bulbapedia\.bulbagarden\.net|serebii\.net|pokeapi\.co)\S*/gi, '')
+      .replace(/\s*\((?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database)\)/gi, '')
+      .replace(/\b(?:da|de|do|das|dos|com|por|em|na|no|nas|nos|à|ao)\s+(?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database)\b/gi, '')
+      .replace(/\b(?:PokeAPI|Bulbapedia|Serebii|WikiDex|Pokémon Database|pokemondb\.net|bulbapedia\.bulbagarden\.net)\b/gi, '')
+      .replace(/\(\s*\)/g, '')
+      .replace(/\s+([,.;:])/g, '$1')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+    return limpo;
   }
 
   function organizarObtencaoRapida(rec) {
@@ -1096,7 +1124,7 @@ async function hpDexRender() {
         const moveType = typeLabel(m.type);
         const tipoHTML = moveType === 'Variável' ? '<span class="movetype" title="Tipo determinado pelos valores individuais do Pokémon">Variável</span>' : `<span class="movetype hp-move-${TYPE_ICONS[moveType] || 'normal'}"><img class="hp-type-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/champions@tipo/${TYPE_ICONS[moveType] || 'normal'}.webp" alt=""> ${moveType}</span>`;
         const categoriaHTML = catInfo ? `<span class="mcat hp-cat-${catInfo.css}"><img class="hp-category-icon" src="https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/pokemon/${catInfo.slug}.webp" alt=""> ${catInfo.label}</span>` : '<span class="mcat" title="Depende do tipo do movimento nesta geração">Variável</span>';
-        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${m.note}"` : ''}>${m.name || m.movement}</span>${notaRepetido ? `<br><small class="hp-move-also" style="display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;border:1px solid rgba(147,230,168,.35);background:rgba(147,230,168,.10);color:#93e6a8;font-size:9px;font-weight:500;letter-spacing:.02em;line-height:1.4;white-space:nowrap">${notaRepetido}</small>` : ''}</td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
+        return `<tr><td><b>${methodLabel}</b></td><td><span class="movename"${m.note ? ` title="${escapeHtml(semFontes(m.note))}"` : ''}>${m.name || m.movement}</span>${notaRepetido ? `<br><small class="hp-move-also" style="display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;border:1px solid rgba(147,230,168,.35);background:rgba(147,230,168,.10);color:#93e6a8;font-size:9px;font-weight:500;letter-spacing:.02em;line-height:1.4;white-space:nowrap">${notaRepetido}</small>` : ''}</td><td>${tipoHTML}</td><td>${categoriaHTML}</td><td>${m.power ?? '—'}</td><td>${CURRENT_GAME === 'za' ? (m.cooldown != null ? m.cooldown + ' s' : '—') : (m.accuracy ?? '—')}</td><td>${CURRENT_GAME === 'za' ? (m.plus_level != null ? 'PLUS Nv. ' + m.plus_level : 'PLUS: não confirmado') : (m.pp ?? '—')}</td></tr>`;
       }).join('');
       document.getElementById('learncontent').innerHTML = `<table class="movetable"><thead><tr><th>${CURRENT_METHOD === 'level' ? 'Nível' : 'Método'}</th><th>Movimento</th><th>Tipo</th><th>Categoria</th><th>Poder</th><th>${CURRENT_GAME === 'za' ? 'Recarga' : 'Prec.'}</th><th>${CURRENT_GAME === 'za' ? 'Golpe PLUS' : 'PP'}</th></tr></thead><tbody>${rows}</tbody></table>`;
     } else { document.getElementById('learncontent').innerHTML = `<div class="stateempty">Nenhum movimento cadastrado nesta categoria.</div>`; }
