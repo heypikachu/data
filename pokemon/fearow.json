@@ -205,16 +205,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -558,16 +548,6 @@
       ],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -950,26 +930,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -1404,16 +1364,6 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": 100,
-            "pp": 20,
-            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
-          },
-          {
-            "name": "Pay Day",
-            "method": "other",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 40,
             "accuracy": 100,
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
@@ -1583,26 +1533,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -2037,16 +1967,6 @@
             "type": "Normal",
             "category": "Status",
             "power": "—",
-            "accuracy": 100,
-            "pp": 20,
-            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
-          },
-          {
-            "name": "Pay Day",
-            "method": "other",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 40,
             "accuracy": 100,
             "pp": 20,
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
@@ -2226,26 +2146,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -2685,16 +2585,6 @@
             "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
           },
           {
-            "name": "Pay Day",
-            "method": "other",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 40,
-            "accuracy": 100,
-            "pp": 20,
-            "note": "Exclusivo de transferência intergeracional; conferir origem exata na tabela histórica da Bulbapedia."
-          },
-          {
             "name": "Sonic Boom",
             "method": "other",
             "type": "Normal",
@@ -2804,26 +2694,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -3353,26 +3223,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -3959,26 +3809,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -4562,26 +4392,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -5108,26 +4918,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -5710,26 +5500,6 @@
       ],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -6501,26 +6271,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -7285,26 +7035,6 @@
       ],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -8134,26 +7864,6 @@
       ],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -8992,26 +8702,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -9733,26 +9423,6 @@
       ],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -10524,26 +10194,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -11302,26 +10952,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -12094,26 +11724,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
@@ -12893,26 +12503,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -12940,16 +12530,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -13698,26 +13278,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -13745,16 +13305,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -14497,26 +14047,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -14544,16 +14074,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -15301,26 +14821,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Fury Attack",
-            "method": "level",
-            "type": "Normal",
-            "category": "Físico",
-            "power": 15,
-            "accuracy": 85,
-            "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -15348,16 +14848,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -16141,16 +15631,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -16171,16 +15651,6 @@
             "level": 1
           },
           {
-            "name": "Pursuit",
-            "method": "level",
-            "type": "Sombrio",
-            "category": "Físico",
-            "power": 40,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 1
-          },
-          {
             "name": "Pluck",
             "method": "level",
             "type": "Voador",
@@ -16188,16 +15658,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -17056,16 +16516,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -17086,16 +16536,6 @@
             "level": 1
           },
           {
-            "name": "Pursuit",
-            "method": "level",
-            "type": "Sombrio",
-            "category": "Físico",
-            "power": 40,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 1
-          },
-          {
             "name": "Pluck",
             "method": "level",
             "type": "Voador",
@@ -17103,16 +16543,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -17976,16 +17406,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -18006,16 +17426,6 @@
             "level": 1
           },
           {
-            "name": "Pursuit",
-            "method": "level",
-            "type": "Sombrio",
-            "category": "Físico",
-            "power": 40,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 1
-          },
-          {
             "name": "Pluck",
             "method": "level",
             "type": "Voador",
@@ -18023,16 +17433,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -18893,16 +18293,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -18923,16 +18313,6 @@
             "level": 1
           },
           {
-            "name": "Pursuit",
-            "method": "level",
-            "type": "Sombrio",
-            "category": "Físico",
-            "power": 40,
-            "accuracy": 100,
-            "pp": 20,
-            "level": 1
-          },
-          {
             "name": "Pluck",
             "method": "level",
             "type": "Voador",
@@ -18940,16 +18320,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -19813,26 +19183,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
-            "name": "Growl",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 40,
-            "level": 1
-          },
-          {
             "name": "Peck",
             "method": "level",
             "type": "Voador",
@@ -19849,16 +19199,6 @@
             "category": "Físico",
             "power": 40,
             "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
-            "name": "Focus Energy",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": "—",
             "pp": 30,
             "level": 1
           },
@@ -20229,26 +19569,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
-            "name": "Growl",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 40,
-            "level": 1
-          },
-          {
             "name": "Peck",
             "method": "level",
             "type": "Voador",
@@ -20265,16 +19585,6 @@
             "category": "Físico",
             "power": 40,
             "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
-            "name": "Focus Energy",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": "—",
             "pp": 30,
             "level": 1
           },
@@ -20627,16 +19937,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -20664,16 +19964,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -21226,16 +20516,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -21263,16 +20543,6 @@
             "power": 60,
             "accuracy": 100,
             "pp": 20,
-            "level": 1
-          },
-          {
-            "name": "Drill Run",
-            "method": "level",
-            "type": "Terrestre",
-            "category": "Físico",
-            "power": 80,
-            "accuracy": 95,
-            "pp": 10,
             "level": 1
           },
           {
@@ -21811,16 +21081,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -22155,16 +21415,6 @@
       "moves_by_method": {
         "level": [
           {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
-          {
             "name": "Growl",
             "method": "level",
             "type": "Normal",
@@ -22482,16 +21732,6 @@
       "encounters": [],
       "moves_by_method": {
         "level": [
-          {
-            "name": "Leer",
-            "method": "level",
-            "type": "Normal",
-            "category": "Status",
-            "power": "—",
-            "accuracy": 100,
-            "pp": 30,
-            "level": 1
-          },
           {
             "name": "Growl",
             "method": "level",
