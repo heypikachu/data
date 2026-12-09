@@ -3,18 +3,29 @@
   "project": "dexH!P",
   "status": "Beta · Em desenvolvimento",
   "latest": {
-    "version": "4.90",
-    "date": "2026-11-30",
-    "title": "Sprites históricos por jogo e novas fichas de Kanto",
+    "version": "4.91",
+    "date": "2026-12-09",
+    "title": "Novas fichas de Kanto e Brilhante nas formas de Alola",
     "changes": [
-      "Novo sistema visual: sprites e modelos correspondentes ao jogo selecionado, com ampliação nítida da pixel art clássica e preservação das animações originais quando disponíveis.",
-      "Novas fichas disponíveis: Butterfree, Weedle, Kakuna, Beedrill e Pidgey. A dexH!P já reúne 16 espécies de Kanto.",
-      "Navegação entre fichas com reconhecimento automático de novas publicações e sincronização periódica dos links da Pokédex.",
-      "Respostas rápidas mais organizadas, com agrupamento dos locais de obtenção e redução de informações repetidas.",
-      "Seção de movimentos aprendidos com notas explicativas mais claras e específicas para cada edição."
+      "Novas fichas disponíveis: Rattata, Raticate e Spearow.",
+      "Brilhante (shiny) agora funciona também nas formas de Alola e na forma dominante.",
+      "Golpes que aparecem em mais de um método agora mostram uma pequena nota, como “também por ovo” ou “também TM”.",
+      "Correções de estabilidade no carregamento das fichas."
     ]
   },
   "history": [
+    {
+      "version": "4.90",
+      "date": "2026-11-30",
+      "title": "Sprites históricos por jogo e novas fichas de Kanto",
+      "changes": [
+        "Novo sistema visual: sprites e modelos correspondentes ao jogo selecionado, com ampliação nítida da pixel art clássica e preservação das animações originais quando disponíveis.",
+        "Novas fichas disponíveis: Butterfree, Weedle, Kakuna, Beedrill e Pidgey. A dexH!P já reúne 16 espécies de Kanto.",
+        "Navegação entre fichas com reconhecimento automático de novas publicações e sincronização periódica dos links da Pokédex.",
+        "Respostas rápidas mais organizadas, com agrupamento dos locais de obtenção e redução de informações repetidas.",
+        "Seção de movimentos aprendidos com notas explicativas mais claras e específicas para cada edição."
+      ]
+    },
     {
       "version": "4.89",
       "date": "2026-11-27",
