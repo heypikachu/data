@@ -106,7 +106,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Move-se em silêncio e furtivamente. Engole inteiros os ovos de aves, como Pidgey e Spearow.",
       "ev_yield": null,
       "pokedex_number": "Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/red-blue/transparent/23.png",
@@ -832,7 +832,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "É muito comum vê-lo em campos de grama e lugares assim. Coloca a língua para fora e para dentro para sentir o perigo ao redor.",
       "ev_yield": null,
       "pokedex_number": "Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/red-green-japan/23.png",
@@ -1558,7 +1558,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "É muito comum vê-lo em campos de grama e lugares assim. Coloca a língua para fora e para dentro para sentir o perigo ao redor.",
       "ev_yield": null,
       "pokedex_number": "Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/red-green-japan/23.png",
@@ -2193,7 +2193,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Move-se em silêncio e furtivamente. Engole inteiros os ovos de aves, como Pidgey e Spearow.",
       "ev_yield": null,
       "pokedex_number": "Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/red-blue/transparent/23.png",
@@ -2828,7 +2828,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Quanto mais velho fica, mais comprido cresce. À noite, enrola o corpo longo nos galhos das árvores para descansar.",
       "ev_yield": null,
       "pokedex_number": "Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-i/yellow/transparent/23.png",
@@ -3465,7 +3465,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Pode desencaixar a mandíbula livremente para engolir presas grandes inteiras. No entanto, pode ficar pesado demais para se mover.",
       "ev_yield": null,
       "pokedex_number": "Original Johto #050",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/gold/transparent/23.png",
@@ -4284,7 +4284,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Sempre se esconde na grama. Ao nascer, não tem veneno, então sua mordida é dolorosa, mas inofensiva.",
       "ev_yield": null,
       "pokedex_number": "Original Johto #050",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/silver/transparent/23.png",
@@ -5158,7 +5158,7 @@
       ],
       "abilities": "Não aplicável nesta edição",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Agita a ponta da língua para farejar o cheiro da presa e então a engole inteira.",
       "ev_yield": null,
       "pokedex_number": "Original Johto #050",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/animated/23.gif",
@@ -6100,7 +6100,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ekans se enrola em espiral enquanto descansa. Nessa posição, consegue reagir rapidamente a uma ameaça vinda de qualquer direção, encarando-a com a cabeça erguida.",
       "ev_yield": [
         0,
         1,
@@ -6109,7 +6109,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/ruby-sapphire/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/ruby-sapphire/shiny/23.png",
       "forms": [
@@ -7005,7 +7005,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ekans se enrola em espiral enquanto descansa. Nessa posição, consegue reagir rapidamente a uma ameaça vinda de qualquer direção, encarando-a com a cabeça erguida.",
       "ev_yield": [
         0,
         1,
@@ -7014,7 +7014,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/ruby-sapphire/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/ruby-sapphire/shiny/23.png",
       "forms": [
@@ -7910,7 +7910,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Um Ekans se enrola em espiral enquanto descansa. Essa posição permite reagir rapidamente a um inimigo vindo de qualquer direção, ameaçando-o com a cabeça erguida.",
       "ev_yield": [
         0,
         1,
@@ -7919,7 +7919,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/animated/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/animated/shiny/23.png",
       "forms": [
@@ -8979,7 +8979,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "É muito comum vê-lo em campos de grama e lugares assim. Coloca a língua para fora e para dentro para sentir o perigo ao redor.",
       "ev_yield": [
         0,
         1,
@@ -10092,7 +10092,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Move-se em silêncio e furtivamente. Engole inteiros os ovos de aves, como Pidgey e Spearow.",
       "ev_yield": [
         0,
         1,
@@ -11089,7 +11089,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -11098,7 +11098,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/diamond-pearl/animated/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/diamond-pearl/animated/shiny/23.png",
       "forms": [
@@ -12339,7 +12339,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -12348,7 +12348,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/diamond-pearl/animated/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/diamond-pearl/animated/shiny/23.png",
       "forms": [
@@ -13589,7 +13589,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -13598,7 +13598,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/platinum/animated/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/platinum/animated/shiny/23.png",
       "forms": [
@@ -14949,7 +14949,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Pode desencaixar a mandíbula livremente para engolir presas grandes inteiras. No entanto, pode ficar pesado demais para se mover.",
       "ev_yield": [
         0,
         1,
@@ -16360,7 +16360,7 @@
       ],
       "abilities": "Intimidate, Shed Skin",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Sempre se esconde na grama. Ao nascer, não tem veneno, então sua mordida é dolorosa, mas inofensiva.",
       "ev_yield": [
         0,
         1,
@@ -17806,7 +17806,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -17815,7 +17815,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/23.gif",
       "forms": [
@@ -19057,7 +19057,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -19066,7 +19066,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/23.gif",
       "forms": [
@@ -20308,7 +20308,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -20317,7 +20317,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/23.gif",
       "forms": [
@@ -21777,7 +21777,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -21786,7 +21786,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/23.gif",
       "forms": [
@@ -23246,7 +23246,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Quanto mais velho fica, mais comprido cresce. À noite, enrola o corpo longo nos galhos das árvores para descansar.",
       "ev_yield": [
         0,
         1,
@@ -24613,7 +24613,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Move-se em silêncio e furtivamente. Engole inteiros os ovos de aves, como Pidgey e Spearow.",
       "ev_yield": [
         0,
         1,
@@ -25980,7 +25980,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ekans se enrola em espiral enquanto descansa. Nessa posição, consegue reagir rapidamente a uma ameaça vinda de qualquer direção, encarando-a com a cabeça erguida.",
       "ev_yield": [
         0,
         1,
@@ -25989,7 +25989,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vi/omega-ruby-alpha-sapphire/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vi/omega-ruby-alpha-sapphire/shiny/23.png",
       "forms": [
@@ -27543,7 +27543,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ekans se enrola em espiral enquanto descansa. Nessa posição, consegue reagir rapidamente a uma ameaça vinda de qualquer direção, encarando-a com a cabeça erguida.",
       "ev_yield": [
         0,
         1,
@@ -27552,7 +27552,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vi/omega-ruby-alpha-sapphire/23.png",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vi/omega-ruby-alpha-sapphire/shiny/23.png",
       "forms": [
@@ -29106,7 +29106,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desencaixando a mandíbula, consegue engolir presas maiores que ele. Depois de comer, se enrola e descansa.",
       "ev_yield": [
         0,
         1,
@@ -29115,7 +29115,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/ultra-sun-ultra-moon/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/ultra-sun-ultra-moon/shiny/23.gif",
       "forms": [
@@ -30447,7 +30447,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ovos de Pokémon ave são sua comida favorita. Ele os engole inteiros, então às vezes um ovo fica preso e o Ekans desmaia.",
       "ev_yield": [
         0,
         1,
@@ -30456,7 +30456,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/ultra-sun-ultra-moon/23.gif",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/ultra-sun-ultra-moon/shiny/23.gif",
       "forms": [
@@ -31788,7 +31788,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desencaixando a mandíbula, consegue engolir presas maiores que ele. Depois de comer, se enrola e descansa.",
       "ev_yield": [
         0,
         1,
@@ -33332,7 +33332,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Ovos de Pokémon ave são sua comida favorita. Ele os engole inteiros, então às vezes um ovo fica preso e o Ekans desmaia.",
       "ev_yield": [
         0,
         1,
@@ -34876,7 +34876,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Quanto mais velho fica, mais comprido cresce. À noite, enrola o corpo longo nos galhos das árvores para descansar.",
       "ev_yield": null,
       "pokedex_number": "Letsgo Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/lets-go-pikachu-lets-go-eevee/23.gif",
@@ -35545,7 +35545,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Quanto mais velho fica, mais comprido cresce. À noite, enrola o corpo longo nos galhos das árvores para descansar.",
       "ev_yield": null,
       "pokedex_number": "Letsgo Kanto #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/lets-go-pikachu-lets-go-eevee/23.gif",
@@ -36225,7 +36225,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -36234,7 +36234,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-viii/brilliant-diamond-shining-pearl/23.webp",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-viii/brilliant-diamond-shining-pearl/shiny/23.webp",
       "forms": [
@@ -37412,7 +37412,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Desliza pela grama sem fazer barulho e ataca presas desavisadas por trás.",
       "ev_yield": [
         0,
         1,
@@ -37421,7 +37421,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "National #023",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-viii/brilliant-diamond-shining-pearl/23.webp",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-viii/brilliant-diamond-shining-pearl/shiny/23.webp",
       "forms": [
@@ -38599,7 +38599,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "Pode desencaixar a mandíbula livremente para engolir presas grandes inteiras. No entanto, pode ficar pesado demais para se mover.",
       "ev_yield": [
         0,
         1,
@@ -40092,7 +40092,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Campo, Dragão",
-      "pokedex_entry": null,
+      "pokedex_entry": "É muito comum vê-lo em campos de grama e lugares assim. Coloca a língua para fora e para dentro para sentir o perigo ao redor.",
       "ev_yield": [
         0,
         1,
@@ -41585,7 +41585,7 @@
       ],
       "abilities": "Intimidate, Shed Skin, Unnerve (oculta)",
       "breeding": "Não há reprodução nesta edição.",
-      "pokedex_entry": null,
+      "pokedex_entry": "Conforme amadurece, fica mais comprido. À noite, enrola o corpo longo nos galhos das árvores para descansar.",
       "ev_yield": [
         0,
         1,
@@ -41594,7 +41594,7 @@
         0,
         0
       ],
-      "pokedex_number": null,
+      "pokedex_number": "Lumiose City #060",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ix/legends-za/23.webp",
       "sprite_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ix/legends-za/shiny/23.webp",
       "forms": [
@@ -42331,11 +42331,112 @@
   },
   "media_appearances": {
     "title": "Aparições em outras mídias",
-    "lead": "Inventário editorial pendente.",
-    "anime": [],
-    "films": [],
-    "animations": [],
-    "manga": []
+    "lead": "Inventário inicial de aparições; pesquisa integral e capturas pendentes.",
+    "anime": [
+      {
+        "episode_code": "EP002",
+        "jp_number": 2,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Pokémon Emergency!",
+        "title_pt": "Emergência Pokémon!",
+        "title_ja": "たいけつ！ポケモンセンター！",
+        "appearance": "Participação confirmada",
+        "description": "Estreia do Ekans de Jessie, no ataque da Equipe Rocket ao Centro Pokémon de Viridian.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP002"
+      },
+      {
+        "episode_code": "EP031",
+        "jp_number": 31,
+        "season_reference": 1,
+        "season": "Liga Índigo",
+        "title_en": "Dig Those Diglett!",
+        "title_pt": "Um Monte de Diglett!",
+        "title_ja": "ディグダがいっぱい！",
+        "appearance": "Participação confirmada",
+        "description": "O Ekans de Jessie evolui para Arbok para agradá-la.",
+        "title_pt_note": "Tradução editorial; conferir título brasileiro localizado.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/EP031"
+      }
+    ],
+    "films": [
+      {
+        "code": "M01",
+        "title_en": "Mewtwo Strikes Back",
+        "title_pt": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title": "Pokémon: O Filme – Mewtwo Contra-Ataca",
+        "title_ja": "劇場版ポケットモンスター ミュウツーの逆襲",
+        "description": "Participação breve do Ekans de um treinador.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M01",
+        "title_pt_note": "Conferir a localização oficial brasileira quando aplicável.",
+        "year": 1998,
+        "category": "Filme"
+      },
+      {
+        "code": "M02",
+        "title_en": "The Power of One",
+        "title_pt": "Pokémon 2: O Poder de Um",
+        "title": "Pokémon 2: O Poder de Um",
+        "title_ja": "劇場版ポケットモンスター 幻のポケモン ルギア爆誕",
+        "description": "Vários Ekans percebem a perturbação causada por Lawrence III.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M02",
+        "title_pt_note": "Conferir a localização oficial brasileira quando aplicável.",
+        "year": 1999,
+        "category": "Filme"
+      },
+      {
+        "code": "M21",
+        "title_en": "The Power of Us",
+        "title_pt": "Pokémon, o Filme: O Poder de Todos",
+        "title": "Pokémon, o Filme: O Poder de Todos",
+        "title_ja": "劇場版ポケットモンスター みんなの物語",
+        "description": "Ash captura um Ekans com uma Poké Bola azul especial durante a Corrida de Captura.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/M21",
+        "title_pt_note": "Conferir a localização oficial brasileira quando aplicável.",
+        "year": 2018,
+        "category": "Filme"
+      }
+    ],
+    "animations": [
+      {
+        "code": "PO01",
+        "title_en": "File 1: Red",
+        "title_pt": "Arquivo 1: Red",
+        "title": "Arquivo 1: Red",
+        "title_ja": "レポート1 レッド",
+        "year": 2013,
+        "category": "Pokémon Origins",
+        "description": "Aparece na apresentação de Professor Oak.",
+        "title_pt_note": "Tradução editorial; conferir localização oficial.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PO01"
+      }
+    ],
+    "manga": [
+      {
+        "code": "PS029",
+        "title_en": "Go for the Golbat",
+        "title_pt": "VS Golbat",
+        "title": "VS Golbat",
+        "title_ja": "VS ゴルバット",
+        "description": "Estreia do Ekans no mangá, enrolado no braço de Koga.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS029",
+        "title_pt_note": "Conferir a localização oficial brasileira quando aplicável.",
+        "series": "Pokémon Adventures",
+        "chapter": 29
+      },
+      {
+        "code": "PS057",
+        "title_en": "Ekans the Ecstasy",
+        "title_pt": "VS Ekans",
+        "title": "VS Ekans",
+        "title_ja": "VS アーボ",
+        "description": "O Ekans de Harry, do Trio de Elite da Equipe Rocket, ataca Yellow.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/PS057",
+        "title_pt_note": "Na edição brasileira, o Ekans é chamado de Arbok neste capítulo, inclusive no título.",
+        "series": "Pokémon Adventures",
+        "chapter": 57
+      }
+    ]
   },
   "audit": {
     "status": "partial",
@@ -42367,7 +42468,7 @@
       "white2: sprite específico ausente (ekans)"
     ],
     "form_review": {
-      "status": "pending",
+      "status": "reviewed",
       "source": "https://pokeapi.co/api/v2/pokemon-species/23/",
       "forms": []
     }
