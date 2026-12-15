@@ -3,17 +3,28 @@
   "project": "dexH!P",
   "status": "Beta · Em desenvolvimento",
   "latest": {
-    "version": "4.91",
-    "date": "2026-12-09",
-    "title": "Novas fichas de Kanto e Brilhante nas formas de Alola",
+    "version": "4.92",
+    "date": "2026-12-16",
+    "title": "Novas fichas de Kanto",
     "changes": [
-      "Novas fichas disponíveis: Rattata, Raticate e Spearow.",
-      "Brilhante (shiny) agora funciona também nas formas de Alola e na forma dominante.",
-      "Golpes que aparecem em mais de um método agora mostram uma pequena nota, como “também por ovo” ou “também TM”.",
-      "Correções de estabilidade no carregamento das fichas."
+      "Novas fichas disponíveis: Fearow e Ekans.",
+      "A dexH!P já reúne 23 espécies de Kanto.",
+      "Página de erro 404 personalizada e atualizada com o mascote da dexH!P, o Mr. Mime.",
+      "Nova tela de carregamento enquanto a ficha do Pokémon é preparada."
     ]
   },
   "history": [
+    {
+      "version": "4.91",
+      "date": "2026-12-09",
+      "title": "Novas fichas de Kanto e Brilhante nas formas de Alola",
+      "changes": [
+        "Novas fichas disponíveis: Rattata, Raticate e Spearow.",
+        "Brilhante (shiny) agora funciona também nas formas de Alola e na forma dominante.",
+        "Golpes que aparecem em mais de um método agora mostram uma pequena nota, como “também por ovo” ou “também TM”.",
+        "Correções de estabilidade no carregamento das fichas."
+      ]
+    },
     {
       "version": "4.90",
       "date": "2026-11-30",
