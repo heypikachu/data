@@ -74,14 +74,9 @@
       "label": "Pegada da Pokédex",
       "slug": "footprint",
       "name": "Pegada de Ekans",
-      "description": "Original histórico a verificar.",
+      "description": "Sem pegada registrada: o arquivo original da Pokédex é vazio para Ekans.",
       "source": "https://github.com/pret/pokeemerald/blob/master/graphics/pokemon/ekans/footprint.png",
-      "status": "pending",
-      "icon": {
-        "name": "F0023.png",
-        "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/graphics/pokemon/ekans/footprint.png",
-        "alt": "Pegada de Ekans"
-      }
+      "status": "absent"
     }
   },
   "records": {
